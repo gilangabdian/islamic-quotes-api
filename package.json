@@ -1,14 +1,29 @@
 {
   "name": "islamic-quotes-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Mood-first, verified-source Islamic Quotes public REST API built with Hono, TypeScript, and Zod OpenAPI.",
+  "main": "src/index.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "deploy": "wrangler deploy --env production"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "islamic",
+    "quotes",
+    "quran",
+    "hadith",
+    "api",
+    "hono",
+    "cloudflare-workers",
+    "openapi"
+  ],
+  "author": "Gilang Abdian Anggara",
+  "license": "MIT",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
