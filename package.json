@@ -1,16 +1,22 @@
 {
   "name": "islamic-quotes-api",
   "version": "1.0.0",
-  "description": "Mood-first, verified-source Islamic Quotes public REST API built with Hono, TypeScript, and Zod OpenAPI.",
-  "main": "src/index.ts",
+  "description": "Mood-first, verified-source Islamic Quotes public REST API built with Node.js, Express 5, TypeScript, and Zod OpenAPI.",
+  "main": "dist/app.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsup src/server.ts src/app.ts --format esm --clean --sourcemap",
+    "start": "node dist/server.js",
     "typecheck": "tsc --noEmit",
-    "lint": "biome check .",
-    "lint:fix": "biome check --write .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:watch": "vitest",
-    "deploy": "wrangler deploy --env production"
+    "test:watch": "vitest"
   },
   "keywords": [
     "islamic",
@@ -18,9 +24,11 @@
     "quran",
     "hadith",
     "api",
-    "hono",
-    "cloudflare-workers",
-    "openapi"
+    "nodejs",
+    "express",
+    "typescript",
+    "openapi",
+    "vercel"
   ],
   "author": "Gilang Abdian Anggara",
   "license": "MIT",
@@ -33,17 +41,33 @@
   },
   "type": "module",
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.3",
-    "@scalar/hono-api-reference": "^0.12.28",
-    "hono": "^4.13.23",
+    "@asteasolutions/zod-to-openapi": "^9.1.0",
+    "@scalar/express-api-reference": "^0.10.45",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@cloudflare/workers-types": "^5.20261201.1",
+    "@eslint/js": "^10.0.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.2",
-    "wrangler": "^4.170.0"
+    "@types/supertest": "^7.2.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "pino-pretty": "^13.2.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
