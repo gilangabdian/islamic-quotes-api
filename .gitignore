@@ -1,12 +1,11 @@
 node_modules/
 dist/
-.wrangler/
 coverage/
+.vercel/
 
-# Environment files (keep templates tracked)
+# Environment files (keep template tracked)
 .env*
-.dev.vars*
-!.env*.example
+!.env.example
 
 # Local notes & agent config
 full-steps.md
