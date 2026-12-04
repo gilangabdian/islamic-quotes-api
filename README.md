@@ -43,7 +43,6 @@ See the [Contributing Guide](CONTRIBUTING.md).
 - [RifatParadoxical/Unlimited-Quran-Hadith-Quotes](https://github.com/RifatParadoxical/Unlimited-Quran-Hadith-Quotes)
 - [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api)
 - [sunnahsourceofficial-droid/sunnahsource-islamic-api](https://github.com/sunnahsourceofficial-droid/sunnahsource-islamic-api)
-
 - [Ana Al-Muslim API](https://anaalmuslim.com/api-docs)
 - [Islamic Network Quotes API](https://islamic.network/api/quotes/)
 - [HadithAPI](https://hadithapi.com/)
