@@ -4,6 +4,7 @@ import { env } from "./config/env";
 export function createApp(): Express {
   const app = express();
 
+  app.disable("x-powered-by");
   app.set("trust proxy", 1);
   app.use(express.json());
 
@@ -19,6 +20,7 @@ export function createApp(): Express {
   });
 
   app.get("/health", (_req, res) => {
+    res.setHeader("Cache-Control", "no-store");
     res.status(200).json({
       data: {
         status: "healthy",

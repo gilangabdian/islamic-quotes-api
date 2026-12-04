@@ -1,0 +1,89 @@
+# Contributing
+
+First of all, thank you for your interest to contributing to this project!
+
+
+## What You Can Contribute
+
+Here are some ways you can help:
+
+- **Report bugs or typos**: Found a bug in the API, a typo in Arabic text/_harakat_, or an inaccurate translation/reference? Opening an Issue helps a lot.
+- **Suggest ideas or features**: Have an idea for a new mood, endpoint, or improvement? Feel free to share it in Issues.
+- **Add verified quotes**: Help grow the collection of Qur'an verses, Hadith, or scholar quotes.
+- **Improve code, tests, or documentation**: Refactoring, writing tests, or making docs clearer is always appreciated.
+
+## Note on Quote Sources (Sanad)
+
+Since we want to keep every quote accurate and traceable:
+
+- **Al-Qur'an**: Please copy Arabic text (with _harakat_) from trusted sources such as [Qur'an Kemenag](https://quran.kemenag.go.id/), [Tanzil.net](https://tanzil.net/), or [Quran.com](https://quran.com/), and include the exact Surah name and Ayah number.
+- **Hadith**: Please use verified **Sahih** or **Hasan** Hadith only, along with the narrator, book/collection, hadith number, and a reference link (such as [Sunnah.com](https://sunnah.com/) or [Dorar.net](https://dorar.net/en)).
+- **Scholar Quotes**: Please include the scholar's name and a clear book or historical reference.
+
+
+## Requirements
+
+- [Node.js](https://nodejs.org/) `>= 22.0.0`
+- [pnpm](https://pnpm.io/) `>= 11.x`
+
+
+## Development
+
+Follow these steps to run and test the project locally before opening a Pull Request:
+
+### 1. Fork & Clone
+
+```bash
+git clone https://github.com/<your-username>/islamic-quotes-api.git
+cd islamic-quotes-api
+```
+
+### 2. Install Dependencies & Setup Environment
+
+Make sure you have **Node.js >= 22** and **pnpm >= 11** installed.
+
+```bash
+pnpm install
+cp .env.example .env
+```
+
+### 3. Run Locally
+
+```bash
+pnpm dev
+```
+
+The local server will start on `http://localhost:3000` (or the `PORT` configured in your `.env`).
+
+### 4. Create a Branch & Make Your Changes
+
+```bash
+git checkout -b feat/your-feature-name
+```
+
+### 5. Run Checks Before Opening a PR
+
+Before pushing your branch, make sure all checks pass:
+
+```bash
+pnpm lint
+pnpm format:check
+pnpm typecheck
+pnpm test
+pnpm build
+```
+
+You can auto-fix formatting or lint issues with:
+
+```bash
+pnpm format
+pnpm lint:fix
+```
+
+### 6. Commit & Open a Pull Request
+
+Keep your commit messages short and clear (for example: `feat: add daily quote endpoint`, `fix: correct ayah typo in q-001`, or `docs: update README`). Then push your branch and open a Pull Request describing what you changed.
+
+## Thank You!
+
+Once again, Thank you for your contribution!
