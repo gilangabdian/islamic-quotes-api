@@ -70,6 +70,7 @@ You can auto-fix formatting or lint issues with:
 pnpm lint:fix
 pnpm format
 ```
+
 > [!TIP]
 > Run `pnpm lint:fix` first before `pnpm format` because `eslint --fix` can change code structure, and then tidy up result with `pnpm format`.
 

@@ -1,4 +1,5 @@
 # Islamic Quotes API
+
 > [!NOTE]
 > This project is still under development
 
@@ -30,7 +31,6 @@ To keep the data trustworthy:
 - **Al-Qur'an** texts and translations are referenced from authoritative institutions and established platforms (such as LPMQ Kemenag RI, Tanzil.net, and Quran.com).
 - **Hadith** entries are limited to verified **Sahih** and **Hasan** narrations with clear narrator, collection, and number references (such as Sunnah.com and Dorar.net).
 - **Scholar Quotes** must include a clear book or historical reference rather than unverified social media attributions.
-
 
 ## Contributing
 
