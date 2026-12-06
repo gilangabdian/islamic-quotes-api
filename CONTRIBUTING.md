@@ -2,7 +2,6 @@
 
 First of all, thank you for your interest to contributing to this project!
 
-
 ## What You Can Contribute
 
 Here are some ways you can help:
@@ -20,12 +19,10 @@ Since we want to keep every quote accurate and traceable:
 - **Hadith**: Please use verified **Sahih** or **Hasan** Hadith only, along with the narrator, book/collection, hadith number, and a reference link (such as [Sunnah.com](https://sunnah.com/) or [Dorar.net](https://dorar.net/en)).
 - **Scholar Quotes**: Please include the scholar's name and a clear book or historical reference.
 
-
 ## Requirements
 
 - [Node.js](https://nodejs.org/) `>= 22.0.0`
 - [pnpm](https://pnpm.io/) `>= 11.x`
-
 
 ## Development
 
@@ -34,20 +31,24 @@ Follow these steps to run and test the project locally before opening a Pull Req
 ### 1. Fork & Clone
 
 ```bash
-git clone https://github.com/<your-username>/islamic-quotes-api.git
+git clone https://github.com/gilangabdian/islamic-quotes-api
 cd islamic-quotes-api
 ```
 
-### 2. Install Dependencies & Setup Environment
+### 2. Create a Branch
 
-Make sure you have **Node.js >= 22** and **pnpm >= 11** installed.
+```bash
+git checkout -b feat/your-feature-name
+```
+
+### 3. Install Dependencies & Setup Environment
 
 ```bash
 pnpm install
 cp .env.example .env
 ```
 
-### 3. Run Locally
+### 4. Run Locally & Make Your Changes
 
 ```bash
 pnpm dev
@@ -55,30 +56,22 @@ pnpm dev
 
 The local server will start on `http://localhost:3000` (or the `PORT` configured in your `.env`).
 
-### 4. Create a Branch & Make Your Changes
-
-```bash
-git checkout -b feat/your-feature-name
-```
-
 ### 5. Run Checks Before Opening a PR
 
 Before pushing your branch, make sure all checks pass:
 
 ```bash
-pnpm lint
-pnpm format:check
-pnpm typecheck
-pnpm test
-pnpm build
+pnpm verify # lint -> format -> typecheck -> test -> build
 ```
 
 You can auto-fix formatting or lint issues with:
 
 ```bash
-pnpm format
 pnpm lint:fix
+pnpm format
 ```
+> [!TIP]
+> Run `pnpm lint:fix` first before `pnpm format` because `eslint --fix` can change code structure, and then tidy up result with `pnpm format`.
 
 ### 6. Commit & Open a Pull Request
 
