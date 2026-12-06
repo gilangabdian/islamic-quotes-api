@@ -30,8 +30,10 @@ Follow these steps to run and test the project locally before opening a Pull Req
 
 ### 1. Fork & Clone
 
+Fork this repo and then clone your fork:
+
 ```bash
-git clone https://github.com/gilangabdian/islamic-quotes-api
+git clone https://github.com/<your-username>/islamic-quotes-api
 cd islamic-quotes-api
 ```
 
