@@ -1,0 +1,116 @@
+import { describe, expect, it } from 'vitest';
+import { MOODS } from '../../src/data/moods';
+import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
+import { MOOD_SLUGS, MoodSchema } from '../../src/modules/moods/mood.schema';
+import { QuoteSchema } from '../../src/modules/quotes/quote.schema';
+
+describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
+  it('validates all moods against MoodSchema with full coverage and zero duplicate slugs', () => {
+    const seen = new Set<string>();
+
+    for (const mood of MOODS) {
+      const parsed = MoodSchema.safeParse(mood);
+      expect(parsed.success, `Mood "${mood.slug}" failed schema validation`).toBe(true);
+      expect(seen.has(mood.slug), `Duplicate mood slug "${mood.slug}"`).toBe(false);
+      seen.add(mood.slug);
+    }
+
+    expect(MOODS).toHaveLength(MOOD_SLUGS.length);
+    for (const slug of MOOD_SLUGS) {
+      expect(seen.has(slug), `Missing canonical mood slug "${slug}"`).toBe(true);
+    }
+  });
+
+  it('meets MVP v1 dataset volume across Quran, Hadith, and Scholar categories', () => {
+    expect(QURAN_QUOTES.length).toBeGreaterThanOrEqual(20);
+    expect(HADITH_QUOTES.length).toBeGreaterThanOrEqual(15);
+    expect(SCHOLAR_QUOTES.length).toBeGreaterThanOrEqual(10);
+    expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(50);
+  });
+
+  it('validates every quote against QuoteSchema with unique IDs and category prefixes', () => {
+    const seenIds = new Set<string>();
+    const validMoods = new Set<string>(MOOD_SLUGS);
+    const prefixPatterns = {
+      quran: /^q-\d{3}$/,
+      hadith: /^h-\d{3}$/,
+      scholar: /^s-\d{3}$/,
+    } as const;
+
+    for (const quote of ALL_QUOTES) {
+      const parsed = QuoteSchema.safeParse(quote);
+      expect(
+        parsed.success,
+        `Quote "${quote.id}" failed QuoteSchema: ${parsed.success ? '' : JSON.stringify(parsed.error.issues)}`,
+      ).toBe(true);
+
+      expect(seenIds.has(quote.id), `Duplicate quote ID "${quote.id}"`).toBe(false);
+      seenIds.add(quote.id);
+
+      expect(
+        prefixPatterns[quote.type].test(quote.id),
+        `Quote "${quote.id}" does not match prefix rule for type "${quote.type}"`,
+      ).toBe(true);
+
+      const moodSet = new Set(quote.moods);
+      expect(moodSet.size, `Quote "${quote.id}" contains duplicate mood tags`).toBe(
+        quote.moods.length,
+      );
+      for (const mood of quote.moods) {
+        expect(validMoods.has(mood), `Quote "${quote.id}" has unknown mood "${mood}"`).toBe(true);
+      }
+    }
+  });
+
+  it('ensures every mood has balanced quote coverage (>= 8 quotes per mood)', () => {
+    const counts = new Map<string, number>(MOOD_SLUGS.map((slug) => [slug, 0]));
+
+    for (const quote of ALL_QUOTES) {
+      for (const mood of quote.moods) {
+        counts.set(mood, (counts.get(mood) ?? 0) + 1);
+      }
+    }
+
+    for (const slug of MOOD_SLUGS) {
+      const count = counts.get(slug) ?? 0;
+      expect(
+        count,
+        `Mood "${slug}" only has ${count} quotes (expected >= 8)`,
+      ).toBeGreaterThanOrEqual(8);
+    }
+  });
+
+  it('enforces strict source verification rules (Sanad) per quote category', () => {
+    for (const quote of ALL_QUOTES) {
+      expect(quote.verification.status).toBe('verified');
+      expect(quote.verification.reference_url.startsWith('https://')).toBe(true);
+
+      if (quote.type === 'quran') {
+        expect(quote.source.authenticity).toBe('quran');
+        expect(quote.arabic, `Quran quote "${quote.id}" must include Arabic text`).toBeTruthy();
+        expect(
+          quote.verification.reference_url.startsWith('https://quran.com/'),
+          `Quran quote "${quote.id}" must link to quran.com`,
+        ).toBe(true);
+      }
+
+      if (quote.type === 'hadith') {
+        expect(['sahih', 'hasan'], `Hadith "${quote.id}" must be Sahih or Hasan only`).toContain(
+          quote.source.authenticity,
+        );
+        expect(quote.arabic, `Hadith "${quote.id}" must include Arabic text`).toBeTruthy();
+        expect(quote.source.narrator, `Hadith "${quote.id}" must include narrator`).toBeTruthy();
+        expect(
+          quote.verification.reference_url.startsWith('https://sunnah.com/') ||
+            quote.verification.reference_url.startsWith('https://dorar.net/'),
+          `Hadith "${quote.id}" must link to sunnah.com or dorar.net`,
+        ).toBe(true);
+      }
+
+      if (quote.type === 'scholar') {
+        expect(quote.source.authenticity).toBe('scholar_verified');
+        expect(quote.source.book.trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+});
