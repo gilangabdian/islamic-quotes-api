@@ -1,0 +1,70 @@
+import type { Mood } from '../modules/moods/mood.schema';
+
+export const MOODS: readonly Mood[] = [
+  {
+    slug: 'anxious',
+    label: {
+      id: 'Cemas',
+      en: 'Anxious',
+    },
+    description: {
+      id: 'Saat hati gelisah, khawatir, atau terlalu banyak memikirkan hal yang belum terjadi.',
+      en: 'When feeling worried, restless, or overwhelmed by uncertainty.',
+    },
+  },
+  {
+    slug: 'heartbroken',
+    label: {
+      id: 'Patah Hati',
+      en: 'Heartbroken',
+    },
+    description: {
+      id: 'Saat bersedih, kecewa, kehilangan, atau merasa luka batin yang dalam.',
+      en: 'When experiencing grief, disappointment, loss, or emotional pain.',
+    },
+  },
+  {
+    slug: 'unmotivated',
+    label: {
+      id: 'Kurang Semangat',
+      en: 'Unmotivated',
+    },
+    description: {
+      id: 'Saat kehilangan arah, malas bergerak, atau butuh dorongan untuk konsisten berjuang.',
+      en: 'When feeling stuck, low on drive, or in need of steady encouragement.',
+    },
+  },
+  {
+    slug: 'grateful',
+    label: {
+      id: 'Bersyukur',
+      en: 'Grateful',
+    },
+    description: {
+      id: 'Saat ingin merenungi nikmat Allah, menjaga kerendahan hati, dan menambah rasa syukur.',
+      en: 'When reflecting on blessings, cultivating contentment, and thanking Allah.',
+    },
+  },
+  {
+    slug: 'repentant',
+    label: {
+      id: 'Ingin Taubat',
+      en: 'Repentant',
+    },
+    description: {
+      id: 'Saat merasa bersalah, ingin kembali kepada Allah, dan memohon ampunan-Nya.',
+      en: 'When seeking forgiveness, returning to Allah, and starting anew with hope.',
+    },
+  },
+  {
+    slug: 'tired',
+    label: {
+      id: 'Lelah',
+      en: 'Tired',
+    },
+    description: {
+      id: 'Saat fisik dan pikiran terasa berat menghadapi ujian atau rutinitas hidup.',
+      en: 'When feeling physically or mentally drained from life trials and responsibilities.',
+    },
+  },
+] as const;

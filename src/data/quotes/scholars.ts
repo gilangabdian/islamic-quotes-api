@@ -1,0 +1,430 @@
+import type { Quote } from '../../modules/quotes/quote.schema';
+
+export const SCHOLAR_QUOTES: readonly Quote[] = [
+  {
+    id: 's-001',
+    type: 'scholar',
+    moods: ['anxious', 'tired'],
+    arabic: 'دَعِ الأَيَّامَ تَفْعَلُ مَا تَشَاءُ، وَطِبْ نَفْسًا إِذَا حَكَمَ القَضَاءُ',
+    transliteration: "Da'il ayyaama taf'alu maa tasyaa'u, wa thib nafsan idzaa hakamal qadhaa'u.",
+    translation: {
+      id: 'Biarkan hari-hari berjalan sesuai kehendaknya, dan tenangkanlah jiwamu ketika takdir Allah telah menetapkan keputusan-Nya.',
+      en: 'Let the days do as they will, and keep a tranquil soul whenever the divine decree takes place.',
+    },
+    reflection: {
+      id: 'Banyak kecemasan lahir karena kita ingin mengendalikan segala hal; berdamai dengan ketetapan Allah setelah berikhtiar memberi ruang lega bagi jiwa.',
+      en: 'Much anxiety comes from trying to control every outcome; accepting Allah’s decree after doing your part brings deep relief.',
+    },
+    source: {
+      reference: "Imam al-Syafi'i — Diwan al-Imam al-Syafi'i",
+      book: "Diwan al-Imam al-Syafi'i",
+      chapter: 'Qafiyat al-Hamzah',
+      number: null,
+      narrator: "Imam Muhammad bin Idris al-Syafi'i",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://www.aldiwan.net/poem16199.html',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-002',
+    type: 'scholar',
+    moods: ['unmotivated', 'tired'],
+    arabic: 'وَمَنْ لَمْ يَذُقْ مُرَّ التَّعَلُّمِ سَاعَةً، تَجَرَّعَ ذُلَّ الجَهْلِ طُولَ حَيَاتِهِ',
+    transliteration:
+      'Wa man lam yadzuq murrat-ta’allumi saa’atan, tajarra’a dzullal jahli thuula hayaatihi.',
+    translation: {
+      id: 'Barangsiapa tidak mau merasakan pahitnya belajar walau sebentar, ia akan menelan hinanya kebodohan sepanjang hidupnya.',
+      en: 'Whoever does not taste the bitterness of learning for a short hour will swallow the humiliation of ignorance for the rest of his life.',
+    },
+    reflection: {
+      id: 'Rasa lelah saat belajar dan bertumbuh itu sementara, tetapi buah ilmu dan keterampilan yang kamu bangun akan menopangmu bertahun-tahun ke depan.',
+      en: 'The discomfort of studying and growing is temporary, yet the knowledge and discipline you build will serve you for years.',
+    },
+    source: {
+      reference: "Imam al-Syafi'i — Diwan al-Imam al-Syafi'i",
+      book: "Diwan al-Imam al-Syafi'i",
+      chapter: 'Seeking Knowledge',
+      number: null,
+      narrator: "Imam Muhammad bin Idris al-Syafi'i",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://www.aldiwan.net/poem16250.html',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-003',
+    type: 'scholar',
+    moods: ['heartbroken', 'anxious'],
+    arabic: 'لَا تَحْزَنْ عَلَى مَا فَاتَكَ، فَلَوْ كَانَ فِيهِ خَيْرٌ لَبَقِيَ',
+    transliteration: 'Laa tahzan ‘alaa maa faataka, falaw kaana fiihi khairun labaqiya.',
+    translation: {
+      id: 'Jangan berlarut bersedih atas apa yang terlepas darimu; sungguh, seandainya pada hal itu ada kebaikan bagimu, niscaya Allah akan mengekalkannya untukmu.',
+      en: 'Do not grieve endlessly over what slipped past you; had there been true good in it for you, Allah would have kept it with you.',
+    },
+    reflection: {
+      id: 'Melepaskan sesuatu yang sangat diinginkan memang menyakitkan, namun keyakinan pada hikmah Allah akan menyembuhkan luka perlahan.',
+      en: 'Letting go of something deeply desired hurts, yet trusting Allah’s wisdom slowly turns grief into clarity.',
+    },
+    source: {
+      reference: "Ibnul Qayyim al-Jauziyyah — Al-Fawa'id",
+      book: "Al-Fawa'id",
+      chapter: 'Contentment with Divine Decree',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/12003',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-004',
+    type: 'scholar',
+    moods: ['anxious', 'grateful'],
+    arabic: 'فِي القَلْبِ شَعَثٌ لَا يَلُمُّهُ إِلَّا الإِقْبَالُ عَلَى اللَّهِ',
+    transliteration: 'Fil qalbi sya’atsun laa yalummuhu illal iqbaalu ‘alallaah.',
+    translation: {
+      id: 'Di dalam hati ada kekusutan yang tidak akan pernah bisa dirapikan kecuali dengan kembali menghadap kepada Allah.',
+      en: 'In the heart there is a restlessness that nothing can gather and calm except turning back to Allah.',
+    },
+    reflection: {
+      id: 'Hiburan dunia hanya meredakan gelisah sesaat; kembalilah duduk tenang bersama Allah agar kekosongan di hati benar-benar pulih.',
+      en: 'Worldly distractions only numb anxiety briefly; returning quietly to Allah is what truly restores the heart.',
+    },
+    source: {
+      reference: 'Ibnul Qayyim al-Jauziyyah — Madarij al-Salikin',
+      book: 'Madarij al-Salikin',
+      chapter: 'Manzilat al-Inabah',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/22649',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-005',
+    type: 'scholar',
+    moods: ['repentant', 'heartbroken'],
+    arabic: 'مَعْصِيَةٌ أَوْرَثَتْ ذُلًّا وَافْتِقَارًا خَيْرٌ مِنْ طَاعَةٍ أَوْرَثَتْ عِزًّا وَاسْتِكْبَارًا',
+    transliteration:
+      'Ma’shiyatun awratsat dzullan waftiqaaran khairun min thaa’atin awratsat ‘izzan wastikbaaran.',
+    translation: {
+      id: 'Maksiat yang melahirkan rasa rendah diri dan butuh kepada Allah lebih baik daripada ketaatan yang melahirkan rasa bangga diri dan kesombongan.',
+      en: 'A sin that leaves you humble and deeply aware of your need for Allah is better than an act of obedience that fills you with pride and arrogance.',
+    },
+    reflection: {
+      id: 'Rasa sesal yang meruntuhkan egomu di hadapan Allah bisa menjadi titik balik terindah menuju kedekatan yang lebih tulus.',
+      en: 'Remorse that breaks your ego before Allah can become the most sincere turning point back to Him.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 96',
+      number: '96',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/21782',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-006',
+    type: 'scholar',
+    moods: ['anxious', 'tired'],
+    arabic: 'أَرِحْ نَفْسَكَ مِنَ التَّدْبِيرِ، فَمَا قَامَ بِهِ غَيْرُكَ عَنْكَ لَا تَقُمْ بِهِ لِنَفْسِكَ',
+    transliteration:
+      'Arih nafsaka minat-tadbiir, famaa qaama bihi ghairuka ‘anka laa taqum bihi linafsika.',
+    translation: {
+      id: 'Istirahatkanlah dirimu dari kegelisahan mengatur segalanya; sebab apa yang telah Allah urus untukmu, tidak perlu kamu pikul sendiri dengan kecemasan.',
+      en: 'Rest your soul from anxious self-management; what Allah has already undertaken on your behalf, do not exhaust yourself trying to carry alone.',
+    },
+    reflection: {
+      id: 'Ikhtiar tetap jalan, tetapi lepaskan beban ingin mengatur masa depan dengan sempurna—serahkan hasilnya kepada Sang Maha Pengatur.',
+      en: 'Keep putting in sincere effort, yet release the exhausting urge to control tomorrow—entrust the outcome to Allah.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 4',
+      number: '4',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/21782',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-007',
+    type: 'scholar',
+    moods: ['grateful'],
+    arabic: 'أَكْثِرُوا مِنْ ذِكْرِ هَذِهِ النِّعَمِ، فَإِنَّ ذِكْرَهَا شُكْرٌ',
+    transliteration: 'Aktsiruu min dzikri haadzihin-ni’am, fa inna dzikrahaa syukrun.',
+    translation: {
+      id: 'Perbanyaklah mengingat dan menyebut nikmat-nikmat Allah, karena mengingatnya adalah bagian dari syukur.',
+      en: 'Frequently remember and mention the blessings of Allah, for remembering them is itself an act of gratitude.',
+    },
+    reflection: {
+      id: 'Tuliskan atau sebutkan tiga nikmat kecil yang masih kamu rasakan hari ini; syukur tumbuh subur saat kita melatih mata untuk melihat kebaikan.',
+      en: 'Name three quiet blessings you still hold today; gratitude flourishes whenever you train your eyes to notice grace.',
+    },
+    source: {
+      reference: "Hasan al-Bashri — Hilyat al-Awliya' (Abu Nu'aym)",
+      book: "Hilyat al-Awliya'",
+      chapter: 'Biography of Hasan al-Basri',
+      number: null,
+      narrator: 'Hasan al-Bashri',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/6674',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-008',
+    type: 'scholar',
+    moods: ['unmotivated', 'repentant'],
+    arabic: 'حَاسِبُوا أَنْفُسَكُمْ قَبْلَ أَنْ تُحَاسَبُوا، وَزِنُوا أَعْمَالَكُمْ قَبْلَ أَنْ تُوزَنَ عَلَيْكُمْ',
+    transliteration:
+      'Haasibuu anfusakum qabla an tuhaasabuu, wa zinuu a’maalakum qabla an tuuzana ‘alaikum.',
+    translation: {
+      id: 'Hisablah diri kalian sebelum kalian dihisab, dan timbanglah amal kalian sebelum ditimbang atas kalian.',
+      en: 'Hold yourselves to account before you are held to account, and weigh your deeds before they are weighed against you.',
+    },
+    reflection: {
+      id: 'Evaluasi diri yang jujur di penghujung hari bukan untuk menyalahkan diri, melainkan untuk menata arah hidup agar besok lebih baik.',
+      en: 'Honest reflection at the end of the day is not for harsh self-blame—it is how you realign your compass for tomorrow.',
+    },
+    source: {
+      reference: 'Umar bin Al-Khattab — Al-Zuhd (Imam Ahmad) & Musannaf Ibn Abi Shaybah',
+      book: 'Musannaf Ibn Abi Shaybah',
+      chapter: 'Kitab al-Zuhd',
+      number: null,
+      narrator: 'Umar bin Al-Khattab',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/9944',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-009',
+    type: 'scholar',
+    moods: ['grateful', 'anxious'],
+    arabic: 'الشُّكْرُ قَيْدُ المَوْجُودِ وَصَيْدُ المَفْقُودِ',
+    transliteration: 'Asy-syukru qaidul mawjuud wa shaidul mafquud.',
+    translation: {
+      id: 'Syukur adalah pengikat nikmat yang sudah ada, sekaligus pemburu nikmat yang belum datang.',
+      en: 'Gratitude is the anchor that secures existing blessings and the magnet that draws in blessings yet to come.',
+    },
+    reflection: {
+      id: 'Merawat apa yang sudah Allah titipkan hari ini dengan rasa syukur adalah persiapan terbaik untuk menerima amanah yang lebih besar.',
+      en: 'Caring gratefully for what Allah has already placed in your hands is the best preparation for future blessings.',
+    },
+    source: {
+      reference: "Imam al-Ghazali — Ihya' Ulum al-Din",
+      book: "Ihya' Ulum al-Din",
+      chapter: 'Kitab al-Sabr wa al-Syukr',
+      number: null,
+      narrator: 'Imam Abu Hamid al-Ghazali',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/9472',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-010',
+    type: 'scholar',
+    moods: ['tired', 'heartbroken'],
+    arabic: 'لَا يَنْبَغِي لِأَحَدٍ أَنْ يَظُنَّ أَنَّهُ يَنَالُ الرَّاحَةَ إِلَّا بَعْدَ التَّعَبِ',
+    transliteration:
+      'Laa yanbaghii li-ahadin an yazhunna annahu yanaalur-raahata illaa ba’dat-ta’ab.',
+    translation: {
+      id: 'Tidak sepatutnya seseorang mengira ia akan meraih ketenangan dan kelapangan hakiki tanpa melewati rasa lelah terlebih dahulu.',
+      en: 'No one should assume they will attain true ease and rest without first passing through seasons of fatigue.',
+    },
+    reflection: {
+      id: 'Rasa lelah yang kamu alami hari ini bukan tanda kamu gagal, melainkan proses wajar menuju kelapangan yang sedang Allah siapkan.',
+      en: 'Feeling tired today is not proof of failure—it is the natural passage toward the ease Allah is preparing for you.',
+    },
+    source: {
+      reference: 'Imam Ahmad bin Hanbal — Tabaqat al-Hanabilah',
+      book: 'Tabaqat al-Hanabilah',
+      chapter: 'Virtues of Patience',
+      number: null,
+      narrator: 'Imam Ahmad bin Hanbal',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/11675',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-011',
+    type: 'scholar',
+    moods: ['repentant', 'unmotivated'],
+    arabic: 'تَرْكُ العَمَلِ مِنْ أَجْلِ النَّاسِ رِيَاءٌ، وَالعَمَلُ مِنْ أَجْلِ النَّاسِ شِرْكٌ، وَالإِخْلَاصُ أَنْ يُعَافِيَكَ اللَّهُ مِنْهُمَا',
+    transliteration:
+      'Tarkul ‘amali min ajlin-naasi riyaa’un, wal ‘amalu min ajlin-naasi syirkun, wal ikhlaashu an yu’aafiyakallaahu minhumaa.',
+    translation: {
+      id: 'Meninggalkan amal kebaikan karena manusia adalah riya, beramal demi pujian manusia adalah syirik kecil, dan ikhlas adalah ketika Allah menjagamu dari keduanya.',
+      en: 'Abandoning a good deed because of people is showing off, doing it for people is minor shirk, and sincerity is when Allah protects you from both.',
+    },
+    reflection: {
+      id: 'Jangan berhenti berbuat baik hanya karena takut komentar orang, dan jangan pula mengejar tepuk tangan—cukup Allah yang menjadi tujuanmu.',
+      en: 'Never stop doing good out of fear of criticism, nor chase applause—let Allah’s pleasure remain your sole measure.',
+    },
+    source: {
+      reference: "Fudhail bin 'Iyadh — Shu'ab al-Iman (Al-Bayhaqi)",
+      book: "Shu'ab al-Iman",
+      chapter: 'Sincerity (Al-Ikhlas)',
+      number: null,
+      narrator: "Fudhail bin 'Iyadh",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/26072',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-012',
+    type: 'scholar',
+    moods: ['heartbroken', 'unmotivated'],
+    arabic: 'إِنَّ فِي الدُّنْيَا جَنَّةً مَنْ لَمْ يَدْخُلْهَا لَا يَدْخُلُ جَنَّةَ الآخِرَةِ',
+    transliteration: 'Inna fid-dunyaa jannatan man lam yadkhulhaa laa yadkhulu jannatal aakhirah.',
+    translation: {
+      id: 'Sesungguhnya di dunia ini ada surga (ketenangan iman dan kedekatan dengan Allah); barangsiapa belum memasukinya, ia tidak akan memasuki surga akhirat.',
+      en: 'Indeed, there is a paradise in this world—the tranquility of faith and closeness to Allah—and whoever does not enter it will not enter the Paradise of the Hereafter.',
+    },
+    reflection: {
+      id: 'Kebahagiaan terdalam tidak harus menunggu kondisi hidup sempurna; ketenangan hati bersama Allah bisa mulai kamu rasakan sejak hari ini.',
+      en: 'Deep peace does not require flawless circumstances; the calm of a heart close to Allah can begin right here today.',
+    },
+    source: {
+      reference: 'Ibnu Taimiyyah — Al-Wabil al-Sayyib (Ibnul Qayyim)',
+      book: 'Al-Wabil al-Sayyib',
+      chapter: 'Remembrance of Allah',
+      number: null,
+      narrator: 'Ibnu Taimiyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/11641',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+] as const;
