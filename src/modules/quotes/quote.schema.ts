@@ -1,0 +1,185 @@
+import { z } from '../../common/utils/zod';
+import { DEFAULT_LIMIT, DEFAULT_PAGE, MAX_LIMIT } from '../../config/constants';
+import { BilingualTextSchema, MoodSlugSchema } from '../moods/mood.schema';
+
+export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
+export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
+
+export const QuoteTypeSchema = z.enum(QUOTE_TYPES).openapi({
+  description: 'Category of Islamic quote source',
+  example: 'quran',
+});
+
+export const AuthenticitySchema = z.enum(AUTHENTICITY_LEVELS).openapi({
+  description: 'Authenticity grading of the source',
+  example: 'quran',
+});
+
+export const QuoteReflectionSchema = z
+  .object({
+    id: z.string().trim().min(1).openapi({
+      example:
+        'Kesulitanmu saat ini tidak datang sendirian; Allah sudah menyiapkan jalan keluar bersamanya.',
+    }),
+    en: z.string().trim().min(1).nullable().optional().openapi({
+      example:
+        'Your current hardship does not arrive alone; Allah has already paired ease right alongside it.',
+    }),
+  })
+  .openapi('QuoteReflection');
+
+export const QuoteSourceSchema = z
+  .object({
+    reference: z.string().trim().min(1).openapi({ example: 'QS. Al-Insyirah: 5' }),
+    book: z.string().trim().min(1).openapi({ example: 'Al-Quran' }),
+    chapter: z.string().trim().min(1).nullable().openapi({ example: 'Al-Insyirah' }),
+    number: z.string().trim().min(1).nullable().openapi({ example: '5' }),
+    narrator: z.string().trim().min(1).nullable().openapi({ example: null }),
+    authenticity: AuthenticitySchema,
+  })
+  .openapi('QuoteSource');
+
+export const QuoteVerificationSchema = z
+  .object({
+    status: z.literal('verified').openapi({ example: 'verified' }),
+    reference_url: z.url().openapi({ example: 'https://quran.com/94/5' }),
+    translation_source: z.object({
+      id: z.string().trim().min(1).openapi({ example: 'Kemenag RI' }),
+      en: z.string().trim().min(1).openapi({ example: 'Saheeh International' }),
+    }),
+  })
+  .openapi('QuoteVerification');
+
+export const QuoteMediaSchema = z
+  .object({
+    audio_url: z.url().nullable().openapi({ example: null }),
+    image_bg: z.url().nullable().openapi({ example: null }),
+  })
+  .openapi('QuoteMedia');
+
+export const QuoteSchema = z
+  .object({
+    id: z.string().trim().min(1).openapi({ example: 'q-001' }),
+    type: QuoteTypeSchema,
+    moods: z
+      .array(MoodSlugSchema)
+      .min(1)
+      .openapi({ example: ['anxious', 'tired'] }),
+    arabic: z.string().trim().min(1).nullable().openapi({ example: 'فَإِنَّ مَعَ الْعُسْرِ يُسْرًا' }),
+    transliteration: z
+      .string()
+      .trim()
+      .min(1)
+      .nullable()
+      .openapi({ example: "Fa inna ma'al 'usri yusra" }),
+    translation: BilingualTextSchema,
+    reflection: QuoteReflectionSchema,
+    source: QuoteSourceSchema,
+    verification: QuoteVerificationSchema,
+    media: QuoteMediaSchema,
+  })
+  .openapi('Quote');
+
+function isValidCalendarDate(value: string): boolean {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) {
+    return false;
+  }
+
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const parsed = new Date(Date.UTC(year, month - 1, day));
+
+  return (
+    parsed.getUTCFullYear() === year &&
+    parsed.getUTCMonth() === month - 1 &&
+    parsed.getUTCDate() === day
+  );
+}
+
+const BaseFilterQuerySchema = z.object({
+  type: QuoteTypeSchema.optional(),
+  authenticity: AuthenticitySchema.optional(),
+  q: z
+    .string()
+    .trim()
+    .min(1, 'Search query must not be empty')
+    .max(100, 'Search query must be at most 100 characters')
+    .optional()
+    .openapi({ description: 'Case-insensitive keyword search', example: 'kemudahan' }),
+  page: z.coerce
+    .number()
+    .int('Page must be an integer')
+    .min(1, 'Page must be at least 1')
+    .default(DEFAULT_PAGE)
+    .openapi({ description: 'Page number (1-indexed)', example: 1 }),
+  limit: z.coerce
+    .number()
+    .int('Limit must be an integer')
+    .min(1, 'Limit must be at least 1')
+    .max(MAX_LIMIT, `Limit must be at most ${MAX_LIMIT}`)
+    .default(DEFAULT_LIMIT)
+    .openapi({ description: `Items per page (max ${MAX_LIMIT})`, example: 10 }),
+});
+
+export const ListQuotesQuerySchema = BaseFilterQuerySchema.extend({
+  mood: MoodSlugSchema.optional(),
+});
+
+export const ListQuotesByMoodQuerySchema = BaseFilterQuerySchema;
+
+export const RandomQuoteQuerySchema = z.object({
+  mood: MoodSlugSchema.optional(),
+  type: QuoteTypeSchema.optional(),
+  authenticity: AuthenticitySchema.optional(),
+  exclude: z
+    .string()
+    .optional()
+    .transform((value): string[] => {
+      if (!value) {
+        return [];
+      }
+
+      const items = value
+        .split(',')
+        .map((id) => id.trim())
+        .filter((id) => id.length > 0);
+
+      return [...new Set(items)];
+    })
+    .openapi({
+      type: 'string',
+      description: 'Comma-separated quote IDs to exclude from random selection',
+      example: 'q-001,q-002',
+    }),
+});
+
+export const DailyQuoteQuerySchema = z.object({
+  mood: MoodSlugSchema.optional(),
+  date: z
+    .string()
+    .trim()
+    .refine(isValidCalendarDate, 'Date must be a valid calendar date in YYYY-MM-DD format')
+    .optional()
+    .openapi({
+      description: 'Target UTC date in YYYY-MM-DD format (defaults to today UTC)',
+      example: '2026-12-09',
+    }),
+});
+
+export const QuoteIdParamSchema = z.object({
+  id: z.string().trim().min(1, 'Quote ID is required').openapi({
+    description: 'Unique quote identifier',
+    example: 'q-001',
+  }),
+});
+
+export type QuoteType = z.infer<typeof QuoteTypeSchema>;
+export type Authenticity = z.infer<typeof AuthenticitySchema>;
+export type Quote = z.infer<typeof QuoteSchema>;
+export type ListQuotesQuery = z.infer<typeof ListQuotesQuerySchema>;
+export type ListQuotesByMoodQuery = z.infer<typeof ListQuotesByMoodQuerySchema>;
+export type RandomQuoteQuery = z.infer<typeof RandomQuoteQuerySchema>;
+export type DailyQuoteQuery = z.infer<typeof DailyQuoteQuerySchema>;
+export type QuoteIdParam = z.infer<typeof QuoteIdParamSchema>;
