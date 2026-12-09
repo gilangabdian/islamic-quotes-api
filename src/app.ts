@@ -1,4 +1,7 @@
 import express, { type Express } from 'express';
+import { globalErrorMiddleware, notFoundMiddleware } from './common/middlewares/error.middleware';
+import { sendSuccess } from './common/utils/api-response';
+import { APP_NAME } from './config/constants';
 import { env } from './config/env';
 
 export function createApp(): Express {
@@ -9,28 +12,25 @@ export function createApp(): Express {
   app.use(express.json());
 
   app.get('/', (_req, res) => {
-    res.status(200).json({
-      data: {
-        name: 'Islamic Quotes API',
-        message: 'Islamic Quotes API is running',
-        environment: env.NODE_ENV,
-      },
-      meta: null,
+    sendSuccess(res, {
+      name: APP_NAME,
+      message: `${APP_NAME} is running`,
+      environment: env.NODE_ENV,
     });
   });
 
   app.get('/health', (_req, res) => {
     res.setHeader('Cache-Control', 'no-store');
-    res.status(200).json({
-      data: {
-        status: 'healthy',
-        app: 'Islamic Quotes API',
-        environment: env.NODE_ENV,
-        timestamp: new Date().toISOString(),
-      },
-      meta: null,
+    sendSuccess(res, {
+      status: 'healthy',
+      app: APP_NAME,
+      environment: env.NODE_ENV,
+      timestamp: new Date().toISOString(),
     });
   });
+
+  app.use(notFoundMiddleware);
+  app.use(globalErrorMiddleware);
 
   return app;
 }
