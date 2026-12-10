@@ -78,7 +78,7 @@ pnpm format
 
 ### 6. Commit & Open a Pull Request
 
-Keep your commit messages short and clear (for example: `feat: add daily quote endpoint`, `fix: correct ayah typo in q-001`, or `docs: update README`). Then push your branch and open a Pull Request describing what you changed.
+Commit your changes and then push your branch.
 
 ## Thank You!
 
