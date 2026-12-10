@@ -1,0 +1,63 @@
+import { DATASET_VERSION } from '../../config/constants';
+import { type IMoodRepository, moodRepository } from '../moods/mood.repository';
+import { type MoodSlug } from '../moods/mood.schema';
+import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository';
+import type { Authenticity, QuoteType } from '../quotes/quote.schema';
+import type { StatsData } from './stats.schema';
+
+export interface StatsService {
+  getStats(): StatsData;
+}
+
+export function createStatsService(
+  quoteRepo: IQuoteRepository = quoteRepository,
+  moodRepo: IMoodRepository = moodRepository,
+): StatsService {
+  return {
+    getStats(): StatsData {
+      const quotes = quoteRepo.findAll();
+      const moods = moodRepo.findAll();
+
+      const byType: Record<QuoteType, number> = {
+        quran: 0,
+        hadith: 0,
+        scholar: 0,
+      };
+
+      const byAuthenticity: Record<Authenticity, number> = {
+        quran: 0,
+        sahih: 0,
+        hasan: 0,
+        scholar_verified: 0,
+      };
+
+      const byMood: Record<MoodSlug, number> = {
+        anxious: 0,
+        heartbroken: 0,
+        unmotivated: 0,
+        grateful: 0,
+        repentant: 0,
+        tired: 0,
+      };
+
+      for (const quote of quotes) {
+        byType[quote.type] += 1;
+        byAuthenticity[quote.source.authenticity] += 1;
+        for (const slug of quote.moods) {
+          byMood[slug] += 1;
+        }
+      }
+
+      return {
+        dataset_version: DATASET_VERSION,
+        total_quotes: quotes.length,
+        total_moods: moods.length,
+        by_type: byType,
+        by_authenticity: byAuthenticity,
+        by_mood: byMood,
+      };
+    },
+  };
+}
+
+export const statsService: StatsService = createStatsService();
