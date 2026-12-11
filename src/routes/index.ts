@@ -1,7 +1,9 @@
+import { Scalar } from '@scalar/express-api-reference';
 import { Router } from 'express';
 import { sendSuccess } from '../common/utils/api-response';
 import { APP_NAME, APP_VERSION } from '../config/constants';
 import { env } from '../config/env';
+import { getOpenApiDocument } from '../config/openapi';
 import { healthController } from '../modules/health/health.controller';
 import { v1Router } from './v1.routes';
 
@@ -28,5 +30,19 @@ rootRouter.get('/', (_req, res) => {
 });
 
 rootRouter.get('/health', (req, res) => healthController.getLiveness(req, res));
+
+rootRouter.get('/openapi.json', (_req, res) => {
+  res.setHeader('Cache-Control', 'public, max-age=3600');
+  res.status(200).json(getOpenApiDocument());
+});
+
+rootRouter.get(
+  '/docs',
+  Scalar({
+    url: '/openapi.json',
+    theme: 'purple',
+    pageTitle: `${APP_NAME} — API Documentation`,
+  }),
+);
 
 rootRouter.use('/api/v1', v1Router);
