@@ -1,7 +1,8 @@
 import { Scalar } from '@scalar/express-api-reference';
 import { Router } from 'express';
+import { cacheControl } from '../common/middlewares/cache.middleware';
 import { sendSuccess } from '../common/utils/api-response';
-import { APP_NAME, APP_VERSION } from '../config/constants';
+import { APP_NAME, APP_VERSION, CACHE_CONTROL } from '../config/constants';
 import { env } from '../config/env';
 import { getOpenApiDocument } from '../config/openapi';
 import { healthController } from '../modules/health/health.controller';
@@ -9,7 +10,7 @@ import { v1Router } from './v1.routes';
 
 export const rootRouter: Router = Router();
 
-rootRouter.get('/', (_req, res) => {
+rootRouter.get('/', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
   sendSuccess(res, {
     name: APP_NAME,
     message: `${APP_NAME} is running`,
@@ -31,13 +32,13 @@ rootRouter.get('/', (_req, res) => {
 
 rootRouter.get('/health', (req, res) => healthController.getLiveness(req, res));
 
-rootRouter.get('/openapi.json', (_req, res) => {
-  res.setHeader('Cache-Control', 'public, max-age=3600');
+rootRouter.get('/openapi.json', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
   res.status(200).json(getOpenApiDocument());
 });
 
 rootRouter.get(
   '/docs',
+  cacheControl(CACHE_CONTROL.STABLE),
   Scalar({
     url: '/openapi.json',
     theme: 'purple',

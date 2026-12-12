@@ -1,5 +1,7 @@
 import { Router } from 'express';
+import { cacheControl } from '../../common/middlewares/cache.middleware';
 import { validate } from '../../common/middlewares/validate.middleware';
+import { CACHE_CONTROL } from '../../config/constants';
 import { quoteController } from './quote.controller';
 import {
   DailyQuoteQuerySchema,
@@ -10,18 +12,30 @@ import {
 
 export const quoteRouter: Router = Router();
 
-quoteRouter.get('/', validate({ query: ListQuotesQuerySchema }), (req, res) =>
-  quoteController.list(req, res),
+quoteRouter.get(
+  '/',
+  validate({ query: ListQuotesQuerySchema }),
+  cacheControl(CACHE_CONTROL.COLLECTION),
+  (req, res) => quoteController.list(req, res),
 );
 
-quoteRouter.get('/random', validate({ query: RandomQuoteQuerySchema }), (req, res) =>
-  quoteController.getRandom(req, res),
+quoteRouter.get(
+  '/random',
+  validate({ query: RandomQuoteQuerySchema }),
+  cacheControl(CACHE_CONTROL.NO_STORE),
+  (req, res) => quoteController.getRandom(req, res),
 );
 
-quoteRouter.get('/daily', validate({ query: DailyQuoteQuerySchema }), (req, res) =>
-  quoteController.getDaily(req, res),
+quoteRouter.get(
+  '/daily',
+  validate({ query: DailyQuoteQuerySchema }),
+  cacheControl(CACHE_CONTROL.DAILY),
+  (req, res) => quoteController.getDaily(req, res),
 );
 
-quoteRouter.get('/:id', validate({ params: QuoteIdParamSchema }), (req, res) =>
-  quoteController.getById(req, res),
+quoteRouter.get(
+  '/:id',
+  validate({ params: QuoteIdParamSchema }),
+  cacheControl(CACHE_CONTROL.STABLE),
+  (req, res) => quoteController.getById(req, res),
 );
