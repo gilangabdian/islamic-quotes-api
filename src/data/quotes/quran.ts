@@ -6,9 +6,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['anxious', 'tired'],
     arabic: 'فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا',
-    transliteration: "Fa inna ma'al usri yusra",
+    transliteration: "Fa'inna ma‘al-‘usri yusrā(n).",
     translation: {
-      id: 'Karena sesungguhnya sesudah kesulitan itu ada kemudahan,',
+      id: 'Maka, sesungguhnya beserta kesulitan ada kemudahan.',
       en: 'For indeed, with hardship [will be] ease.',
     },
     reflection: {
@@ -27,7 +27,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/94/5',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -41,9 +41,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['anxious', 'tired'],
     arabic: 'إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا',
-    transliteration: "Inna ma'al 'usri yusra",
+    transliteration: 'Inna ma‘al-‘usri yusrā(n).',
     translation: {
-      id: 'sesungguhnya sesudah kesulitan itu ada kemudahan.',
+      id: 'Sesungguhnya beserta kesulitan ada kemudahan.',
       en: 'Indeed, with hardship [will be] ease.',
     },
     reflection: {
@@ -62,7 +62,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/94/6',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -77,10 +77,10 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['anxious', 'heartbroken'],
     arabic: 'ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ',
     transliteration:
-      "Allazeena aamanoo wa tatma'innu quloobuhum bizikril laah; alaa bizikril laahi tatma'innul quloob",
+      "Al-lażīna āmanū wa taṭma'innu qulūbuhum biżikrillāh(i), alā biżikrillāhi taṭma'innul-qulūb(u).",
     translation: {
-      id: '(yaitu) orang-orang yang beriman dan hati mereka manjadi tenteram dengan mengingat Allah. Ingatlah, hanya dengan mengingati Allah-lah hati menjadi tenteram.',
-      en: 'Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured."',
+      id: '(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenteram dengan mengingat Allah. Ingatlah, bahwa hanya dengan mengingat Allah hati akan selalu tenteram.',
+      en: 'Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.',
     },
     reflection: {
       id: 'Saat pikiran terasa riuh, luangkan sejenak untuk berdzikir; ketenangan sejati tumbuh saat hati kembali mengingat Allah.',
@@ -98,7 +98,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/13/28',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -114,9 +114,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ ۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍۢ قَدْرًۭا',
     transliteration:
-      "Wa yarzuqhu min haisu laa yahtasib; wa many yatawakkal 'alal laahi fahuwa husbuh; innal laaha baalighu amrih; qad ja'alal laahu likulli shai'in qadraa",
+      "Wa yarzuqhu min ḥaiṡu lā yaḥtasib(u), wa may yatawakkal ‘alallāhi fa huwa ḥasbuh(ū), innallāha bāligu amrih(ī), qad ja‘alallāhu likulli syai'in qadrā(n).",
     translation: {
-      id: 'Dan memberinya rezeki dari arah yang tiada disangka-sangkanya. Dan barangsiapa yang bertawakkal kepada Allah niscaya Allah akan mencukupkan (keperluan)nya. Sesungguhnya Allah melaksanakan urusan yang (dikehendaki)Nya. Sesungguhnya Allah telah mengadakan ketentuan bagi tiap-tiap sesuatu.',
+      id: 'Dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.',
       en: 'And will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.',
     },
     reflection: {
@@ -135,7 +135,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/65/3',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -151,9 +151,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ',
     transliteration:
-      "Laa yukalliful-laahu nafsan illaa wus'ahaa; lahaa maa kasabat wa 'alaihaa maktasabat; Rabbanaa la tu'aakhiznaa in naseenaaa aw akhtaanaa; Rabbanaa wa laa tahmil-'alainaaa isran kamaa hamaltahoo 'alal-lazeena min qablinaa; Rabbanaa wa laa tuhammilnaa maa laa taaqata lanaa bih wa'fu 'annaa waghfir lanaa warhamnaa; Anta mawlaanaa fansurnaa 'alal qawmil kaafireen",
+      "Lā yukallifullāhu nafsan illā wus‘ahā, lahā mā kasabat wa ‘alaihā maktasabat, rabbanā lā tu'ākhiżnā in nasīnā au akhṭa'nā, rabbanā wa lā taḥmil ‘alainā iṣran kamā ḥamaltahū ‘alal-lażīna min qablinā, rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih(ī), wa‘fu ‘annā, wagfir lanā, warḥamnā, anta maulānā fanṣurnā ‘alal qaumil-kāfirīn(a).",
     translation: {
-      id: 'Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. Ia mendapat pahala (dari kebajikan) yang diusahakannya dan ia mendapat siksa (dari kejahatan) yang dikerjakannya. (Mereka berdoa): "Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami tersalah. Ya Tuhan kami, janganlah Engkau bebankan kepada kami beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tak sanggup kami memikulnya. Beri maaflah kami; ampunilah kami; dan rahmatilah kami. Engkaulah Penolong kami, maka tolonglah kami terhadap kaum yang kafir".',
+      id: 'Allah tidak membebani seseorang, kecuali menurut kesanggupannya. Baginya ada sesuatu (pahala) dari (kebajikan) yang diusahakannya dan terhadapnya ada (pula) sesuatu (siksa) atas (kejahatan) yang diperbuatnya. (Mereka berdoa,) “Wahai Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami salah. Wahai Tuhan kami, janganlah Engkau bebani kami dengan beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Wahai Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami. Maka, tolonglah kami dalam menghadapi kaum kafir.”',
       en: 'Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. "Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people."',
     },
     reflection: {
@@ -172,7 +172,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/2/286',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -187,9 +187,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['tired', 'heartbroken'],
     arabic: 'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ',
     transliteration:
-      "Yaaa ayyuhal laazeena aamanus ta'eenoo bissabri was Salaah; innal laaha ma'as-saabireen",
+      'Yā ayyuhal-lażīna āmanusta‘īnū biṣ-ṣabri waṣ-ṣalāh(ti), innallāha ma‘aṣ-ṣābirīn(a).',
     translation: {
-      id: 'Hai orang-orang yang beriman, jadikanlah sabar dan shalat sebagai penolongmu, sesungguhnya Allah beserta orang-orang yang sabar.',
+      id: 'Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya Allah beserta orang-orang yang sabar.',
       en: 'O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.',
     },
     reflection: {
@@ -208,7 +208,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/2/153',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -222,9 +222,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['tired', 'heartbroken'],
     arabic: 'وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ',
-    transliteration: "Wa laa tahinoo wa laa tahzanoo wa antumul a'lawna in kuntum mu'mineen",
+    transliteration: "Wa lā tahinū wa lā taḥzanū wa antumul-a‘launa in kuntum mu'minīn(a).",
     translation: {
-      id: 'Janganlah kamu bersikap lemah, dan janganlah (pula) kamu bersedih hati, padahal kamulah orang-orang yang paling tinggi (derajatnya), jika kamu orang-orang yang beriman.',
+      id: 'Janganlah kamu (merasa) lemah dan jangan (pula) bersedih hati, padahal kamu paling tinggi (derajatnya) jika kamu orang-orang mukmin.',
       en: 'So do not weaken and do not grieve, and you will be superior if you are [true] believers.',
     },
     reflection: {
@@ -243,7 +243,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/3/139',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -258,9 +258,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['tired', 'unmotivated'],
     arabic: 'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱصْبِرُوا۟ وَصَابِرُوا۟ وَرَابِطُوا۟ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ',
     transliteration:
-      "Yaaa aiyuhal lazeena aamanus biroo wa saabiroo wa raabitoo wattaqul laaha la'allakum tuflihoon",
+      'Yā ayyuhal-lażīna āmanuṣbirū wa ṣābirū wa rabiṭū, wattaqullāha la‘allakum tufliḥūn(a).',
     translation: {
-      id: 'Hai orang-orang yang beriman, bersabarlah kamu dan kuatkanlah kesabaranmu dan tetaplah bersiap siaga (di perbatasan negerimu) dan bertakwalah kepada Allah, supaya kamu beruntung.',
+      id: 'Wahai orang-orang yang beriman, bersabarlah kamu, kuatkanlah kesabaranmu, tetaplah bersiap siaga di perbatasan (negerimu), dan bertakwalah kepada Allah agar kamu beruntung.',
       en: 'O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful.',
     },
     reflection: {
@@ -279,7 +279,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/3/200',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -293,9 +293,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['heartbroken', 'anxious'],
     arabic: 'مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ',
-    transliteration: "Ma wad da'aka rabbuka wa ma qalaa",
+    transliteration: 'Mā wadda‘aka rabbuka wa mā qalā.',
     translation: {
-      id: 'Tuhanmu tiada meninggalkan kamu dan tiada (pula) benci kepadamu.',
+      id: 'Tuhanmu (Nabi Muhammad) tidak meninggalkan dan tidak (pula) membencimu.',
       en: 'Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you].',
     },
     reflection: {
@@ -314,7 +314,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/93/3',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -328,9 +328,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['heartbroken', 'unmotivated'],
     arabic: 'وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ',
-    transliteration: 'Walal-aakhiratu khairul laka minal-oola',
+    transliteration: 'Wa lal-ākhiratu khairul laka minal-ūlā.',
     translation: {
-      id: 'Dan sesungguhnya hari kemudian itu lebih baik bagimu daripada yang sekarang (permulaan).',
+      id: 'Sungguh, akhirat itu lebih baik bagimu daripada yang permulaan (dunia).',
       en: 'And the Hereafter is better for you than the first [life].',
     },
     reflection: {
@@ -349,7 +349,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/93/4',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -364,10 +364,10 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['heartbroken', 'anxious'],
     arabic: 'قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ',
     transliteration:
-      "Qaala innamaaa ashkoo bassee wa huzneee ilal laahi wa a'lamu minal laahi maa laa ta'lamoon",
+      'Qāla innamā asykū baṡṡī wa ḥuznī ilallāhi wa a‘lamu minallāhi mā lā ta‘lamūn(a).',
     translation: {
-      id: 'Ya\'qub menjawab: "Sesungguhnya hanyalah kepada Allah aku mengadukan kesusahan dan kesedihanku, dan aku mengetahui dari Allah apa yang kamu tiada mengetahuinya".',
-      en: 'He said, "I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know.',
+      id: 'Dia (Ya‘qub) menjawab, “Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku. Aku mengetahui dari Allah apa yang tidak kamu ketahui.”',
+      en: 'He said, "I only complain of my suffering and my grief to Allah, and I know from Allah that which you do not know."',
     },
     reflection: {
       id: 'Tidak apa-apa mencurahkan seluruh tangis dan sesakmu hanya kepada Allah—Dia paling memahami luka yang tak terucap.',
@@ -385,7 +385,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/12/86',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -401,9 +401,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌۭ لَّكُمْ ۖ وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًۭٔا وَهُوَ خَيْرٌۭ لَّكُمْ ۖ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًۭٔا وَهُوَ شَرٌّۭ لَّكُمْ ۗ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ',
     transliteration:
-      "Kutiba alaikumulqitaalu wa huwa kurhullakum wa 'asaaa an takrahoo shai'anw wa huwa khairullakum wa 'asaaa an tuhibbo shai'anw wa huwa sharrullakum; wallaahu ya'lamu wa antum laa ta'lamoon",
+      "Kutiba ‘alaikumul-qitālu wa huwa kurhul lakum, wa ‘asā an takrahū syai'aw wa huwa khairul lakum, wa ‘asā an tuḥibbū syai'aw wa huwa syarrul lakum, wallāhu ya‘lamu wa antum lā ta‘lamūn(a).",
     translation: {
-      id: 'Diwajibkan atas kamu berperang, padahal berperang itu adalah sesuatu yang kamu benci. Boleh jadi kamu membenci sesuatu, padahal ia amat baik bagimu, dan boleh jadi (pula) kamu menyukai sesuatu, padahal ia amat buruk bagimu; Allah mengetahui, sedang kamu tidak mengetahui.',
+      id: 'Diwajibkan atasmu berperang, padahal itu kamu benci. Boleh jadi kamu membenci sesuatu, padahal itu baik bagimu dan boleh jadi kamu menyukai sesuatu, padahal itu buruk bagimu. Allah mengetahui, sedangkan kamu tidak mengetahui.',
       en: 'Fighting has been enjoined upon you while it is hateful to you. But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allah Knows, while you know not.',
     },
     reflection: {
@@ -422,7 +422,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/2/216',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -438,9 +438,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'لَهُۥ مُعَقِّبَٰتٌۭ مِّنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ يَحْفَظُونَهُۥ مِنْ أَمْرِ ٱللَّهِ ۗ إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ ۗ وَإِذَآ أَرَادَ ٱللَّهُ بِقَوْمٍۢ سُوٓءًۭا فَلَا مَرَدَّ لَهُۥ ۚ وَمَا لَهُم مِّن دُونِهِۦ مِن وَالٍ',
     transliteration:
-      "Lahoo mu'aqqibaatum mim baini yadaihi wa min khalfihee yahfazoonahoo min amril laah; innal laaha laa yughaiyiru maa biqawmin hattaa yughaiyiroo maa bianfusihim; wa izaaa araadal laahu biqawmin sooo'an falaa maradda lah; wa maa lahum min dooniheeminw waal",
+      "Lahū mu‘aqqibātum mim baini yadaihi wa min khalfihī yaḥfaẓūnahū min amrillāh(i), innallāha lā yugayyiru mā biqaumin ḥattā yugayyirū mā bi'anfusihim, wa iżā arādallāhu biqaumin sū'an falā maradda lah(ū), wa mā lahum min dūnihī miw wāl(in).",
     translation: {
-      id: 'Bagi manusia ada malaikat-malaikat yang selalu mengikutinya bergiliran, di muka dan di belakangnya, mereka menjaganya atas perintah Allah. Sesungguhnya Allah tidak merubah keadaan sesuatu kaum sehingga mereka merubah keadaan yang ada pada diri mereka sendiri. Dan apabila Allah menghendaki keburukan terhadap sesuatu kaum, maka tak ada yang dapat menolaknya; dan sekali-kali tak ada pelindung bagi mereka selain Dia.',
+      id: 'Baginya (manusia) ada (malaikat-malaikat) yang menyertainya secara bergiliran dari depan dan belakangnya yang menjaganya atas perintah Allah. Sesungguhnya Allah tidak mengubah keadaan suatu kaum hingga mereka mengubah apa yang ada pada diri mereka. Apabila Allah menghendaki keburukan terhadap suatu kaum, tidak ada yang dapat menolaknya, dan sekali-kali tidak ada pelindung bagi mereka selain Dia.',
       en: 'For each one are successive [angels] before and behind him who protect him by the decree of Allah. Indeed, Allah will not change the condition of a people until they change what is in themselves. And when Allah intends for a people ill, there is no repelling it. And there is not for them besides Him any patron.',
     },
     reflection: {
@@ -459,7 +459,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/13/11',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -473,10 +473,10 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['unmotivated', 'tired'],
     arabic: 'وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ',
-    transliteration: "Wa al laisa lil insaani illaa maa sa'aa",
+    transliteration: 'Wa al laisa lil-insāni illā mā sa‘ā.',
     translation: {
-      id: 'dan bahwasanya seorang manusia tiada memperoleh selain apa yang telah diusahakannya,',
-      en: 'And that there is not for man except that [good] for which he strives',
+      id: 'Bahwa manusia hanya memperoleh apa yang telah diusahakannya.',
+      en: 'And that there is not for man except that [good] for which he strives.',
     },
     reflection: {
       id: 'Tidak ada keringat dan ikhtiar tulus yang sia-sia di sisi Allah; teruskan langkahmu dengan penuh keyakinan.',
@@ -494,7 +494,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/53/39',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -509,9 +509,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['unmotivated', 'tired'],
     arabic: 'وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ',
     transliteration:
-      "Wallazeena jaahadoo feenaa lanahdiyannahum subulana; wa innal laaha lama'al muhsineen",
+      'Wal-lażīna jāhadū fīnā lanahdiyannahum subulanā, wa innallāha lama‘al-muḥsinīn(a).',
     translation: {
-      id: 'Dan orang-orang yang berjihad untuk (mencari keridhaan) Kami, benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Dan sesungguhnya Allah benar-benar beserta orang-orang yang berbuat baik.',
+      id: 'Orang-orang yang berusaha dengan sungguh-sungguh untuk (mencari keridaan) Kami benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Sesungguhnya Allah benar-benar bersama orang-orang yang berbuat kebaikan.',
       en: 'And those who strive for Us - We will surely guide them to Our ways. And indeed, Allah is with the doers of good.',
     },
     reflection: {
@@ -530,7 +530,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/29/69',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -544,9 +544,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['unmotivated'],
     arabic: 'فَإِذَا فَرَغْتَ فَٱنصَبْ',
-    transliteration: 'Fa iza faragh ta fansab',
+    transliteration: 'Fa iżā faragta fanṣab.',
     translation: {
-      id: 'Maka apabila kamu telah selesai (dari sesuatu urusan), kerjakanlah dengan sungguh-sungguh (urusan) yang lain,',
+      id: 'Apabila engkau telah selesai (dengan suatu kebajikan), teruslah bekerja keras (untuk kebajikan yang lain).',
       en: 'So when you have finished [your duties], then stand up [for worship].',
     },
     reflection: {
@@ -565,7 +565,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/94/7',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -580,10 +580,10 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['grateful'],
     arabic: 'وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌۭ',
     transliteration:
-      "Wa iz ta azzana Rabbukum la'in shakartum la azeedannakum wa la'in kafartum inn'azaabee lashadeed",
+      "Wa iż ta'ażżana rabbukum la'in syakartum la'azīdannakum wa la'in kafartum inna ‘ażābī lasyadīd(un).",
     translation: {
-      id: 'Dan (ingatlah juga), tatkala Tuhanmu memaklumkan; "Sesungguhnya jika kamu bersyukur, pasti Kami akan menambah (nikmat) kepadamu, dan jika kamu mengingkari (nikmat-Ku), maka sesungguhnya azab-Ku sangat pedih".',
-      en: "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.' \"",
+      id: '(Ingatlah) ketika Tuhanmu memaklumkan, “Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu, tetapi jika kamu mengingkari (nikmat-Ku), sesungguhnya azab-Ku benar-benar sangat keras.”',
+      en: "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'",
     },
     reflection: {
       id: 'Syukur bukan sekadar reaksi saat nikmat melimpah, melainkan kunci yang menjaga dan melipatgandakan keberkahan hidupmu.',
@@ -601,7 +601,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/14/7',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -615,9 +615,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['grateful', 'anxious'],
     arabic: 'فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ',
-    transliteration: 'Fazkurooneee azkurkum washkuroo lee wa laa takfuroon',
+    transliteration: 'Fażkurūnī ażkurkum wasykurū lī wa lā takfurūn(i).',
     translation: {
-      id: 'Karena itu, ingatlah kamu kepada-Ku niscaya Aku ingat (pula) kepadamu, dan bersyukurlah kepada-Ku, dan janganlah kamu mengingkari (nikmat)-Ku.',
+      id: 'Maka, ingatlah kepada-Ku, Aku pun akan ingat kepadamu. Bersyukurlah kepada-Ku dan janganlah kamu ingkar kepada-Ku.',
       en: 'So remember Me; I will remember you. And be grateful to Me and do not deny Me.',
     },
     reflection: {
@@ -636,7 +636,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/2/152',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -650,9 +650,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['grateful'],
     arabic: 'وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌۭ رَّحِيمٌۭ',
-    transliteration: "Wa in ta'uddoo ni'matal laahi laa tuhsoohaa; innal laaha la Ghafoorur Raheem",
+    transliteration: 'Wa in ta‘uddū ni‘matallāhi lā tuḥṣūhā, innallāha lagafūrur raḥīm(un).',
     translation: {
-      id: 'Dan jika kamu menghitung-hitung nikmat Allah, niscaya kamu tak dapat menentukan jumlahnya. Sesungguhnya Allah benar-benar Maha Pengampun lagi Maha Penyayang.',
+      id: 'Jika kamu menghitung nikmat Allah, niscaya kamu tidak akan mampu menghitungnya. Sesungguhnya Allah benar-benar Maha Pengampun lagi Maha Penyayang.',
       en: 'And if you should count the favors of Allah, you could not enumerate them. Indeed, Allah is Forgiving and Merciful.',
     },
     reflection: {
@@ -671,7 +671,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/16/18',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -685,9 +685,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     type: 'quran',
     moods: ['grateful'],
     arabic: 'فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ',
-    transliteration: "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+    transliteration: "Fa bi'ayyi ālā'i rabbikumā tukażżibān(i).",
     translation: {
-      id: 'Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?',
+      id: 'Maka, nikmat Tuhanmu manakah yang kamu dustakan (wahai jin dan manusia)?',
       en: 'So which of the favors of your Lord would you deny?',
     },
     reflection: {
@@ -706,7 +706,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/55/13',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -722,9 +722,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ',
     transliteration:
-      "Qul yaa'ibaadiyal lazeena asrafoo 'alaaa anfusihim laa taqnatoo mirrahmatil laah; innal laaha yaghfiruz zunooba jamee'aa; innahoo Huwal Ghafoorur Raheem",
+      'Qul yā ‘ibādiyal-lażīna asrafū ‘alā anfusihim lā taqnaṭū mir raḥmatillāh(i), innallāha yagfiruż-żunūba jamī‘ā(n), innahū huwal-gafūrur-raḥīm(u).',
     translation: {
-      id: 'Katakanlah: "Hai hamba-hamba-Ku yang malampaui batas terhadap diri mereka sendiri, janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa-dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang.',
+      id: 'Katakanlah (Nabi Muhammad), “Wahai hamba-hamba-Ku yang melampaui batas (dengan menzalimi) dirinya sendiri, janganlah berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang.”',
       en: 'Say, "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful."',
     },
     reflection: {
@@ -743,7 +743,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/39/53',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -759,9 +759,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ',
     transliteration:
-      "Yaaa ayyuhal lazeena aammano toobooo ilal laahi tawbatan nasoohan 'asaa rabbukum any-yukaffira 'ankum sayyi aatikum wa yudkhilakum jannaatin tajree min tahtihal anhaaru yawma laa yukhzil laahun nabiyya wallazeena aamanoo ma'ahoo nooruhum yas'aa baina aydeehim wa bi aymaanihim yaqooloona rabbanaaa atmim lanaa nooranaa waghfir lana innaka 'alaa kulli shai'in qadeer",
+      "Yā ayyuhal-lażīna āmanū tūbū ilallāhi taubatan naṣūḥā(n), ‘asā rabbukum ay yukaffira ‘ankum sayyi'ātikum wa yudkhilakum jannātin tajrī min taḥtihal-anhār(u), yauma lā yukhzillāhun-nabiyya wal-lażīna āmanū ma‘ah(ū), nūruhum yas‘ā baina aidīhim wa bi'aimānihim yaqūlūna rabbanā atmim lanā nūranā wagfir lanā, innaka ‘alā kulli syai'in qadīr(un).",
     translation: {
-      id: 'Hai orang-orang yang beriman, bertaubatlah kepada Allah dengan taubatan nasuhaa (taubat yang semurni-murninya). Mudah-mudahan Rabbmu akan menutupi kesalahan-kesalahanmu dan memasukkanmu ke dalam jannah yang mengalir di bawahnya sungai-sungai, pada hari ketika Allah tidak menghinakan Nabi dan orang-orang mukmin yang bersama dia; sedang cahaya mereka memancar di hadapan dan di sebelah kanan mereka, sambil mereka mengatakan: "Ya Rabb kami, sempurnakanlah bagi kami cahaya kami dan ampunilah kami; Sesungguhnya Engkau Maha Kuasa atas segala sesuatu".',
+      id: 'Wahai orang-orang yang beriman, bertobatlah kepada Allah dengan tobat yang semurni-murninya. Mudah-mudahan Tuhanmu akan menghapus kesalahan-kesalahanmu dan memasukkanmu ke dalam surga yang mengalir di bawahnya sungai-sungai pada hari ketika Allah tidak menghinakan Nabi dan orang-orang yang beriman bersamanya. Cahaya mereka memancar di hadapan dan di sebelah kanannya. Mereka berkata, “Ya Tuhan kami, sempurnakanlah untuk kami cahaya kami dan ampunilah kami. Sesungguhnya Engkau Maha Kuasa atas segala sesuatu.”',
       en: 'O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow [on] the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will proceed before them and on their right; they will say, "Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent."',
     },
     reflection: {
@@ -780,7 +780,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/66/8',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -795,9 +795,9 @@ export const QURAN_QUOTES: readonly Quote[] = [
     moods: ['repentant', 'heartbroken'],
     arabic: 'إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلًۭا صَٰلِحًۭا فَأُو۟لَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمْ حَسَنَٰتٍۢ ۗ وَكَانَ ٱللَّهُ غَفُورًۭا رَّحِيمًۭا',
     transliteration:
-      "Illaa man taaba wa 'aamana wa 'amila 'amalan saalihan fa ulaaa'ika yubad dilul laahu saiyi aatihim hasanaat; wa kaanal laahu Ghafoorar Raheemaa",
+      "Illā man tāba wa āmana wa ‘amila ‘amalan ṣāliḥan fa ulā'ika yubaddilullāhu sayyi'ātihim ḥasanāt(in), wa kānallāhu gafūrar raḥīmā(n).",
     translation: {
-      id: 'kecuali orang-orang yang bertaubat, beriman dan mengerjakan amal saleh; maka itu kejahatan mereka diganti Allah dengan kebajikan. Dan adalah Allah maha Pengampun lagi Maha Penyayang.',
+      id: 'Kecuali, orang yang bertobat, beriman, dan beramal saleh. Maka, Allah mengganti kejahatan mereka (dengan) kebaikan. Allah Maha Pengampun lagi Maha Penyayang.',
       en: 'Except for those who repent, believe and do righteous work. For them Allah will replace their evil deeds with good. And ever is Allah Forgiving and Merciful.',
     },
     reflection: {
@@ -816,7 +816,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/25/70',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },
@@ -832,10 +832,10 @@ export const QURAN_QUOTES: readonly Quote[] = [
     arabic:
       'وَأَنِ ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ يُمَتِّعْكُم مَّتَٰعًا حَسَنًا إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى وَيُؤْتِ كُلَّ ذِى فَضْلٍۢ فَضْلَهُۥ ۖ وَإِن تَوَلَّوْا۟ فَإِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍۢ كَبِيرٍ',
     transliteration:
-      "Wa anis taghfiroo Rabbakum summa toobooo ilaihi yumatti'kum mataa'an hasanan ilaaa ajalim musammanw wa yu'ti kulla zee fadlin fadlahoo wa in tawallaw fa inneee akhaafu 'alaikum 'azaaba Yawmin Kabeer",
+      "Wa anistagfirū rabbakum ṡumma tūbū ilaihi yumatti‘kum matā‘an ḥasanan ilā ajalim musammaw wa yu'ti kulla żī faḍlin faḍlah(ū), wa in tawallau fa innī akhāfu ‘alaikum ‘ażāba yaumin kabīr(in).",
     translation: {
-      id: 'dan hendaklah kamu meminta ampun kepada Tuhanmu dan bertaubat kepada-Nya. (Jika kamu mengerjakan yang demikian), niscaya Dia akan memberi kenikmatan yang baik (terus menerus) kepadamu sampai kepada waktu yang telah ditentukan dan Dia akan memberikan kepada tiap-tiap orang yang mempunyai keutamaan (balasan) keutamaannya. Jika kamu berpaling, maka sesungguhnya aku takut kamu akan ditimpa siksa hari kiamat.',
-      en: 'And [saying], "Seek forgiveness of your Lord and repent to Him, [and] He will let you enjoy a good provision for a specified term and give every doer of favor his favor. But if you turn away, then indeed, I fear for you the punishment of a great Day.',
+      id: 'Mohonlah ampunan kepada Tuhanmu kemudian bertobatlah kepada-Nya, niscaya Dia akan memberi kesenangan yang baik kepadamu (di dunia) sampai waktu yang telah ditentukan (kematian) dan memberikan pahala-Nya (di akhirat) kepada setiap orang yang beramal saleh. Jika kamu berpaling, sesungguhnya aku takut kamu (akan) ditimpa azab pada hari yang besar (kiamat).',
+      en: 'And [saying], "Seek forgiveness of your Lord and repent to Him, [and] He will let you enjoy a good provision for a specified term and give every doer of favor his favor. But if you turn away, then indeed, I fear for you the punishment of a great Day."',
     },
     reflection: {
       id: 'Istighfar dan taubat bukan tanda kelemahan, melainkan jalan ketenangan dan pintu turunnya kebaikan dalam hidup.',
@@ -853,7 +853,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url: 'https://quran.com/11/3',
       translation_source: {
-        id: 'Kemenag RI',
+        id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
     },

@@ -44,7 +44,7 @@ export const QuoteVerificationSchema = z
     status: z.literal('verified').openapi({ example: 'verified' }),
     reference_url: z.url().openapi({ example: 'https://quran.com/94/5' }),
     translation_source: z.object({
-      id: z.string().trim().min(1).openapi({ example: 'Kemenag RI' }),
+      id: z.string().trim().min(1).openapi({ example: 'Kemenag RI (2019)' }),
       en: z.string().trim().min(1).openapi({ example: 'Saheeh International' }),
     }),
   })
@@ -71,7 +71,7 @@ export const QuoteSchema = z
       .trim()
       .min(1)
       .nullable()
-      .openapi({ example: "Fa inna ma'al 'usri yusra" }),
+      .openapi({ example: "Fa'inna ma‘al-‘usri yusrā(n)." }),
     translation: BilingualTextSchema,
     reflection: QuoteReflectionSchema,
     source: QuoteSourceSchema,

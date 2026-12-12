@@ -7,10 +7,11 @@ export const HADITH_QUOTES: readonly Quote[] = [
     moods: ['unmotivated', 'repentant'],
     arabic:
       'إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ',
-    transliteration: "Innamal a'maalu bin-niyyaat, wa innamaa likullimri'in maa nawaa.",
+    transliteration:
+      "Innamal a'maalu bin-niyyaat, wa innamaa likullimri'in maa nawaa, faman kaanat hijratuhu ilaa dunyaa yushiibuhaa aw ilaa imra'atin yankihuhaa, fahijratuhu ilaa maa haajara ilaih.",
     translation: {
-      id: 'Sesungguhnya setiap amal tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan balasan sesuai dengan apa yang ia niatkan.',
-      en: 'The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended.',
+      id: 'Sesungguhnya setiap amal tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan balasan sesuai dengan apa yang ia niatkan. Barangsiapa hijrahnya demi dunia yang ingin ia raih atau demi wanita yang ingin ia nikahi, maka hijrahnya kepada apa yang ia niatkan itu.',
+      en: 'The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. So whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.',
     },
     reflection: {
       id: 'Saat semangat mulai goyah, periksa dan luruskan kembali niatmu—aktivitas sederhana pun bernilai ibadah ketika diniatkan karena Allah.',
@@ -83,8 +84,8 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Saddiduu wa qaaribuu, wa'lamuu an lan yudkhila ahadakum 'amaluhul jannah, wa anna ahabbal a'maali adwamuhaa ilallaahi wa in qalla.",
     translation: {
-      id: 'Beramallah dengan lurus, bersungguh-sungguhlah mendekati kesempurnaan, dan ketahuilah bahwa amalan yang paling dicintai Allah adalah yang paling konsisten meskipun sedikit.',
-      en: 'Do good deeds properly, sincerely, and moderately, and know that the most beloved deed to Allah is the most regular and constant, even if it is small.',
+      id: 'Beramallah dengan lurus, bersungguh-sungguhlah mendekati kesempurnaan, dan ketahuilah bahwa amal seseorang di antara kalian tidak akan memasukkannya ke dalam surga (semata-mata karena amalnya), serta sesungguhnya amalan yang paling dicintai Allah adalah yang paling konsisten meskipun sedikit.',
+      en: 'Do good deeds properly, sincerely, and moderately, and know that your deeds alone will not make any of you enter Paradise, and that the most beloved deed to Allah is the most regular and constant, even if it is small.',
     },
     reflection: {
       id: 'Kamu tidak harus langsung melakukan hal raksasa hari ini; satu kebaikan kecil yang terus dijaga jauh lebih dicintai Allah.',
@@ -190,10 +191,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ، وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً',
     transliteration:
-      'Yaquulullaahu ta’aalaa: Anaa ‘inda zhanni ‘abdii bii, wa anaa ma’ahu idzaa dzakaranii...',
+      'Yaquulullaahu ta’aalaa: Anaa ‘inda zhanni ‘abdii bii, wa anaa ma’ahu idzaa dzakaranii, fa in dzakaranii fii nafsihi dzakartuhu fii nafsii, wa in dzakaranii fii mala’in dzakartuhu fii mala’in khairin minhum, wa in taqarraba ilayya bisyibrin taqarrabtu ilaihi dziraa’an, wa in taqarraba ilayya dziraa’an taqarrabtu ilaihi baa’an, wa in ataanii yamsyii ataituhu harwalah.',
     translation: {
-      id: 'Allah Ta’ala berfirman: Aku sesuai dengan prasangka hamba-Ku terhadap-Ku, dan Aku bersamanya apabila ia mengingat-Ku. Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta; dan jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.',
-      en: 'Allah says: I am just as My slave thinks I am, and I am with him when he remembers Me. If he comes one span nearer to Me, I go one cubit nearer to him; and if he comes to Me walking, I go to him running.',
+      id: 'Allah Ta’ala berfirman: Aku sesuai dengan prasangka hamba-Ku terhadap-Ku, dan Aku bersamanya apabila ia mengingat-Ku. Jika ia mengingat-Ku dalam dirinya, Aku mengingatnya dalam diri-Ku; dan jika ia mengingat-Ku di dalam suatu majelis, Aku mengingatnya di dalam majelis yang lebih baik dari mereka. Jika ia mendekat kepada-Ku sejengkal, Aku mendekat kepadanya sehasta; jika ia mendekat kepada-Ku sehasta, Aku mendekat kepadanya sedepa; dan jika ia datang kepada-Ku dengan berjalan, Aku datang kepadanya dengan berlari kecil.',
+      en: 'Allah the Almighty says: I am just as My servant thinks I am, and I am with him when he remembers Me. If he remembers Me in himself, I remember him in Myself; and if he remembers Me in a gathering, I remember him in a gathering better than theirs. If he comes one span nearer to Me, I go one cubit nearer to him; if he comes one cubit nearer to Me, I go a fathom (two outstretched arms) nearer to him; and if he comes to Me walking, I go to him running.',
     },
     reflection: {
       id: 'Berbaik sangkalah kepada Allah hari ini; satu langkah kecilmu mendekat kepada-Nya akan disambut dengan rahmat yang jauh lebih cepat.',
@@ -299,10 +300,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ',
     transliteration:
-      '‘Ajaban li-amril mu’mini inna amrahu kullahu khair, in ashaabathu sarraa’u syakara fakaana khairan lahu, wa in ashaabathu dharraa’u shabara fakaana khairan lahu.',
+      '‘Ajaban li-amril mu’mini inna amrahu kullahu khair, wa laisa dzaaka li-ahadin illaa lil-mu’min, in ashaabathu sarraa’u syakara fakaana khairan lahu, wa in ashaabathu dharraa’u shabara fakaana khairan lahu.',
     translation: {
-      id: 'Sungguh menakjubkan urusan seorang mukmin, seluruh urusannya adalah kebaikan. Jika ia mendapat kelapangan, ia bersyukur maka itu baik baginya; dan jika ia tertimpa kesulitan, ia bersabar maka itu pun baik baginya.',
-      en: 'Wondrous is the affair of a believer, for there is good in every affair of his. If delight comes to him, he is grateful and that is good for him; and if hardship afflicts him, he endures it patiently and that is good for him.',
+      id: 'Sungguh menakjubkan urusan seorang mukmin, sesungguhnya seluruh urusannya adalah kebaikan, dan hal itu tidak dimiliki oleh siapa pun kecuali seorang mukmin. Jika ia mendapat kelapangan, ia bersyukur maka itu baik baginya; dan jika ia tertimpa kesulitan, ia bersabar maka itu pun baik baginya.',
+      en: 'Wondrous is the affair of a believer, for there is good in every affair of his, and that is not the case for anyone except the believer. If delight comes to him, he is grateful and that is good for him; and if hardship afflicts him, he endures it patiently and that is good for him.',
     },
     reflection: {
       id: 'Dalam suka ada syukur, dalam duka ada sabar—selama hatimu terhubung dengan Allah, tidak ada musim hidup yang benar-benar merugikanmu.',
@@ -336,10 +337,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ وَفِي كُلٍّ خَيْرٌ احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ وَإِنْ أَصَابَكَ شَىْءٌ فَلاَ تَقُلْ لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا . وَلَكِنْ قُلْ قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ',
     transliteration:
-      'Al-mu’minul qawiyyu khairun wa ahabbu ilallaahi minal mu’minidh dha’iif... Ihrish ‘alaa maa yanfa’uka wasta’in billaahi wa laa ta’jiz.',
+      'Al-mu’minul qawiyyu khairun wa ahabbu ilallaahi minal mu’minidh dha’iifi wa fii kullin khair. Ihrish ‘alaa maa yanfa’uka wasta’in billaahi wa laa ta’jiz, wa in ashaabaka syai’un falaa taqul law annii fa’altu kaana kadzaa wa kadzaa, wa laakin qul qadarullaahi wa maa syaa’a fa’ala, fa inna law taftahu ‘amalasy-syaithaan.',
     translation: {
-      id: 'Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan. Bersemangatlah pada hal yang bermanfaat bagimu, mintalah pertolongan Allah, dan jangan merasa lemah. Jika sesuatu menimpamu, katakanlah: "Qadarullah wa maa syaa’a fa’ala" (Ini takdir Allah dan apa yang Dia kehendaki pasti terjadi).',
-      en: 'A strong believer is better and more beloved to Allah than a weak believer, though there is good in both. Strive for what benefits you, seek help from Allah, and do not give up. If something befalls you, say: Allah has decreed and what He wills, He does.',
+      id: 'Mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah, dan pada keduanya ada kebaikan. Bersemangatlah pada hal yang bermanfaat bagimu, mintalah pertolongan Allah, dan jangan merasa lemah. Jika sesuatu menimpamu, janganlah engkau berkata: "Seandainya aku berbuat begini, niscaya akan terjadi begini dan begitu." Akan tetapi katakanlah: "Qadarullah wa maa syaa’a fa’ala" (Ini ketetapan Allah dan apa yang Dia kehendaki pasti terjadi), karena kata "seandainya" membuka pintu perbuatan setan.',
+      en: 'A strong believer is better and more beloved to Allah than a weak believer, though there is good in both. Strive for what benefits you, seek help from Allah, and do not lose heart. If anything befalls you, do not say, "If only I had done such and such, then such and such would have happened," but rather say, "Allah has decreed and what He wills, He does," for "if only" opens the door to the work of Satan.',
     },
     reflection: {
       id: 'Berhentilah menyiksa diri dengan kata "seandainya"; fokuslah pada langkah bermanfaat yang masih bisa kamu kerjakan hari ini bersama pertolongan Allah.',
@@ -372,10 +373,11 @@ export const HADITH_QUOTES: readonly Quote[] = [
     moods: ['repentant'],
     arabic:
       'لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ حِينَ يَتُوبُ إِلَيْهِ مِنْ أَحَدِكُمْ كَانَ عَلَى رَاحِلَتِهِ بِأَرْضِ فَلاَةٍ فَانْفَلَتَتْ مِنْهُ وَعَلَيْهَا طَعَامُهُ وَشَرَابُهُ فَأَيِسَ مِنْهَا فَأَتَى شَجَرَةً فَاضْطَجَعَ فِي ظِلِّهَا قَدْ أَيِسَ مِنْ رَاحِلَتِهِ فَبَيْنَا هُوَ كَذَلِكَ إِذَا هُوَ بِهَا قَائِمَةً عِنْدَهُ فَأَخَذَ بِخِطَامِهَا ثُمَّ قَالَ مِنْ شِدَّةِ الْفَرَحِ اللَّهُمَّ أَنْتَ عَبْدِي وَأَنَا رَبُّكَ . أَخْطَأَ مِنْ شِدَّةِ الْفَرَحِ',
-    transliteration: 'Lallaahu asyaddu farahan bitawbati ‘abdihi hiina yatuubu ilaihi...',
+    transliteration:
+      'Lallaahu asyaddu farahan bitawbati ‘abdihi hiina yatuubu ilaihi min ahadikum kaana ‘alaa raahilatihi bi-ardhi falaatin fanfalatat minhu wa ‘alaihaa tha’aamuhu wa syaraabuhu fa ayisa minhaa, fa ataa syajaratan fadhthaja’a fii zhillihaa qad ayisa min raahilatihi, fabainaa huwa kadzaalika idzaa huwa bihaa qaa’imatan ‘indahu fa akhadza bikhithaamihaa tsumma qaala min syiddatil farahi: Allaahumma anta ‘abdii wa anaa rabbuka, akhtha’a min syiddatil farah.',
     translation: {
-      id: 'Sungguh Allah lebih bergembira dengan taubat hamba-Nya ketika ia bertaubat kepada-Nya melebihi kegembiraan seseorang yang kehilangan untanya beserta bekalnya di padang pasir tandus, lalu tiba-tiba unta itu kembali berdiri di hadapannya.',
-      en: 'Allah is more pleased with the repentance of His servant when he turns to Him than a traveler in a barren desert who loses his camel carrying all his food and water, despairs of life, and suddenly finds it standing right before him.',
+      id: 'Sungguh Allah lebih bergembira dengan tobat hamba-Nya ketika ia bertobat kepada-Nya melebihi kegembiraan salah seorang di antara kalian yang sedang mengendarai untanya di padang pasir tandus, lalu unta itu terlepas darinya beserta makanan dan minumannya hingga ia berputus asa. Ia pun mendatangi sebatang pohon dan berbaring di bawah naungannya dalam keadaan putus asa atas untanya. Ketika dalam keadaan demikian, tiba-tiba unta itu sudah berdiri di dekatnya. Ia segera memegang tali kekangnya lalu berkata karena luapan kegembiraan yang luar biasa: "Ya Allah, Engkau adalah hambaku dan aku adalah Tuhan-Mu." Ia keliru mengucapkannya karena saking gembiranya.',
+      en: 'Allah is more pleased with the repentance of His servant when he turns to Him than one of you who is on his camel in a barren desert, and it escapes from him carrying his food and drink, so he loses all hope of finding it. He goes to a tree and lies down in its shade, having despaired of his camel, and while he is in that state, suddenly it is standing right before him. He takes hold of its reins and says out of overwhelming joy, "O Allah, You are my servant and I am Your Lord," making this slip out of extreme joy.',
     },
     reflection: {
       id: 'Jangan pernah mengira Allah menolak kepulanganmu—setiap kali kamu bertaubat tulus, Allah menyambutmu dengan rahmat dan kegembiraan yang tak terbayangkan.',
@@ -409,10 +411,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'الطُّهُورُ شَطْرُ الإِيمَانِ وَالْحَمْدُ لِلَّهِ تَمْلأُ الْمِيزَانَ . وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلآنِ - أَوْ تَمْلأُ - مَا بَيْنَ السَّمَوَاتِ وَالأَرْضِ وَالصَّلاَةُ نُورٌ وَالصَّدَقَةُ بُرْهَانٌ وَالصَّبْرُ ضِيَاءٌ وَالْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا',
     transliteration:
-      'Ath-thuhuuru syathrul iimaan, wal hamdulillaahi tamla’ul miizaan, wash-shalaatu nuurun wash-shadaqatu burhaanun wash-shabru dhiyaa’.',
+      'Ath-thuhuuru syathrul iimaan, wal hamdulillaahi tamla’ul miizaan, wa subhaanallaahi wal hamdulillaahi tamla’aani — aw tamla’u — maa bainas-samaawaati wal ardh, wash-shalaatu nuurun wash-shadaqatu burhaanun wash-shabru dhiyaa’un wal qur’aanu hujjatun laka aw ‘alaika, kullun-naasi yaghduu fabaa’i’un nafsahu famu’tiquhaa aw muubiquhaa.',
     translation: {
-      id: 'Kesucian adalah sebagian dari iman, ucapan Alhamdulillah memenuhi timbangan amal, Subhanallah dan Alhamdulillah memenuhi ruang antara langit dan bumi, shalat adalah cahaya, sedekah adalah bukti, dan kesabaran adalah sinar.',
-      en: 'Purity is half of faith, Alhamdulillah fills the scales, SubhanAllah and Alhamdulillah fill what is between the heavens and the earth, prayer is light, charity is proof, and patience is illumination.',
+      id: 'Kesucian adalah sebagian dari iman, ucapan Alhamdulillah memenuhi timbangan amal, Subhanallah dan Alhamdulillah memenuhi ruang antara langit dan bumi, salat adalah cahaya, sedekah adalah bukti, kesabaran adalah sinar, dan Al-Qur’an adalah hujah yang membelamu atau memberatkanmu. Setiap manusia berangkat di pagi hari menjual dirinya, lalu ada yang membebaskannya dan ada pula yang membinasakannya.',
+      en: 'Purity is half of faith, Alhamdulillah fills the scales, SubhanAllah and Alhamdulillah fill what is between the heavens and the earth, prayer is light, charity is proof, patience is illumination, and the Qur’an is a proof for you or against you. All people go out early in the morning selling themselves, either setting themselves free or destroying themselves.',
     },
     reflection: {
       id: 'Ucapkan Alhamdulillah dengan hati yang hadir hari ini; satu kalimat syukur yang tulus begitu berat nilainya di timbangan Allah.',
@@ -518,10 +520,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالآخِرَةِ وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِي الدُّنْيَا وَالآخِرَةِ وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلاَّ نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَحَفَّتْهُمُ الْمَلاَئِكَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ وَمَنْ بَطَّأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ',
     transliteration:
-      "Man naffasa ‘an mu'minin kurbatan min kurabid-dunyaa naffasallaahu ‘anhu kurbatan min kurabi yawmil qiyaamah, wallaahu fii ‘awnil ‘abdi maa kaanal ‘abdu fii ‘awni akhiih.",
+      "Man naffasa ‘an mu'minin kurbatan min kurabid-dunyaa naffasallaahu ‘anhu kurbatan min kurabi yawmil qiyaamah, wa man yassara ‘alaa mu'sirin yassarallaahu ‘alaihi fid-dunyaa wal aakhirah, wa man satara musliman satarahullaahu fid-dunyaa wal aakhirah, wallaahu fii ‘awnil ‘abdi maa kaanal ‘abdu fii ‘awni akhiih, wa man salaka thariiqan yaltamisu fiihi ‘ilman sahhalallaahu lahu bihi thariiqan ilal jannah, wa majtama’a qawmun fii baitin min buyuutillaahi yatluuna kitaaballaahi wa yatadaarasuunahu bainahum illaa nazalat ‘alaihimus-sakiinatu wa ghasyiyathumur-rahmatu wa haffathumul malaa’ikatu wa dzakarahumullaahu fiiman ‘indah, wa man baththa’a bihi ‘amaluhu lam yusri’ bihi nasabuh.",
     translation: {
-      id: 'Barangsiapa melapangkan satu kesusahan seorang mukmin di dunia, niscaya Allah melapangkan baginya satu kesusahan pada hari kiamat. Dan Allah senantiasa menolong hamba-Nya selama hamba itu menolong saudaranya.',
-      en: 'Whoever relieves a believer’s distress of the distresses of this world, Allah will relieve his distress on the Day of Resurrection. And Allah remains in the aid of His servant so long as the servant aids his brother.',
+      id: 'Barangsiapa melapangkan satu kesusahan seorang mukmin di dunia, niscaya Allah melapangkan baginya satu kesusahan pada hari kiamat. Barangsiapa memudahkan orang yang kesulitan, niscaya Allah memudahkan urusannya di dunia dan di akhirat. Barangsiapa menutupi aib seorang muslim, niscaya Allah menutupi aibnya di dunia dan di akhirat. Allah senantiasa menolong hamba-Nya selama hamba itu menolong saudaranya. Barangsiapa menempuh jalan untuk mencari ilmu, niscaya Allah memudahkan baginya jalan menuju surga. Tidaklah suatu kaum berkumpul di salah satu rumah Allah (masjid) untuk membaca Kitab Allah dan saling mempelajarinya, melainkan ketenangan akan turun kepada mereka, rahmat meliputi mereka, malaikat menaungi mereka, dan Allah menyebut mereka di hadapan para malaikat di sisi-Nya. Dan barangsiapa amalnya lambat, maka nasabnya tidak dapat mempercepatnya.',
+      en: 'Whoever relieves a believer of a hardship from the hardships of this world, Allah will relieve him of a hardship from the hardships of the Day of Resurrection. Whoever makes things easy for one who is in difficulty, Allah will make things easy for him in this world and in the Hereafter. Whoever conceals the faults of a Muslim, Allah will conceal his faults in this world and in the Hereafter. Allah remains in the aid of His servant so long as the servant aids his brother. Whoever treads a path in search of knowledge, Allah will make easy for him a path to Paradise. No people gather in one of the houses of Allah, reciting the Book of Allah and studying it together, except that tranquility descends upon them, mercy covers them, the angels surround them, and Allah mentions them to those in His presence. And whoever is slowed down by his deeds will not be hastened forward by his lineage.',
     },
     reflection: {
       id: 'Salah satu cara terindah memulihkan energi saat buntu adalah meringankan beban orang lain—Allah sendiri yang akan turun tangan menolong urusanmu.',
@@ -555,10 +557,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ',
     transliteration:
-      "Ihfazhillaaha yahfazhka, ihfazhillaaha tajidhu tujaahaka, idzaa sa'alta fas'alillaah, wa idzasta’anta fasta’in billaah.",
+      "Yaa ghulaamu innii u'allimuka kalimaat: ihfazhillaaha yahfazhka, ihfazhillaaha tajidhu tujaahaka, idzaa sa'alta fas'alillaah, wa idzasta’anta fasta’in billaah, wa'lam annal ummata lawijtama’at ‘alaa an yanfa’uuka bisyai’in lam yanfa’uuka illaa bisyai’in qad katabahullaahu laka, wa lawijtama’uu ‘alaa an yadhurruuka bisyai’in lam yadhurruuka illaa bisyai’in qad katabahullaahu ‘alaika, rufi’atil aqlaamu wa jaffatish-shuhuf.",
     translation: {
-      id: 'Jagalah (batasan) Allah, niscaya Dia menjagamu. Jagalah Allah, niscaya engkau mendapati-Nya di hadapanmu. Jika engkau meminta, mintalah kepada Allah; dan jika engkau memohon pertolongan, mohonlah pertolongan kepada Allah. Ketahuilah bahwa seandainya seluruh umat berkumpul untuk memberi manfaat atau mudarat kepadamu, mereka tidak akan mampu kecuali sesuai apa yang telah Allah tetapkan.',
-      en: 'Be mindful of Allah and He will protect you. Be mindful of Allah and you will find Him before you. When you ask, ask Allah; and when you seek help, seek help from Allah. Know that if all creation gathered to benefit or harm you, they could never do so except with what Allah has already written for you.',
+      id: 'Wahai nak, sungguh aku akan mengajarimu beberapa kalimat: Jagalah (batasan) Allah, niscaya Dia menjagamu. Jagalah Allah, niscaya engkau mendapati-Nya di hadapanmu. Jika engkau meminta, mintalah kepada Allah; dan jika engkau memohon pertolongan, mohonlah pertolongan kepada Allah. Ketahuilah bahwa seandainya seluruh umat berkumpul untuk memberimu suatu manfaat, mereka tidak akan mampu memberimu manfaat kecuali dengan sesuatu yang telah Allah tetapkan bagimu; dan seandainya mereka berkumpul untuk menimpakan suatu mudarat kepadamu, mereka tidak akan mampu memudaratkanmu kecuali dengan sesuatu yang telah Allah tetapkan atasmu. Pena-pena telah diangkat dan lembaran-lembaran catatan telah kering.',
+      en: 'O boy, I will teach you some words: Be mindful of Allah and He will protect you. Be mindful of Allah and you will find Him before you. When you ask, ask Allah; and when you seek help, seek help from Allah. Know that if the entire nation gathered together to benefit you with something, they could not benefit you except with something Allah has already written for you; and if they gathered together to harm you with something, they could not harm you except with something Allah has already written against you. The pens have been lifted and the pages have dried.',
     },
     reflection: {
       id: 'Tak ada satu pun rencana manusia yang bisa menembus penjagaan Allah; tenangkan hatimu dan gantungkan harapanmu sepenuhnya kepada-Nya.',
@@ -592,10 +594,10 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic:
       'قَالَ اللَّهُ يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ عَلَى مَا كَانَ فِيكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ لَوْ بَلَغَتْ ذُنُوبُكَ عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتَنِي غَفَرْتُ لَكَ وَلاَ أُبَالِي يَا ابْنَ آدَمَ إِنَّكَ لَوْ أَتَيْتَنِي بِقُرَابِ الأَرْضِ خَطَايَا ثُمَّ لَقِيتَنِي لاَ تُشْرِكُ بِي شَيْئًا لأَتَيْتُكَ بِقُرَابِهَا مَغْفِرَةً',
     transliteration:
-      "Yaa bna Aadama innaka maa da'awtanii wa rajawtanii ghafartu laka ‘alaa maa kaana fiika wa laa ubaalii...",
+      "Qaalallaahu: Yaa bna Aadama innaka maa da'awtanii wa rajawtanii ghafartu laka ‘alaa maa kaana fiika wa laa ubaalii. Yaa bna Aadama law balaghat dzunuubuka ‘anaanas-samaa’i tsummastaghfartanii ghafartu laka wa laa ubaalii. Yaa bna Aadama innaka law ataitanii biquraabil ardhi khathaayaa tsumma laqiitanii laa tusyriku bii syai’an la-ataituka biquraabihaa maghfirah.",
     translation: {
-      id: 'Allah berfirman: Wahai anak Adam, selama engkau berdoa dan berharap kepada-Ku, Aku ampuni dosa apa pun yang ada padamu dan Aku tidak peduli (seberapa besarnya). Wahai anak Adam, seandainya dosa-dosamu mencapai awan di langit lalu engkau memohon ampun kepada-Ku, niscaya Aku ampuni.',
-      en: 'Allah said: O son of Adam, as long as you call upon Me and hope in Me, I will forgive you for whatever you have done and I do not mind. O son of Adam, were your sins to reach the clouds of the sky and then you sought forgiveness from Me, I would forgive you.',
+      id: 'Allah berfirman: Wahai anak Adam, selama engkau berdoa dan berharap kepada-Ku, Aku ampuni dosa apa pun yang ada padamu dan Aku tidak peduli (seberapa besarnya). Wahai anak Adam, seandainya dosa-dosamu mencapai awan di langit lalu engkau memohon ampun kepada-Ku, niscaya Aku ampuni dan Aku tidak peduli. Wahai anak Adam, seandainya engkau datang kepada-Ku dengan membawa kesalahan sepenuh bumi lalu engkau menemui-Ku dalam keadaan tidak menyekutukan-Ku dengan sesuatu apa pun, niscaya Aku akan mendatangimu dengan ampunan sepenuh bumi pula.',
+      en: 'Allah said: O son of Adam, as long as you call upon Me and hope in Me, I will forgive you for whatever you have done and I do not mind. O son of Adam, were your sins to reach the clouds of the sky and then you sought forgiveness from Me, I would forgive you and I do not mind. O son of Adam, were you to come to Me with sins nearly as great as the earth and then meet Me not associating anything with Me, I would come to you with forgiveness nearly as great as it.',
     },
     reflection: {
       id: 'Sekalipun kesalahanmu terasa setinggi langit, harapan dan doa tulusmu kepada Allah selalu cukup untuk membuka lembaran ampunan-Nya.',
