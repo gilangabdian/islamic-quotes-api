@@ -49,15 +49,17 @@ See the [Contributing Guide](CONTRIBUTING.md).
 - [Ana Al-Muslim API](https://anaalmuslim.com/api-docs)
 - [Islamic Network Quotes API](https://islamic.network/api/quotes/)
 - [HadithAPI](https://hadithapi.com/)
-- [AlQuran.cloud](https://alquran.cloud/api)
+- [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api)
+- [eQuran.id API v2](https://equran.id/apidev/v2)
 
 ## Authoritative Primary Sources
 
-- [Qur'an Kemenag (LPMQ RI)](https://quran.kemenag.go.id/)
+- [Qur'an Kemenag (LPMQ RI — 2019 Edition)](https://quran.kemenag.go.id/)
 - [Quran.com / Quran.Foundation API](https://api-docs.quran.foundation/)
 - [Tanzil.net](https://tanzil.net/)
 - [Sunnah.com](https://sunnah.com/)
 - [Dorar.net](https://dorar.net/en)
+- [Al-Maktaba Al-Shamela (Shamela.ws)](https://shamela.ws/)
 
 ## License
 

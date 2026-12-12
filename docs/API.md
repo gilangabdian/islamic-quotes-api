@@ -51,10 +51,10 @@ curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
     "id": "q-002",
     "type": "quran",
     "moods": ["anxious", "tired"],
-    "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
-    "transliteration": "Inna ma'al 'usri yusra",
+    "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+    "transliteration": "Inna ma‘al-‘usri yusrā(n).",
     "translation": {
-      "id": "sesungguhnya sesudah kesulitan itu ada kemudahan.",
+      "id": "Sesungguhnya beserta kesulitan ada kemudahan.",
       "en": "Indeed, with hardship [will be] ease."
     },
     "reflection": {
@@ -73,7 +73,7 @@ curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
       "status": "verified",
       "reference_url": "https://quran.com/94/6",
       "translation_source": {
-        "id": "Kemenag RI",
+        "id": "Kemenag RI (2019)",
         "en": "Saheeh International"
       }
     },
