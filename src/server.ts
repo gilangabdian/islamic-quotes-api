@@ -1,18 +1,20 @@
 import app from './app';
+import { logger } from './common/utils/logger';
 import { env } from './config/env';
 
 if (!env.IS_VERCEL) {
   const server = app.listen(env.PORT, () => {
-    console.log(
-      `[islamic-quotes-api] Server listening on http://localhost:${env.PORT} (${env.NODE_ENV})`,
+    logger.info(
+      { port: env.PORT, env: env.NODE_ENV },
+      `Islamic Quotes API listening on http://localhost:${env.PORT}`,
     );
   });
 
   const shutdown = (signal: NodeJS.Signals) => {
-    console.log(`[islamic-quotes-api] Received ${signal}, shutting down gracefully...`);
+    logger.info({ signal }, 'Received shutdown signal, closing server gracefully...');
     server.close((err) => {
       if (err) {
-        console.error('[islamic-quotes-api] Error during server shutdown:', err);
+        logger.error({ err }, 'Error during server shutdown');
         process.exit(1);
       }
       process.exit(0);
