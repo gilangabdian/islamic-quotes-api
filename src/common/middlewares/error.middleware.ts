@@ -1,7 +1,8 @@
 import type { ErrorRequestHandler, NextFunction, Request, Response } from 'express';
 import { ZodError } from 'zod';
-import { env } from '../../config/env';
+import { CACHE_CONTROL } from '../../config/constants';
 import { AppError } from '../errors/app-error';
+import { logger } from '../utils/logger';
 
 const TRANSPORT_PREFIXES = new Set(['body', 'query', 'params', 'path']);
 
@@ -44,6 +45,8 @@ export function notFoundMiddleware(req: Request, _res: Response, next: NextFunct
 }
 
 export const globalErrorMiddleware: ErrorRequestHandler = (err, _req, res, _next) => {
+  res.setHeader('Cache-Control', CACHE_CONTROL.NO_STORE);
+
   if (err instanceof AppError) {
     if (err.headers) {
       for (const [header, value] of Object.entries(err.headers)) {
@@ -83,9 +86,7 @@ export const globalErrorMiddleware: ErrorRequestHandler = (err, _req, res, _next
     return;
   }
 
-  if (env.NODE_ENV !== 'test') {
-    console.error('[islamic-quotes-api] Unhandled server exception:', err);
-  }
+  logger.error({ err }, 'Unhandled server exception');
 
   res.status(500).json({
     error: {
