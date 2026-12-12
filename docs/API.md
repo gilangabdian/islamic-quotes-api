@@ -1,0 +1,114 @@
+# API Reference
+
+Quick reference for the **Islamic Quotes API (v1)**. For interactive request testing and complete field-level schemas, open the live Scalar documentation at `/docs` or fetch the OpenAPI 3.1 spec at `/openapi.json`.
+
+## Base URLs
+
+- **Local Development**: `http://localhost:3000` _(start locally with `pnpm dev`)_
+- **Production (Vercel `sin1`)**: _Will be added upon v1.0.0 deployment_
+
+## Endpoints
+
+| Method | Endpoint                     | Description                                                        |
+| ------ | ---------------------------- | ------------------------------------------------------------------ |
+| `GET`  | `/`                          | API discovery index and endpoint links                             |
+| `GET`  | `/health`                    | Shallow liveness probe (`no-store`)                                |
+| `GET`  | `/openapi.json`              | Auto-generated OpenAPI 3.1 JSON specification                      |
+| `GET`  | `/docs`                      | Interactive Scalar API documentation UI                            |
+| `GET`  | `/api/v1/health`             | Readiness probe with dataset version and quote/mood counts         |
+| `GET`  | `/api/v1/quotes`             | List verified quotes with filters, keyword search, and pagination  |
+| `GET`  | `/api/v1/quotes/random`      | Get one random verified quote (supports filters & `exclude`)       |
+| `GET`  | `/api/v1/quotes/daily`       | Deterministic Quote of the Day by UTC date & optional mood         |
+| `GET`  | `/api/v1/quotes/:id`         | Get a single verified quote by ID (`q-001`, `h-001`, `s-001`)      |
+| `GET`  | `/api/v1/moods`              | List all canonical moods with bilingual ID/EN labels & quote count |
+| `GET`  | `/api/v1/moods/:slug/quotes` | List paginated verified quotes for a specific mood slug            |
+| `GET`  | `/api/v1/stats`              | Dataset totals and breakdowns by type, authenticity, and mood      |
+
+## Query Parameters
+
+| Parameter      | Endpoints                                          | Values / Format                                                           |
+| -------------- | -------------------------------------------------- | ------------------------------------------------------------------------- |
+| `mood`         | `/quotes`, `/quotes/random`, `/quotes/daily`       | `anxious`, `heartbroken`, `unmotivated`, `grateful`, `repentant`, `tired` |
+| `type`         | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `hadith`, `scholar`                                              |
+| `authenticity` | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `sahih`, `hasan`, `scholar_verified`                             |
+| `q`            | `/quotes`, `/moods/:slug/quotes`                   | Case-insensitive keyword search (max 100 chars)                           |
+| `page`         | `/quotes`, `/moods/:slug/quotes`                   | Page number, `>= 1` (default `1`)                                         |
+| `limit`        | `/quotes`, `/moods/:slug/quotes`                   | Items per page, `1..50` (default `10`)                                    |
+| `exclude`      | `/quotes/random`                                   | Comma-separated quote IDs to avoid repeats (e.g., `q-001,h-002`)          |
+| `date`         | `/quotes/daily`                                    | Valid calendar UTC date in `YYYY-MM-DD` format (defaults to today UTC)    |
+
+## Quick Examples
+
+### Fetch a Random Quote by Mood
+
+```bash
+curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
+```
+
+```json
+{
+  "data": {
+    "id": "q-002",
+    "type": "quran",
+    "moods": ["anxious", "tired"],
+    "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+    "transliteration": "Inna ma'al 'usri yusra",
+    "translation": {
+      "id": "sesungguhnya sesudah kesulitan itu ada kemudahan.",
+      "en": "Indeed, with hardship [will be] ease."
+    },
+    "reflection": {
+      "id": "Allah mengulang janji kemudahan dua kali agar hatimu benar-benar yakin bahwa masa berat ini akan berlalu.",
+      "en": "Allah repeats the promise of ease twice so your heart can rest assured that this heavy season will pass."
+    },
+    "source": {
+      "reference": "QS. Al-Insyirah: 6",
+      "book": "Al-Quran",
+      "chapter": "Al-Insyirah",
+      "number": "6",
+      "narrator": null,
+      "authenticity": "quran"
+    },
+    "verification": {
+      "status": "verified",
+      "reference_url": "https://quran.com/94/6",
+      "translation_source": {
+        "id": "Kemenag RI",
+        "en": "Saheeh International"
+      }
+    },
+    "media": {
+      "audio_url": null,
+      "image_bg": null
+    }
+  },
+  "meta": {
+    "dataset_version": "1.0.0"
+  }
+}
+```
+
+### Validation Error Example (`422 Unprocessable Entity`)
+
+```bash
+curl "http://localhost:3000/api/v1/quotes?mood=unknown&limit=999"
+```
+
+```json
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Validation failed. Please review the highlighted fields.",
+    "details": {
+      "mood": "Invalid option: expected one of \"anxious\"|\"heartbroken\"|\"unmotivated\"|\"grateful\"|\"repentant\"|\"tired\"",
+      "limit": "Limit must be at most 50"
+    }
+  }
+}
+```
+
+## Rate Limiting & Caching
+
+- All `/api/*` endpoints are rate-limited (default `100` requests per `15` minutes per IP) with standard `RateLimit-Limit`, `RateLimit-Remaining`, and `RateLimit-Reset` response headers. Exceeding the limit returns HTTP `429` (`RATE_LIMIT_EXCEEDED`).
+- Shallow `/health` liveness checks are excluded from rate limiting.
+- Read-only endpoints include CDN-friendly `Cache-Control` headers (`s-maxage`), while `/health`, `/api/v1/health`, `/api/v1/quotes/random`, and all error responses always return `Cache-Control: no-store`.

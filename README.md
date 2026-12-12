@@ -21,6 +21,7 @@ Besides that, we also hope to help keep the digital space healthy by continuing 
 ## Documentation
 
 - [Project Architecture](docs/ARCHITECTURE.md) — Overview of the folder structure, design, and how modules are organized.
+- [API Reference](docs/API.md) — Endpoints, query parameters, examples, and caching/rate-limit notes.
 
 ## Data Integrity & Source Verification
 
