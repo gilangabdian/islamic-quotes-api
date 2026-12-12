@@ -1,6 +1,6 @@
 # Project Architecture
 
-This document is the **v1 architecture blueprint** for `islamic-quotes-api` (implemented incrementally across project milestones). It explains how the codebase is structured so it stays clean, predictable, and easy to extend.
+This document explains the **v1 architecture** of `islamic-quotes-api` and how the codebase is structured so it stays clean, predictable, and easy to extend.
 
 ## Architectural Style
 
@@ -48,7 +48,7 @@ islamic-quotes-api/
 │   │   ├── errors/                 # Custom AppError class
 │   │   ├── middlewares/            # Validation, global error, rate limit, cache middlewares
 │   │   ├── schemas/                # Standard { data, meta } & { error } schemas
-│   │   └── utils/                  # Response helper & Pino logger
+│   │   └── utils/                  # Response helper, Pino logger, & Zod OpenAPI singleton
 │   ├── data/                       # Curated & verified datasets (moods, quran, hadith, scholars)
 │   ├── modules/                    # Vertical feature modules
 │   │   ├── health/
@@ -180,12 +180,3 @@ Tests are organized into four focused layers under `tests/`:
 - **`tests/data/`**: Automated dataset integrity guards (Zod schema compliance, unique IDs, valid mood slugs, non-empty Arabic text, valid `https://` reference URLs).
 - **`tests/unit/`**: Pure service and middleware tests without starting an HTTP server.
 - **`tests/integration/`**: End-to-end HTTP contract tests via **Vitest + Supertest** (status codes, JSON envelopes, validation errors, headers).
-
-## Adding a New Feature Module
-
-To add a new feature in the future (for example `/api/v1/doa` or `/api/v1/asmaul-husna`):
-
-1. Create `src/modules/<feature>/` with its `*.schema.ts`, `*.repository.ts`, `*.service.ts`, `*.controller.ts`, `*.routes.ts`, and `*.openapi.ts`.
-2. Mount the new router in `src/routes/v1.routes.ts`.
-3. Register its OpenAPI paths in `src/config/openapi.ts`.
-4. Add unit and integration tests under `tests/`.
