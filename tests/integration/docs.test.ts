@@ -8,7 +8,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
 
     expect(res.status).toBe(200);
     expect(res.headers['content-type']).toMatch(/application\/json/);
-    expect(res.headers['cache-control']).toBe('public, max-age=3600');
+    expect(res.headers['cache-control']).toBe('public, max-age=3600, s-maxage=86400');
     expect(res.body.openapi).toBe('3.1.0');
     expect(res.body.info.title).toBe('Islamic Quotes API');
 
