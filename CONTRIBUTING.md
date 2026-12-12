@@ -19,6 +19,23 @@ Since we want to keep every quote accurate and traceable:
 - **Hadith**: Please use verified **Sahih** or **Hasan** Hadith only, along with the narrator, book/collection, hadith number, and a reference link (such as [Sunnah.com](https://sunnah.com/) or [Dorar.net](https://dorar.net/en)).
 - **Scholar Quotes**: Please include the scholar's name and a clear book or historical reference.
 
+### Adding Quotes
+
+To add a new quote, append your entry to the matching file and follow its ID prefix (validated automatically by `pnpm verify`):
+
+- `src/data/quotes/quran.ts` → ID prefix `q-xxx` (e.g., `q-025`)
+- `src/data/quotes/hadith.ts` → ID prefix `h-xxx` (e.g., `h-019`)
+- `src/data/quotes/scholars.ts` → ID prefix `s-xxx` (e.g., `s-013`)
+
+## Adding a New Feature Module
+
+To add a new feature in the future (for example `/api/v1/doa` or `/api/v1/asmaul-husna`), follow the modular layout explained in [Project Architecture](docs/ARCHITECTURE.md):
+
+1. Create `src/modules/<feature>/` with its `*.schema.ts`, `*.repository.ts`, `*.service.ts`, `*.controller.ts`, `*.routes.ts`, and `*.openapi.ts`.
+2. Mount the new router in `src/routes/v1.routes.ts`.
+3. Register its OpenAPI paths in `src/config/openapi.ts`.
+4. Add unit and integration tests under `tests/`.
+
 ## Requirements
 
 - [Node.js](https://nodejs.org/) `>= 22.0.0`
