@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { AppError } from '../../src/common/errors/app-error';
 import { DATASET_VERSION } from '../../src/config/constants';
-import { ALL_QUOTES } from '../../src/data/quotes';
+import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
 import { StaticMoodRepository } from '../../src/modules/moods/mood.repository';
 import { MOOD_SLUGS } from '../../src/modules/moods/mood.schema';
 import { createMoodService, moodService } from '../../src/modules/moods/mood.service';
@@ -54,9 +54,9 @@ describe('MoodService & StatsService (Pure Business Logic)', () => {
       expect(stats.total_quotes).toBe(ALL_QUOTES.length);
       expect(stats.total_moods).toBe(MOOD_SLUGS.length);
       expect(stats.by_type).toEqual({
-        quran: 24,
-        hadith: 18,
-        scholar: 12,
+        quran: QURAN_QUOTES.length,
+        hadith: HADITH_QUOTES.length,
+        scholar: SCHOLAR_QUOTES.length,
       });
       expect(
         stats.by_authenticity.quran +

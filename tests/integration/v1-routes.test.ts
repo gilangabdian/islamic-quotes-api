@@ -2,6 +2,8 @@ import request from 'supertest';
 import { describe, expect, it } from 'vitest';
 import app from '../../src/app';
 import { DATASET_VERSION } from '../../src/config/constants';
+import { MOODS } from '../../src/data/moods';
+import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
 import { ReadinessDataSchema } from '../../src/modules/health/health.schema';
 import { MoodWithCountSchema } from '../../src/modules/moods/mood.schema';
 import { QuoteSchema } from '../../src/modules/quotes/quote.schema';
@@ -16,8 +18,8 @@ describe('v1 HTTP Endpoints (Stage 4 Integration Verification)', () => {
       expect(res.headers['cache-control']).toBe('no-store');
       expect(res.body.meta).toBeNull();
       expect(ReadinessDataSchema.safeParse(res.body.data).success).toBe(true);
-      expect(res.body.data.total_quotes).toBe(54);
-      expect(res.body.data.total_moods).toBe(6);
+      expect(res.body.data.total_quotes).toBe(ALL_QUOTES.length);
+      expect(res.body.data.total_moods).toBe(MOODS.length);
     });
   });
 
@@ -164,8 +166,12 @@ describe('v1 HTTP Endpoints (Stage 4 Integration Verification)', () => {
       expect(res.status).toBe(200);
       expect(res.body.meta).toBeNull();
       expect(StatsDataSchema.safeParse(res.body.data).success).toBe(true);
-      expect(res.body.data.total_quotes).toBe(54);
-      expect(res.body.data.by_type).toEqual({ quran: 24, hadith: 18, scholar: 12 });
+      expect(res.body.data.total_quotes).toBe(ALL_QUOTES.length);
+      expect(res.body.data.by_type).toEqual({
+        quran: QURAN_QUOTES.length,
+        hadith: HADITH_QUOTES.length,
+        scholar: SCHOLAR_QUOTES.length,
+      });
     });
   });
 });
