@@ -4,6 +4,8 @@ import { BilingualTextSchema, MoodSlugSchema } from '../moods/mood.schema';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
+export const CARD_THEMES = ['emerald', 'dark', 'light'] as const;
+export const CARD_LANGS = ['en', 'id'] as const;
 
 export const QuoteTypeSchema = z.enum(QUOTE_TYPES).openapi({
   description: 'Category of Islamic quote source',
@@ -175,11 +177,55 @@ export const QuoteIdParamSchema = z.object({
   }),
 });
 
+export const CardThemeSchema = z.enum(CARD_THEMES).openapi({
+  description: 'Visual theme for the SVG quote card',
+  example: 'emerald',
+});
+
+export const CardLangSchema = z.enum(CARD_LANGS).openapi({
+  description: 'Display language for the SVG quote card',
+  example: 'en',
+});
+
+function createBooleanQuerySchema(defaultValue: boolean, description: string) {
+  return z
+    .enum(['true', 'false'])
+    .optional()
+    .transform((value): boolean => (value === undefined ? defaultValue : value === 'true'))
+    .openapi({
+      type: 'boolean',
+      description,
+      example: defaultValue,
+    });
+}
+
+export const QuoteCardQuerySchema = z.object({
+  theme: CardThemeSchema.default('emerald'),
+  lang: CardLangSchema.default('en'),
+  reflection: createBooleanQuerySchema(
+    true,
+    'Include the short reflection beneath the quote (true or false)',
+  ),
+  arabic: createBooleanQuerySchema(
+    false,
+    'Include the original Arabic script above the translation (true or false)',
+  ),
+});
+
+export const DailyQuoteCardQuerySchema = DailyQuoteQuerySchema.extend(QuoteCardQuerySchema.shape);
+
+export const RandomQuoteCardQuerySchema = RandomQuoteQuerySchema.extend(QuoteCardQuerySchema.shape);
+
 export type QuoteType = z.infer<typeof QuoteTypeSchema>;
 export type Authenticity = z.infer<typeof AuthenticitySchema>;
+export type CardTheme = z.infer<typeof CardThemeSchema>;
+export type CardLang = z.infer<typeof CardLangSchema>;
 export type Quote = z.infer<typeof QuoteSchema>;
 export type ListQuotesQuery = z.infer<typeof ListQuotesQuerySchema>;
 export type ListQuotesByMoodQuery = z.infer<typeof ListQuotesByMoodQuerySchema>;
 export type RandomQuoteQuery = z.infer<typeof RandomQuoteQuerySchema>;
 export type DailyQuoteQuery = z.infer<typeof DailyQuoteQuerySchema>;
 export type QuoteIdParam = z.infer<typeof QuoteIdParamSchema>;
+export type QuoteCardQuery = z.infer<typeof QuoteCardQuerySchema>;
+export type DailyQuoteCardQuery = z.infer<typeof DailyQuoteCardQuerySchema>;
+export type RandomQuoteCardQuery = z.infer<typeof RandomQuoteCardQuerySchema>;

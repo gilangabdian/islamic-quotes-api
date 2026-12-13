@@ -6,13 +6,22 @@ import {
   PaginatedMetaSchema,
   createSuccessResponseSchema,
 } from '../../common/schemas/envelope.schema';
+import { z } from '../../common/utils/zod';
 import {
+  DailyQuoteCardQuerySchema,
   DailyQuoteQuerySchema,
   ListQuotesQuerySchema,
+  QuoteCardQuerySchema,
   QuoteIdParamSchema,
   QuoteSchema,
+  RandomQuoteCardQuerySchema,
   RandomQuoteQuerySchema,
 } from './quote.schema';
+
+const SvgCardResponseSchema = z.string().openapi({
+  description: 'Self-contained SVG quote card markup ready for Markdown or HTML embedding',
+  example: '<svg xmlns="http://www.w3.org/2000/svg" width="680" height="240">...</svg>',
+});
 
 export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
   registry.register('Quote', QuoteSchema);
@@ -114,6 +123,121 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
       },
       422: {
         description: 'Validation failed for date or mood parameters',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+    },
+  });
+
+  registry.registerPath({
+    method: 'get',
+    path: '/api/v1/quotes/random/card.svg',
+    tags: ['Quotes'],
+    summary: 'Render a random quote as an embeddable SVG card',
+    description:
+      'Returns a self-contained SVG quote card (`image/svg+xml`) for a random verified quote with customizable theme, language, reflection, and optional Arabic script.',
+    request: {
+      query: RandomQuoteCardQuerySchema,
+    },
+    responses: {
+      200: {
+        description: 'SVG quote card markup',
+        content: {
+          'image/svg+xml': {
+            schema: SvgCardResponseSchema,
+          },
+        },
+      },
+      404: {
+        description: 'No quotes match the specified filters',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+      422: {
+        description: 'Validation failed for query parameters',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+    },
+  });
+
+  registry.registerPath({
+    method: 'get',
+    path: '/api/v1/quotes/daily/card.svg',
+    tags: ['Quotes'],
+    summary: 'Render the daily quote as an embeddable SVG card',
+    description:
+      'Returns a deterministic Quote of the Day rendered as a portable SVG card (`image/svg+xml`) ideal for GitHub Profile READMEs, blogs, and Notion embeds.',
+    request: {
+      query: DailyQuoteCardQuerySchema,
+    },
+    responses: {
+      200: {
+        description: 'SVG quote card markup',
+        content: {
+          'image/svg+xml': {
+            schema: SvgCardResponseSchema,
+          },
+        },
+      },
+      404: {
+        description: 'No quotes match the specified mood',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+      422: {
+        description: 'Validation failed for query parameters',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+    },
+  });
+
+  registry.registerPath({
+    method: 'get',
+    path: '/api/v1/quotes/{id}/card.svg',
+    tags: ['Quotes'],
+    summary: 'Render a specific quote by ID as an embeddable SVG card',
+    description:
+      'Returns a portable SVG card (`image/svg+xml`) for a single verified quote identified by its ID (`q-xxx`, `h-xxx`, or `s-xxx`).',
+    request: {
+      params: QuoteIdParamSchema,
+      query: QuoteCardQuerySchema,
+    },
+    responses: {
+      200: {
+        description: 'SVG quote card markup',
+        content: {
+          'image/svg+xml': {
+            schema: SvgCardResponseSchema,
+          },
+        },
+      },
+      404: {
+        description: 'Quote not found',
+        content: {
+          'application/json': {
+            schema: ErrorResponseSchema,
+          },
+        },
+      },
+      422: {
+        description: 'Invalid quote ID or card query parameters',
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
