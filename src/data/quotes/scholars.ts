@@ -428,4 +428,77 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 's-013',
+    type: 'scholar',
+    moods: ['grateful'],
+    arabic: 'مَنْ لَمْ يَشْكُرِ النِّعَمَ فَقَدْ تَعَرَّضَ لِزَوَالِهَا، وَمَنْ شَكَرَهَا فَقَدْ قَيَّدَهَا بِعِقَالِهَا',
+    transliteration:
+      'Man lam yasykurin-ni’ama faqad ta’arradha lizawaalihaa, wa man syakarahaa faqad qayyadahaa bi’iqaalihaa.',
+    translation: {
+      id: 'Barangsiapa tidak mensyukuri nikmat-nikmat Allah, sungguh ia telah membiarkan nikmat itu terancam hilang; dan barangsiapa mensyukurinya, sungguh ia telah mengikat nikmat itu dengan pengikatnya.',
+      en: 'Whoever fails to show gratitude for blessings exposes them to vanishing, while whoever is grateful for them binds them securely with their tether.',
+    },
+    reflection: {
+      id: 'Jangan menunggu kehilangan untuk menyadari berharganya sesuatu; syukur adalah penjaga terbaik agar nikmat tetap menetap di hidupmu.',
+      en: 'Do not wait for loss to recognize a blessing’s worth; gratitude is the surest tether that keeps grace anchored in your life.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 64',
+      number: '64',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/21782',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-014',
+    type: 'scholar',
+    moods: ['repentant', 'unmotivated'],
+    arabic:
+      'فَإِنَّ التَّوْبَةَ عَنِ الذُّنُوبِ بِالرُّجُوعِ إِلَى سَتَّارِ العُيُوبِ وَعَلَّامِ الغُيُوبِ مَبْدَأُ طَرِيقِ السَّالِكِينَ، وَرَأْسُ مَالِ الفَائِزِينَ',
+    transliteration:
+      'Fa innat-tawbata ‘anidz-dzunuubi bir-rujuu’i ilaa sattaaril ‘uyuubi wa ‘allaamil ghuyuubi mabda’u thariiqis-saalikiin, wa ra’su maalil faa’iziin.',
+    translation: {
+      id: 'Sesungguhnya tobat dari dosa-dosa dengan kembali kepada Yang Maha Menutupi aib dan Maha Mengetahui hal-hal gaib adalah awal jalan para penempuh kebaikan, serta modal utama orang-orang yang beruntung.',
+      en: 'Indeed, repentance from sins by returning to the Concealer of faults and Knower of the unseen is the starting point of the path of seekers and the core capital of the successful.',
+    },
+    reflection: {
+      id: 'Memulai ulang dengan tobat bukanlah kemunduran—justru itulah titik awal terkuat untuk menata hidup dan langkahmu ke depan.',
+      en: 'Starting over through repentance is never a step backward—it is the strongest foundation for every step ahead.',
+    },
+    source: {
+      reference: "Imam al-Ghazali — Ihya' Ulum al-Din",
+      book: "Ihya' Ulum al-Din",
+      chapter: 'Kitab al-Tawbah',
+      number: null,
+      narrator: 'Imam Abu Hamid al-Ghazali',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/9472',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;

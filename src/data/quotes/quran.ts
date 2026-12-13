@@ -862,4 +862,77 @@ export const QURAN_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 'q-025',
+    type: 'quran',
+    moods: ['grateful', 'unmotivated'],
+    arabic:
+      'وَلَقَدْ ءَاتَيْنَا لُقْمَـٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ',
+    transliteration:
+      "Wa laqad ātainā luqmānal-ḥikmata anisykur lillāh(i), wa may yasykur fa'innamā yasykuru linafsih(ī), wa man kafara fa'innallāha ganiyyun ḥamīd(un).",
+    translation: {
+      id: 'Sungguh, Kami benar-benar telah memberikan hikmah kepada Luqman, yaitu, “Bersyukurlah kepada Allah! Siapa yang bersyukur, sesungguhnya dia bersyukur untuk dirinya sendiri. Siapa yang kufur (tidak bersyukur), sesungguhnya Allah Maha Kaya lagi Maha Terpuji.”',
+      en: 'And We had certainly given Luqman wisdom [and said], "Be grateful to Allah." And whoever is grateful is grateful for [the benefit of] himself. And whoever denies [His favor] - then indeed, Allah is Free of need and Praiseworthy.',
+    },
+    reflection: {
+      id: 'Syukur bukan kebutuhan Allah, melainkan kebutuhan jiwamu sendiri—setiap kali hatimu bersyukur, ketenangan dan kebaikan itu kembali kepadamu.',
+      en: 'Allah is never in need of our thanks; gratitude heals and enriches your own heart first.',
+    },
+    source: {
+      reference: 'QS. Luqman: 12',
+      book: 'Al-Quran',
+      chapter: 'Luqman',
+      number: '12',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/31/12',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'q-026',
+    type: 'quran',
+    moods: ['repentant', 'heartbroken'],
+    arabic: 'وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا',
+    transliteration:
+      "Wa may ya‘mal sū'an au yaẓlim nafsahū ṡumma yastagfirillāha yajidillāha gafūrar raḥīmā(n).",
+    translation: {
+      id: 'Siapa yang berbuat kejahatan atau menganiaya dirinya, kemudian memohon ampunan kepada Allah, niscaya akan mendapati Allah Maha Pengampun lagi Maha Penyayang.',
+      en: 'And whoever does a wrong or wrongs himself but then seeks forgiveness of Allah will find Allah Forgiving and Merciful.',
+    },
+    reflection: {
+      id: 'Kapan pun kamu merasa jatuh karena kesalahan sendiri, pintu istighfar selalu terbuka—engkau akan selalu mendapati Allah Maha Pengampun lagi Maha Penyayang.',
+      en: 'Whenever you stumble or wrong yourself, turn back with istighfar—you will always find Allah Forgiving and Merciful.',
+    },
+    source: {
+      reference: "QS. An-Nisa': 110",
+      book: 'Al-Quran',
+      chapter: "An-Nisa'",
+      number: '110',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/4/110',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;

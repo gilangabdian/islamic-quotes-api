@@ -659,4 +659,76 @@ export const HADITH_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 'h-019',
+    type: 'hadith',
+    moods: ['grateful', 'anxious'],
+    arabic: 'لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ',
+    transliteration: 'Laisal ghinaa ‘an katsratil ‘aradhi, wa laakinnal ghinaa ghinan-nafs.',
+    translation: {
+      id: 'Kekayaan bukanlah karena banyaknya harta benda, melainkan kekayaan yang hakiki adalah kaya hati (merasa cukup dalam jiwa).',
+      en: 'Wealth is not in having many possessions, but rather true wealth is feeling sufficiency in the soul.',
+    },
+    reflection: {
+      id: 'Hati yang qana’ah membuat sedikit terasa lapang; latih dirimu merasa cukup dengan rezeki hari ini sambil tetap berikhtiar tenang.',
+      en: 'A content heart makes little feel abundant; practice resting in sufficiency with today’s provision while striving calmly.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6446',
+      book: 'Sahih al-Bukhari',
+      chapter: 'To Make the Heart Tender (Ar-Riqaq)',
+      number: '6446',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6446',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'h-020',
+    type: 'hadith',
+    moods: ['repentant', 'anxious'],
+    arabic:
+      'إِنَّ اللَّهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا',
+    transliteration:
+      'Innallaaha ‘azza wa jalla yabsuthu yadahu bil-laili liyatuuba musii’un-nahaar, wa yabsuthu yadahu bin-nahaari liyatuuba musii’ul-lail, hattaa tathlu’asy-syamsu min maghribihaa.',
+    translation: {
+      id: 'Sesungguhnya Allah Azza wa Jalla membentangkan tangan-Nya pada malam hari agar pelaku keburukan di siang hari bertobat, dan membentangkan tangan-Nya pada siang hari agar pelaku keburukan di malam hari bertobat, hingga matahari terbit dari arah barat.',
+      en: 'Verily, Allah the Exalted and Glorious stretches out His Hand during the night so that those who did wrong during the day may repent, and He stretches out His Hand during the day so that those who did wrong during the night may repent, until the sun rises from the west.',
+    },
+    reflection: {
+      id: 'Pintu tobat tidak pernah mengenal jam tutup; siang atau malam, kapan pun kamu ingin pulang kepada Allah, rahmat-Nya selalu terbentang menantimu.',
+      en: 'Mercy has no closing hours; day or night, whenever you choose to return to Allah, His forgiveness is already stretched out for you.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2759',
+      book: 'Sahih Muslim',
+      chapter: 'Repentance (At-Tawbah)',
+      number: '2759',
+      narrator: 'Abu Musa al-Asy’ari',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2759',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;
