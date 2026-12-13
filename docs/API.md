@@ -9,20 +9,23 @@ Quick reference for the **Islamic Quotes API (v1)**. For interactive request tes
 
 ## Endpoints
 
-| Method | Endpoint                     | Description                                                        |
-| ------ | ---------------------------- | ------------------------------------------------------------------ |
-| `GET`  | `/`                          | API discovery index and endpoint links                             |
-| `GET`  | `/health`                    | Shallow liveness probe (`no-store`)                                |
-| `GET`  | `/openapi.json`              | Auto-generated OpenAPI 3.1 JSON specification                      |
-| `GET`  | `/docs`                      | Interactive Scalar API documentation UI                            |
-| `GET`  | `/api/v1/health`             | Readiness probe with dataset version and quote/mood counts         |
-| `GET`  | `/api/v1/quotes`             | List verified quotes with filters, keyword search, and pagination  |
-| `GET`  | `/api/v1/quotes/random`      | Get one random verified quote (supports filters & `exclude`)       |
-| `GET`  | `/api/v1/quotes/daily`       | Deterministic Quote of the Day by UTC date & optional mood         |
-| `GET`  | `/api/v1/quotes/:id`         | Get a single verified quote by ID (`q-001`, `h-001`, `s-001`)      |
-| `GET`  | `/api/v1/moods`              | List all canonical moods with bilingual ID/EN labels & quote count |
-| `GET`  | `/api/v1/moods/:slug/quotes` | List paginated verified quotes for a specific mood slug            |
-| `GET`  | `/api/v1/stats`              | Dataset totals and breakdowns by type, authenticity, and mood      |
+| Method | Endpoint                         | Description                                                        |
+| ------ | -------------------------------- | ------------------------------------------------------------------ |
+| `GET`  | `/`                              | API discovery index and endpoint links                             |
+| `GET`  | `/health`                        | Shallow liveness probe (`no-store`)                                |
+| `GET`  | `/openapi.json`                  | Auto-generated OpenAPI 3.1 JSON specification                      |
+| `GET`  | `/docs`                          | Interactive Scalar API documentation UI                            |
+| `GET`  | `/api/v1/health`                 | Readiness probe with dataset version and quote/mood counts         |
+| `GET`  | `/api/v1/quotes`                 | List verified quotes with filters, keyword search, and pagination  |
+| `GET`  | `/api/v1/quotes/random`          | Get one random verified quote (supports filters & `exclude`)       |
+| `GET`  | `/api/v1/quotes/random/card.svg` | Render a random verified quote as an embeddable SVG card           |
+| `GET`  | `/api/v1/quotes/daily`           | Deterministic Quote of the Day by UTC date & optional mood         |
+| `GET`  | `/api/v1/quotes/daily/card.svg`  | Render the deterministic daily quote as an embeddable SVG card     |
+| `GET`  | `/api/v1/quotes/:id/card.svg`    | Render a specific verified quote by ID as an embeddable SVG card   |
+| `GET`  | `/api/v1/quotes/:id`             | Get a single verified quote by ID (`q-001`, `h-001`, `s-001`)      |
+| `GET`  | `/api/v1/moods`                  | List all canonical moods with bilingual ID/EN labels & quote count |
+| `GET`  | `/api/v1/moods/:slug/quotes`     | List paginated verified quotes for a specific mood slug            |
+| `GET`  | `/api/v1/stats`                  | Dataset totals and breakdowns by type, authenticity, and mood      |
 
 ## Query Parameters
 
@@ -35,7 +38,11 @@ Quick reference for the **Islamic Quotes API (v1)**. For interactive request tes
 | `page`         | `/quotes`, `/moods/:slug/quotes`                   | Page number, `>= 1` (default `1`)                                         |
 | `limit`        | `/quotes`, `/moods/:slug/quotes`                   | Items per page, `1..50` (default `10`)                                    |
 | `exclude`      | `/quotes/random`                                   | Comma-separated quote IDs to avoid repeats (e.g., `q-001,h-002`)          |
-| `date`         | `/quotes/daily`                                    | Valid calendar UTC date in `YYYY-MM-DD` format (defaults to today UTC)    |
+| `date`         | `/quotes/daily`, `/quotes/daily/card.svg`          | Valid calendar UTC date in `YYYY-MM-DD` format (defaults to today UTC)    |
+| `theme`        | `/quotes/*/card.svg`                               | `emerald` (default), `dark`, `light`                                      |
+| `lang`         | `/quotes/*/card.svg`                               | `en` (default), `id`                                                      |
+| `reflection`   | `/quotes/*/card.svg`                               | `true` (default) or `false` — show/hide the short reflection block        |
+| `arabic`       | `/quotes/*/card.svg`                               | `false` (default) or `true` — show/hide original Arabic script            |
 
 ## Quick Examples
 
@@ -86,6 +93,18 @@ curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
     "dataset_version": "1.0.0"
   }
 }
+```
+
+### Embed a Dynamic SVG Quote Card (GitHub README / Blog)
+
+```markdown
+![Daily Islamic Quote](http://localhost:3000/api/v1/quotes/daily/card.svg?theme=emerald&lang=en)
+```
+
+You can also customize the theme (`emerald`, `dark`, `light`), language (`en`, `id`), mood, reflection visibility, or optional Arabic script:
+
+```bash
+curl "http://localhost:3000/api/v1/quotes/q-001/card.svg?theme=dark&lang=id&arabic=true"
 ```
 
 ### Validation Error Example (`422 Unprocessable Entity`)
