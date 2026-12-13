@@ -20,6 +20,7 @@ describe('Smoke Test (Root Discovery & Liveness)', () => {
           quotes: '/api/v1/quotes',
           random_quote: '/api/v1/quotes/random',
           daily_quote: '/api/v1/quotes/daily',
+          daily_card: '/api/v1/quotes/daily/card.svg',
           moods: '/api/v1/moods',
           stats: '/api/v1/stats',
           docs: '/docs',
