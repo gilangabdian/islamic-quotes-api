@@ -1,14 +1,27 @@
 import { Scalar } from '@scalar/express-api-reference';
-import { Router } from 'express';
+import { type Request, type Response, Router } from 'express';
 import { cacheControl } from '../common/middlewares/cache.middleware';
 import { sendSuccess } from '../common/utils/api-response';
 import { APP_NAME, APP_VERSION, CACHE_CONTROL } from '../config/constants';
 import { env } from '../config/env';
+import { FAVICON_SVG } from '../config/favicon';
 import { getOpenApiDocument } from '../config/openapi';
 import { healthController } from '../modules/health/health.controller';
 import { v1Router } from './v1.routes';
 
 export const rootRouter: Router = Router();
+
+function sendFavicon(_req: Request, res: Response): void {
+  res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8');
+  res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
+  res.status(200).send(FAVICON_SVG);
+}
+
+const scalarDocsHandler = Scalar({
+  url: '/openapi.json',
+  theme: 'purple',
+  pageTitle: `${APP_NAME} — API Documentation`,
+});
 
 rootRouter.get('/', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
   sendSuccess(res, {
@@ -31,6 +44,9 @@ rootRouter.get('/', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
   });
 });
 
+rootRouter.get('/favicon.svg', cacheControl(CACHE_CONTROL.STABLE), sendFavicon);
+rootRouter.get('/favicon.ico', cacheControl(CACHE_CONTROL.STABLE), sendFavicon);
+
 rootRouter.get('/health', (req, res) => healthController.getLiveness(req, res));
 
 rootRouter.get('/openapi.json', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
@@ -40,11 +56,22 @@ rootRouter.get('/openapi.json', cacheControl(CACHE_CONTROL.STABLE), (_req, res) 
 rootRouter.get(
   '/docs',
   cacheControl(CACHE_CONTROL.STABLE),
-  Scalar({
-    url: '/openapi.json',
-    theme: 'purple',
-    pageTitle: `${APP_NAME} — API Documentation`,
-  }),
+  (_req, res, next) => {
+    const originalSend = res.send.bind(res);
+    res.send = ((body?: unknown) => {
+      if (typeof body === 'string' && body.includes('</head>')) {
+        return originalSend(
+          body.replace(
+            '</head>',
+            '    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />\n  </head>',
+          ),
+        );
+      }
+      return originalSend(body);
+    }) as typeof res.send;
+    next();
+  },
+  scalarDocsHandler,
 );
 
 rootRouter.use('/api/v1', v1Router);
