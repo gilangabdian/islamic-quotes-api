@@ -2,93 +2,271 @@ import { describe, expect, it } from 'vitest';
 import { ALL_QUOTES } from '../../src/data/quotes';
 import {
   escapeXml,
+  getArabicVisualLength,
   renderQuoteCardSvg,
+  wrapArabicText,
   wrapText,
 } from '../../src/modules/quotes/quote-card.renderer';
-import type { Quote } from '../../src/modules/quotes/quote.schema';
+import { CARD_THEMES, type Quote } from '../../src/modules/quotes/quote.schema';
 
 const sampleQuran = ALL_QUOTES.find((q) => q.id === 'q-001')!;
+const mediumQuran = ALL_QUOTES.find((q) => q.id === 'q-004')!;
+const longQuran = ALL_QUOTES.find((q) => q.id === 'q-005')!;
 const longHadith = ALL_QUOTES.find((q) => q.id === 'h-015')!;
 
-describe('Quote Card SVG Renderer (Pure Unit Tests)', () => {
-  it('escapes XML special characters to prevent SVG/XSS injection', () => {
-    expect(escapeXml(`<script>alert("x" & 'y')</script>`)).toBe(
-      '&lt;script&gt;alert(&quot;x&quot; &amp; &#39;y&#39;)&lt;/script&gt;',
-    );
-  });
+function extractSvgHeight(svg: string): number {
+  const match = /height="(\d+)"/.exec(svg);
+  expect(match, 'SVG must declare an integer height attribute').not.toBeNull();
+  return Number(match![1]);
+}
 
-  it('wraps long text into bounded lines with an ellipsis when exceeding maxLines', () => {
-    const lines = wrapText(longHadith.translation.en, 60, 8);
-    expect(lines.length).toBe(8);
-    expect(lines[7]!.endsWith('…')).toBe(true);
-  });
-
-  it('renders valid self-contained SVG across all 3 themes (emerald, dark, light)', () => {
-    const emerald = renderQuoteCardSvg(sampleQuran, {
-      theme: 'emerald',
-      lang: 'en',
-      reflection: true,
-      arabic: false,
-    });
-    const dark = renderQuoteCardSvg(sampleQuran, {
-      theme: 'dark',
-      lang: 'en',
-      reflection: true,
-      arabic: false,
-    });
-    const light = renderQuoteCardSvg(sampleQuran, {
-      theme: 'light',
-      lang: 'en',
-      reflection: true,
-      arabic: false,
+describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
+  describe('escapeXml & XSS safety', () => {
+    it('escapes all XML special characters to prevent SVG/XSS injection', () => {
+      expect(escapeXml(`<script>alert("x" & 'y')</script>`)).toBe(
+        '&lt;script&gt;alert(&quot;x&quot; &amp; &#39;y&#39;)&lt;/script&gt;',
+      );
     });
 
-    for (const svg of [emerald, dark, light]) {
-      expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
-      expect(svg.endsWith('</svg>')).toBe(true);
+    it('sanitizes untrusted characters across translation, reflection, reference, and arabic fields', () => {
+      const maliciousQuote: Quote = {
+        ...sampleQuran,
+        arabic: 'نَصٌّ <script>evil()</script>',
+        translation: {
+          id: 'Aman <script>alert(1)</script> & tenang',
+          en: 'Safe <img src=x onerror=alert(1)> & calm',
+        },
+        reflection: {
+          id: 'Refleksi "aman" & <svg/onload=1>',
+          en: 'Reflection "safe" & <svg/onload=1>',
+        },
+        source: {
+          ...sampleQuran.source,
+          reference: 'QS. Test <1 & 2>',
+        },
+      };
+
+      const svg = renderQuoteCardSvg(maliciousQuote, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: true,
+        arabic: true,
+      });
+
       expect(svg).not.toContain('<script');
-      expect(svg).not.toContain('<foreignObject');
-      expect(svg).toContain('QS. Al-Insyirah: 5');
-      expect(svg).toContain('Verified · Islamic Quotes API');
-    }
-
-    expect(emerald).toContain('#062c22');
-    expect(dark).toContain('#0d1117');
-    expect(light).toContain('#ffffff');
+      expect(svg).not.toContain('<img');
+      expect(svg).not.toContain('<svg/onload');
+      expect(svg).toContain('&lt;img src=x onerror=alert(1)&gt; &amp; calm');
+      expect(svg).toContain('&lt;script&gt;evil()&lt;/script&gt;');
+      expect(svg).toContain('QS. TEST &lt;1 &amp; 2&gt;');
+    });
   });
 
-  it('supports bilingual (id/en), reflection toggle, and optional RTL Arabic text', () => {
-    const idWithArabic = renderQuoteCardSvg(sampleQuran, {
-      theme: 'emerald',
-      lang: 'id',
-      reflection: false,
-      arabic: true,
+  describe('wrapText & harakat-aware wrapArabicText', () => {
+    it('returns empty array for blank input or invalid limits', () => {
+      expect(wrapText('', 50, 5)).toEqual([]);
+      expect(wrapText('   \n\t  ', 50, 5)).toEqual([]);
+      expect(wrapText('hello', 0, 5)).toEqual([]);
+      expect(wrapText('hello', 50, 0)).toEqual([]);
+      expect(wrapArabicText('', 40)).toEqual([]);
+      expect(wrapArabicText('فَإِنَّ', 0)).toEqual([]);
     });
 
-    expect(idWithArabic).toContain('Maka, sesungguhnya beserta kesulitan ada kemudahan.');
-    expect(idWithArabic).toContain('Cemas');
-    expect(idWithArabic).toContain('direction="rtl"');
-    expect(idWithArabic).toContain(sampleQuran.arabic!);
-    expect(idWithArabic).not.toContain('font-style="italic"');
+    it('normalizes extra whitespace and never truncates when maxLines is omitted', () => {
+      const lines = wrapText(longQuran.translation.en, 56);
+      expect(lines.length).toBeGreaterThan(8);
+      expect(lines.join(' ')).toBe(longQuran.translation.en);
+      expect(lines[lines.length - 1]!.endsWith('…')).toBe(false);
+    });
+
+    it('splits single unbreakable long tokens safely without hanging when maxLines is bounded', () => {
+      const longToken = 'a'.repeat(120);
+      const lines = wrapText(longToken, 20, 3);
+      expect(lines).toHaveLength(3);
+      expect(lines[0]).toHaveLength(20);
+      expect(lines[2]!.endsWith('…')).toBe(true);
+    });
+
+    it('measures Arabic visual base-letter length ignoring harakat while preserving 100% of harakat', () => {
+      const arabic = mediumQuran.arabic!;
+      expect(getArabicVisualLength(arabic)).toBeLessThan(arabic.length);
+
+      const lines = wrapArabicText(arabic, 40);
+      expect(lines.length).toBeLessThanOrEqual(3);
+      expect(lines.join(' ')).toBe(arabic.replace(/\s+/g, ' ').trim());
+      for (const line of lines) {
+        expect(line.includes('…')).toBe(false);
+        expect(line.includes('...')).toBe(false);
+      }
+    });
   });
 
-  it('sanitizes untrusted characters in quote fields safely', () => {
-    const maliciousQuote: Quote = {
-      ...sampleQuran,
-      translation: {
-        id: 'Aman <script>alert(1)</script> & tenang',
-        en: 'Safe <img src=x onerror=alert(1)> & calm',
-      },
-    };
+  describe('Themes, Mood-First Header, Clean Footer & Dynamic Layout', () => {
+    it('renders valid self-contained SVG across all 6 themes with Mood-First header and clean footer', () => {
+      const expectedPaletteMarker = {
+        cream: '#F8F5EE',
+        matcha: '#F4F8EE',
+        twilight: '#1B2642',
+        emerald: '#062c22',
+        dark: '#0d1117',
+        light: '#ffffff',
+      } as const;
 
-    const svg = renderQuoteCardSvg(maliciousQuote, {
-      theme: 'dark',
-      lang: 'en',
-      reflection: true,
-      arabic: false,
+      for (const theme of CARD_THEMES) {
+        const svg = renderQuoteCardSvg(sampleQuran, {
+          theme,
+          lang: 'en',
+          reflection: true,
+          arabic: false,
+        });
+
+        expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
+        expect(svg.endsWith('</svg>')).toBe(true);
+        expect(svg).not.toContain('<script');
+        expect(svg).not.toContain('<foreignObject');
+        expect(svg).toContain(expectedPaletteMarker[theme]);
+        // Mood-First pill without redundant "Al-Qur'an" header label
+        expect(svg).toContain('✦  Anxious');
+        expect(svg).not.toContain('AL-QUR&#39;AN');
+        expect(svg).not.toContain('Al-Qur&#39;an');
+        // Clean footer without "verified ·"
+        expect(svg).toContain('>islamic quotes api</text>');
+        expect(svg.toLowerCase()).not.toContain('verified ·');
+      }
     });
 
-    expect(svg).not.toContain('<img');
-    expect(svg).toContain('&lt;img src=x onerror=alert(1)&gt; &amp; calm');
+    it('uses safe transparent paper-grain, layered hills, and clean twilight horizon (no silhouette)', () => {
+      for (const theme of ['cream', 'matcha', 'twilight'] as const) {
+        const svg = renderQuoteCardSvg(sampleQuran, {
+          theme,
+          lang: 'en',
+          reflection: true,
+          arabic: false,
+        });
+
+        expect(svg).toContain('<feTurbulence');
+        expect(svg).toContain('fill="transparent" filter="url(#paper-grain)"');
+        expect(svg).not.toContain('fill="#000000" filter="url(#paper-grain)"');
+        expect(svg).toContain('fill="url(#hill-back)"');
+        expect(svg).toContain('fill="url(#hill-front)"');
+      }
+
+      const twilight = renderQuoteCardSvg(sampleQuran, {
+        theme: 'twilight',
+        lang: 'en',
+        reflection: true,
+        arabic: false,
+      });
+      expect(twilight).not.toContain('#0F172D');
+    });
+
+    it('scales height dynamically for long quotes, Arabic toggle, and reflection toggle', () => {
+      const shortNoArabic = renderQuoteCardSvg(sampleQuran, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: true,
+        arabic: false,
+      });
+      const shortWithArabic = renderQuoteCardSvg(sampleQuran, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: true,
+        arabic: true,
+      });
+      const shortNoReflection = renderQuoteCardSvg(sampleQuran, {
+        theme: 'emerald',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+      });
+      const shortWithReflection = renderQuoteCardSvg(sampleQuran, {
+        theme: 'emerald',
+        lang: 'en',
+        reflection: true,
+        arabic: false,
+      });
+      const longCard = renderQuoteCardSvg(longHadith, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: true,
+        arabic: true,
+      });
+
+      expect(extractSvgHeight(shortWithArabic)).toBeGreaterThanOrEqual(
+        extractSvgHeight(shortNoArabic),
+      );
+      expect(extractSvgHeight(shortWithReflection)).toBeGreaterThan(
+        extractSvgHeight(shortNoReflection),
+      );
+      expect(extractSvgHeight(longCard)).toBeGreaterThan(extractSvgHeight(shortWithArabic));
+    });
+  });
+
+  describe('Isolated RTL Arabic Lines, Fallbacks & Full 60-Quote Dataset Sweep', () => {
+    it('renders each Arabic line as an isolated centered <text> element to avoid Chromium BiDi drift', () => {
+      for (const theme of CARD_THEMES) {
+        const svg = renderQuoteCardSvg(mediumQuran, {
+          theme,
+          lang: 'id',
+          reflection: false,
+          arabic: true,
+        });
+
+        const isolatedMatches = svg.match(
+          /<text [^>]*text-anchor="middle" direction="rtl" unicode-bidi="isolate"[^>]*>[^<]+<\/text>/g,
+        );
+        expect(
+          isolatedMatches,
+          `Expected isolated Arabic <text> lines for ${theme}`,
+        ).not.toBeNull();
+        expect(isolatedMatches!.length).toBeGreaterThanOrEqual(2);
+        expect(svg).not.toContain('text-anchor="end" direction="rtl"');
+      }
+    });
+
+    it('handles null arabic and null English reflection gracefully without crashing', () => {
+      const fallbackQuote: Quote = {
+        ...sampleQuran,
+        arabic: null,
+        reflection: {
+          id: 'Refleksi Bahasa Indonesia saja.',
+          en: null,
+        },
+      };
+
+      const svg = renderQuoteCardSvg(fallbackQuote, {
+        theme: 'matcha',
+        lang: 'en',
+        reflection: true,
+        arabic: true,
+      });
+
+      expect(svg).not.toContain('direction="rtl"');
+      expect(svg).toContain('Refleksi Bahasa Indonesia saja.');
+      expect(svg).not.toContain('>null<');
+      expect(svg).not.toContain('>undefined<');
+    });
+
+    it('renders all 60 quotes completely with zero ellipsis truncation, zero NaN, and isolated RTL lines', () => {
+      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(60);
+
+      for (const quote of ALL_QUOTES) {
+        const svg = renderQuoteCardSvg(quote, {
+          theme: 'cream',
+          lang: 'id',
+          reflection: true,
+          arabic: true,
+        });
+
+        expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
+        expect(svg.endsWith('</svg>')).toBe(true);
+        expect(svg).not.toContain('NaN');
+        expect(svg).not.toContain('undefined');
+        expect(svg).not.toContain('…');
+        expect(svg).not.toContain('...');
+        expect(svg).not.toContain('text-anchor="end" direction="rtl"');
+        expect(extractSvgHeight(svg)).toBeGreaterThanOrEqual(310);
+      }
+    });
   });
 });
