@@ -38,12 +38,27 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     }
   });
 
-  it('GET /docs renders the interactive Scalar API Reference HTML', async () => {
+  it('GET /docs renders the interactive Scalar API Reference HTML with SVG favicon link', async () => {
     const res = await request(app).get('/docs');
 
     expect(res.status).toBe(200);
     expect(res.headers['content-type']).toMatch(/text\/html/);
     expect(res.text).toContain('/openapi.json');
     expect(res.text).toContain('Islamic Quotes API');
+    expect(res.text).toContain('<link rel="icon" type="image/svg+xml" href="/favicon.svg" />');
+  });
+
+  it('GET /favicon.svg and /favicon.ico serve the custom SVG favicon with stable caching', async () => {
+    for (const path of ['/favicon.svg', '/favicon.ico']) {
+      const res = await request(app).get(path);
+      const body = Buffer.isBuffer(res.body) ? res.body.toString('utf8') : res.text;
+
+      expect(res.status).toBe(200);
+      expect(res.headers['content-type']).toMatch(/image\/svg\+xml/);
+      expect(res.headers['cross-origin-resource-policy']).toBe('cross-origin');
+      expect(res.headers['cache-control']).toBe('public, max-age=3600, s-maxage=86400');
+      expect(body.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
+      expect(body.endsWith('</svg>')).toBe(true);
+    }
   });
 });
