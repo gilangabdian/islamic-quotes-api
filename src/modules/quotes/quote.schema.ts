@@ -4,7 +4,7 @@ import { BilingualTextSchema, MoodSlugSchema } from '../moods/mood.schema';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
-export const CARD_THEMES = ['emerald', 'dark', 'light'] as const;
+export const CARD_THEMES = ['cream', 'matcha', 'twilight', 'emerald', 'dark', 'light'] as const;
 export const CARD_LANGS = ['en', 'id'] as const;
 
 export const QuoteTypeSchema = z.enum(QUOTE_TYPES).openapi({
@@ -178,8 +178,9 @@ export const QuoteIdParamSchema = z.object({
 });
 
 export const CardThemeSchema = z.enum(CARD_THEMES).openapi({
-  description: 'Visual theme for the SVG quote card',
-  example: 'emerald',
+  description:
+    'Visual theme for the SVG quote card (Cozy Lo-Fi: cream, matcha, twilight; Modern Clean: emerald, dark, light)',
+  example: 'cream',
 });
 
 export const CardLangSchema = z.enum(CARD_LANGS).openapi({
@@ -200,7 +201,7 @@ function createBooleanQuerySchema(defaultValue: boolean, description: string) {
 }
 
 export const QuoteCardQuerySchema = z.object({
-  theme: CardThemeSchema.default('emerald'),
+  theme: CardThemeSchema.default('cream'),
   lang: CardLangSchema.default('en'),
   reflection: createBooleanQuerySchema(
     true,
