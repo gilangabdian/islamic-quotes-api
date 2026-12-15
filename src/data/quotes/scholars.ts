@@ -44,7 +44,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
     transliteration:
       'Wa man lam yadzuq murrat-ta’allumi saa’atan, tajarra’a dzullal jahli thuula hayaatihi.',
     translation: {
-      id: 'Barangsiapa tidak mau merasakan pahitnya belajar walau sebentar, ia akan menelan hinanya kebodohan sepanjang hidupnya.',
+      id: 'Barang siapa tidak mau merasakan pahitnya belajar walau sebentar, ia akan menelan hinanya kebodohan sepanjang hidupnya.',
       en: 'Whoever does not taste the bitterness of learning for a short hour will swallow the humiliation of ignorance for the rest of his life.',
     },
     reflection: {
@@ -400,7 +400,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
     arabic: 'إِنَّ فِي الدُّنْيَا جَنَّةً مَنْ لَمْ يَدْخُلْهَا لَا يَدْخُلُ جَنَّةَ الآخِرَةِ',
     transliteration: 'Inna fid-dunyaa jannatan man lam yadkhulhaa laa yadkhulu jannatal aakhirah.',
     translation: {
-      id: 'Sesungguhnya di dunia ini ada surga (ketenangan iman dan kedekatan dengan Allah); barangsiapa belum memasukinya, ia tidak akan memasuki surga akhirat.',
+      id: 'Sesungguhnya di dunia ini ada surga (ketenangan iman dan kedekatan dengan Allah); barang siapa belum memasukinya, ia tidak akan memasuki surga akhirat.',
       en: 'Indeed, there is a paradise in this world—the tranquility of faith and closeness to Allah—and whoever does not enter it will not enter the Paradise of the Hereafter.',
     },
     reflection: {
@@ -436,7 +436,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
     transliteration:
       'Man lam yasykurin-ni’ama faqad ta’arradha lizawaalihaa, wa man syakarahaa faqad qayyadahaa bi’iqaalihaa.',
     translation: {
-      id: 'Barangsiapa tidak mensyukuri nikmat-nikmat Allah, sungguh ia telah membiarkan nikmat itu terancam hilang; dan barangsiapa mensyukurinya, sungguh ia telah mengikat nikmat itu dengan pengikatnya.',
+      id: 'Barang siapa tidak mensyukuri nikmat-nikmat Allah, sungguh ia telah membiarkan nikmat itu terancam hilang; dan barang siapa mensyukurinya, sungguh ia telah mengikat nikmat itu dengan pengikatnya.',
       en: 'Whoever fails to show gratitude for blessings exposes them to vanishing, while whoever is grateful for them binds them securely with their tether.',
     },
     reflection: {

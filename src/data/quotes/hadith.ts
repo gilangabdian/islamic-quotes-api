@@ -10,7 +10,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Innamal a'maalu bin-niyyaat, wa innamaa likullimri'in maa nawaa, faman kaanat hijratuhu ilaa dunyaa yushiibuhaa aw ilaa imra'atin yankihuhaa, fahijratuhu ilaa maa haajara ilaih.",
     translation: {
-      id: 'Sesungguhnya setiap amal tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan balasan sesuai dengan apa yang ia niatkan. Barangsiapa hijrahnya demi dunia yang ingin ia raih atau demi wanita yang ingin ia nikahi, maka hijrahnya kepada apa yang ia niatkan itu.',
+      id: 'Sesungguhnya setiap amal tergantung pada niatnya, dan sesungguhnya setiap orang akan mendapatkan balasan sesuai dengan apa yang ia niatkan. Barang siapa hijrahnya demi dunia yang ingin ia raih atau demi wanita yang ingin ia nikahi, maka hijrahnya kepada apa yang menjadi tujuan hijrahnya.',
       en: 'The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. So whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.',
     },
     reflection: {
@@ -120,7 +120,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Wallaahi innii la-astaghfirullaaha wa atuubu ilaihi fil yawmi aktsara min sab'iina marrah.",
     translation: {
-      id: 'Demi Allah, sesungguhnya aku memohon ampun kepada Allah dan bertaubat kepada-Nya dalam sehari lebih dari tujuh puluh kali.',
+      id: 'Demi Allah, sesungguhnya aku memohon ampun kepada Allah dan bertobat kepada-Nya dalam sehari lebih dari tujuh puluh kali.',
       en: 'By Allah! I ask for forgiveness from Allah and turn to Him in repentance more than seventy times a day.',
     },
     reflection: {
@@ -156,7 +156,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Man qaala subhaanallaahi wa bihamdihi fii yawmin mi'ata marratin huththat khathaayaahu wa in kaanat mitsla zabadil bahr.",
     translation: {
-      id: 'Barangsiapa mengucapkan "Subhanallahi wa bihamdihi" (Maha Suci Allah dan segala puji bagi-Nya) seratus kali dalam sehari, niscaya dihapuskan dosa-dosanya walaupun sebanyak buih di lautan.',
+      id: 'Barang siapa mengucapkan "Subhanallahi wa bihamdihi" (Maha Suci Allah dan segala puji bagi-Nya) seratus kali dalam sehari, niscaya dihapuskan dosa-dosanya walaupun sebanyak buih di lautan.',
       en: "Whoever says 'SubhanAllahi wa bihamdihi' one hundred times a day will have all his sins forgiven even if they are as much as the foam of the sea.",
     },
     reflection: {
@@ -380,7 +380,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
       en: 'Allah is more pleased with the repentance of His servant when he turns to Him than one of you who is on his camel in a barren desert, and it escapes from him carrying his food and drink, so he loses all hope of finding it. He goes to a tree and lies down in its shade, having despaired of his camel, and while he is in that state, suddenly it is standing right before him. He takes hold of its reins and says out of overwhelming joy, "O Allah, You are my servant and I am Your Lord," making this slip out of extreme joy.',
     },
     reflection: {
-      id: 'Jangan pernah mengira Allah menolak kepulanganmu—setiap kali kamu bertaubat tulus, Allah menyambutmu dengan rahmat dan kegembiraan yang tak terbayangkan.',
+      id: 'Jangan pernah mengira Allah menolak kepulanganmu—setiap kali kamu bertobat tulus, Allah menyambutmu dengan rahmat dan kegembiraan yang tak terbayangkan.',
       en: 'Never think Allah rejects your return—every sincere turning back is welcomed with boundless divine mercy.',
     },
     source: {
@@ -485,7 +485,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Innahu layughaanu ‘alaa qalbii, wa innii la-astaghfirullaaha fil yawmi mi'ata marrah.",
     translation: {
-      id: 'Sesungguhnya terkadang hatiku diliputi kabut (kelalaian), dan sesungguhnya aku beristighfar memohon ampun kepada Allah seratus kali dalam sehari.',
+      id: 'Sesungguhnya terkadang hatiku diliputi selubung tipis, dan sesungguhnya aku beristighfar memohon ampun kepada Allah seratus kali dalam sehari.',
       en: 'There is at times some sort of shade upon my heart, and I seek forgiveness from Allah a hundred times a day.',
     },
     reflection: {
@@ -522,7 +522,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Man naffasa ‘an mu'minin kurbatan min kurabid-dunyaa naffasallaahu ‘anhu kurbatan min kurabi yawmil qiyaamah, wa man yassara ‘alaa mu'sirin yassarallaahu ‘alaihi fid-dunyaa wal aakhirah, wa man satara musliman satarahullaahu fid-dunyaa wal aakhirah, wallaahu fii ‘awnil ‘abdi maa kaanal ‘abdu fii ‘awni akhiih, wa man salaka thariiqan yaltamisu fiihi ‘ilman sahhalallaahu lahu bihi thariiqan ilal jannah, wa majtama’a qawmun fii baitin min buyuutillaahi yatluuna kitaaballaahi wa yatadaarasuunahu bainahum illaa nazalat ‘alaihimus-sakiinatu wa ghasyiyathumur-rahmatu wa haffathumul malaa’ikatu wa dzakarahumullaahu fiiman ‘indah, wa man baththa’a bihi ‘amaluhu lam yusri’ bihi nasabuh.",
     translation: {
-      id: 'Barangsiapa melapangkan satu kesusahan seorang mukmin di dunia, niscaya Allah melapangkan baginya satu kesusahan pada hari kiamat. Barangsiapa memudahkan orang yang kesulitan, niscaya Allah memudahkan urusannya di dunia dan di akhirat. Barangsiapa menutupi aib seorang muslim, niscaya Allah menutupi aibnya di dunia dan di akhirat. Allah senantiasa menolong hamba-Nya selama hamba itu menolong saudaranya. Barangsiapa menempuh jalan untuk mencari ilmu, niscaya Allah memudahkan baginya jalan menuju surga. Tidaklah suatu kaum berkumpul di salah satu rumah Allah (masjid) untuk membaca Kitab Allah dan saling mempelajarinya, melainkan ketenangan akan turun kepada mereka, rahmat meliputi mereka, malaikat menaungi mereka, dan Allah menyebut mereka di hadapan para malaikat di sisi-Nya. Dan barangsiapa amalnya lambat, maka nasabnya tidak dapat mempercepatnya.',
+      id: 'Barang siapa melapangkan satu kesusahan seorang mukmin di dunia, niscaya Allah melapangkan baginya satu kesusahan pada hari kiamat. Barang siapa memudahkan orang yang kesulitan, niscaya Allah memudahkan urusannya di dunia dan di akhirat. Barang siapa menutupi aib seorang muslim, niscaya Allah menutupi aibnya di dunia dan di akhirat. Allah senantiasa menolong hamba-Nya selama hamba itu menolong saudaranya. Barang siapa menempuh jalan untuk mencari ilmu, niscaya Allah memudahkan baginya jalan menuju surga. Tidaklah suatu kaum berkumpul di salah satu rumah Allah (masjid) untuk membaca Kitab Allah dan saling mempelajarinya, melainkan ketenangan akan turun kepada mereka, rahmat meliputi mereka, malaikat menaungi mereka, dan Allah menyebut mereka di hadapan para malaikat di sisi-Nya. Dan barang siapa amalnya lambat, maka nasabnya tidak dapat mempercepatnya.',
       en: 'Whoever relieves a believer of a hardship from the hardships of this world, Allah will relieve him of a hardship from the hardships of the Day of Resurrection. Whoever makes things easy for one who is in difficulty, Allah will make things easy for him in this world and in the Hereafter. Whoever conceals the faults of a Muslim, Allah will conceal his faults in this world and in the Hereafter. Allah remains in the aid of His servant so long as the servant aids his brother. Whoever treads a path in search of knowledge, Allah will make easy for him a path to Paradise. No people gather in one of the houses of Allah, reciting the Book of Allah and studying it together, except that tranquility descends upon them, mercy covers them, the angels surround them, and Allah mentions them to those in His presence. And whoever is slowed down by his deeds will not be hastened forward by his lineage.',
     },
     reflection: {
@@ -596,7 +596,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     transliteration:
       "Qaalallaahu: Yaa bna Aadama innaka maa da'awtanii wa rajawtanii ghafartu laka ‘alaa maa kaana fiika wa laa ubaalii. Yaa bna Aadama law balaghat dzunuubuka ‘anaanas-samaa’i tsummastaghfartanii ghafartu laka wa laa ubaalii. Yaa bna Aadama innaka law ataitanii biquraabil ardhi khathaayaa tsumma laqiitanii laa tusyriku bii syai’an la-ataituka biquraabihaa maghfirah.",
     translation: {
-      id: 'Allah berfirman: Wahai anak Adam, selama engkau berdoa dan berharap kepada-Ku, Aku ampuni dosa apa pun yang ada padamu dan Aku tidak peduli (seberapa besarnya). Wahai anak Adam, seandainya dosa-dosamu mencapai awan di langit lalu engkau memohon ampun kepada-Ku, niscaya Aku ampuni dan Aku tidak peduli. Wahai anak Adam, seandainya engkau datang kepada-Ku dengan membawa kesalahan sepenuh bumi lalu engkau menemui-Ku dalam keadaan tidak menyekutukan-Ku dengan sesuatu apa pun, niscaya Aku akan mendatangimu dengan ampunan sepenuh bumi pula.',
+      id: 'Allah berfirman: Wahai anak Adam, selama engkau berdoa dan berharap kepada-Ku, Aku ampuni dosa apa pun yang ada padamu dan Aku tidak peduli (seberapa besarnya). Wahai anak Adam, seandainya dosa-dosamu mencapai awan di langit lalu engkau memohon ampun kepada-Ku, niscaya Aku ampuni dan Aku tidak peduli. Wahai anak Adam, seandainya engkau datang kepada-Ku dengan membawa kesalahan hampir sepenuh bumi lalu engkau menemui-Ku dalam keadaan tidak menyekutukan-Ku dengan sesuatu apa pun, niscaya Aku akan mendatangimu dengan ampunan hampir sepenuh bumi pula.',
       en: 'Allah said: O son of Adam, as long as you call upon Me and hope in Me, I will forgive you for whatever you have done and I do not mind. O son of Adam, were your sins to reach the clouds of the sky and then you sought forgiveness from Me, I would forgive you and I do not mind. O son of Adam, were you to come to Me with sins nearly as great as the earth and then meet Me not associating anything with Me, I would come to you with forgiveness nearly as great as it.',
     },
     reflection: {
@@ -631,7 +631,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic: 'مَنْ لاَ يَشْكُرِ النَّاسَ لاَ يَشْكُرِ اللَّهَ',
     transliteration: 'Man laa yasykurin naasa laa yasykurillaah.',
     translation: {
-      id: 'Barangsiapa tidak bersyukur (berterima kasih) kepada manusia, maka ia tidak bersyukur kepada Allah.',
+      id: 'Barang siapa tidak bersyukur (berterima kasih) kepada manusia, maka ia tidak bersyukur kepada Allah.',
       en: 'Whoever is not grateful to the people is not grateful to Allah.',
     },
     reflection: {
@@ -666,7 +666,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
     arabic: 'لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ',
     transliteration: 'Laisal ghinaa ‘an katsratil ‘aradhi, wa laakinnal ghinaa ghinan-nafs.',
     translation: {
-      id: 'Kekayaan bukanlah karena banyaknya harta benda, melainkan kekayaan yang hakiki adalah kaya hati (merasa cukup dalam jiwa).',
+      id: 'Kekayaan bukanlah karena banyaknya harta benda, melainkan kekayaan yang hakiki adalah kekayaan jiwa (hati yang merasa cukup).',
       en: 'Wealth is not in having many possessions, but rather true wealth is feeling sufficiency in the soul.',
     },
     reflection: {
