@@ -398,13 +398,18 @@ ${layeredHills}
       ${renderDaisy(88, 38, 0.72, '#81A868')}
       ${renderDaisy(40, 66, 0.66, '#81A868')}
     </g>
-    <g stroke="${palette.ornament}" stroke-width="1.3" fill="none" opacity="0.6" stroke-linecap="round">
-      <rect x="688" y="26" width="34" height="38" rx="4" stroke-dasharray="3 2.5" fill="#FAFDF6" fill-opacity="0.85" />
-      <path d="M699 48 Q705 36 711 48 Q705 45 699 48 Z" fill="#93BC77" stroke="none" />
-      <circle cx="705" cy="37" r="2.3" fill="${palette.ornamentSoft}" stroke="none" />
-      <path d="M648 36 Q656 32 664 36 T680 36" />
-      <path d="M648 45 Q656 41 664 45 T680 45" />
-      <path d="M648 54 Q656 50 664 54 T680 54" />
+    <g fill="none">
+      <g stroke="#7CA463" stroke-opacity="0.24" stroke-width="1.1">
+        <rect x="702" y="34" width="24" height="24" rx="2" />
+        <rect x="702" y="34" width="24" height="24" rx="2" transform="rotate(45 714 46)" />
+      </g>
+      <path d="M713 37 A10 10 0 1 0 722.5 51.5 A7.8 7.8 0 1 1 713 37 Z" fill="#C89E44" fill-opacity="0.82" />
+      <path d="M748 76 Q712 72 674 48" stroke="#537645" stroke-opacity="0.45" stroke-width="1.7" stroke-linecap="round" />
+      <path d="M726 71 Q714 58 702 63 Q712 75 726 71 Z" fill="#9BC07F" fill-opacity="0.7" />
+      <path d="M695 60 Q682 52 675 61 Q687 68 695 60 Z" fill="#88B16D" fill-opacity="0.68" />
+      ${renderDaisy(672, 46, 0.68, '#81A868')}
+      ${renderSparkle(689, 32, 3.2, '#C89E44', 0.62)}
+      ${renderSparkle(735, 31, 2.3, '#81A868', 0.52)}
     </g>
   </g>`;
   }

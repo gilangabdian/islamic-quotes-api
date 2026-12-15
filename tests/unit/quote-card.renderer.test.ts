@@ -13,6 +13,8 @@ const sampleQuran = ALL_QUOTES.find((q) => q.id === 'q-001')!;
 const mediumQuran = ALL_QUOTES.find((q) => q.id === 'q-004')!;
 const longQuran = ALL_QUOTES.find((q) => q.id === 'q-005')!;
 const longHadith = ALL_QUOTES.find((q) => q.id === 'h-015')!;
+const sahihHadith = ALL_QUOTES.find((q) => q.id === 'h-019')!;
+const hasanHadith = ALL_QUOTES.find((q) => q.id === 'h-017')!;
 
 function extractSvgHeight(svg: string): number {
   const match = /height="(\d+)"/.exec(svg);
@@ -158,6 +160,41 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
         arabic: false,
       });
       expect(twilight).not.toContain('#0F172D');
+
+      const matcha = renderQuoteCardSvg(sahihHadith, {
+        theme: 'matcha',
+        lang: 'id',
+        reflection: true,
+        arabic: true,
+      });
+      expect(matcha).not.toContain('stroke-dasharray="3 2.5"');
+      expect(matcha).toContain('transform="rotate(45 714 46)"');
+      expect(matcha).toContain('fill="#C89E44"');
+    });
+
+    it('renders Hadith authenticity grades consistently across Sahih and Hasan narrations', () => {
+      const bukhariId = renderQuoteCardSvg(sahihHadith, {
+        theme: 'matcha',
+        lang: 'id',
+        reflection: false,
+        arabic: false,
+      });
+      const bukhariEn = renderQuoteCardSvg(sahihHadith, {
+        theme: 'matcha',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+      });
+      const tirmidhiHasan = renderQuoteCardSvg(hasanHadith, {
+        theme: 'cream',
+        lang: 'id',
+        reflection: false,
+        arabic: false,
+      });
+
+      expect(bukhariId).toContain('HR. BUKHARI NO. 6446 · SHAHIH');
+      expect(bukhariEn).toContain('HR. BUKHARI NO. 6446 · SAHIH');
+      expect(tirmidhiHasan).toContain('HR. TIRMIDZI NO. 3540 · HASAN');
     });
 
     it('scales height dynamically for long quotes, Arabic toggle, and reflection toggle', () => {
