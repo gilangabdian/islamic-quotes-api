@@ -73,7 +73,8 @@ cp .env.example .env
 pnpm dev
 ```
 
-The local server will start on `http://localhost:3000` (or the `PORT` configured in your `.env`).
+> [!NOTE]
+> The local server will start on `http://localhost:3000` (or the `PORT` configured in your `.env`). For interactive docs at `http://localhost:3000/docs`
 
 ### 5. Run Checks Before Opening a PR
 
