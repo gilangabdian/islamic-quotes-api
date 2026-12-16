@@ -17,9 +17,26 @@ function sendFavicon(_req: Request, res: Response): void {
   res.status(200).send(FAVICON_SVG);
 }
 
+const SCALAR_CUSTOM_CSS = `
+  .light-mode {
+    --scalar-color-accent: #0f6b4e;
+    --scalar-button-1: #0b3f30;
+    --scalar-button-1-hover: #14604a;
+    --scalar-button-1-color: #ffffff;
+  }
+  .dark-mode {
+    --scalar-color-accent: #34d399;
+    --scalar-button-1: #14604a;
+    --scalar-button-1-hover: #1b7a5e;
+    --scalar-button-1-color: #ffffff;
+  }
+`;
+
 const scalarDocsHandler = Scalar({
   url: '/openapi.json',
-  theme: 'purple',
+  theme: 'moon',
+  favicon: '/favicon.svg',
+  customCss: SCALAR_CUSTOM_CSS,
   pageTitle: `${APP_NAME} — API Documentation`,
 });
 
