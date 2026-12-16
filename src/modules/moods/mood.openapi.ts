@@ -55,6 +55,18 @@ export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: {
+              moodNotFound: {
+                summary: 'Mood slug does not exist',
+                value: {
+                  error: {
+                    code: 'MOOD_NOT_FOUND',
+                    message: 'Mood "unknown" was not found.',
+                    details: null,
+                  },
+                },
+              },
+            },
           },
         },
       },
@@ -63,6 +75,20 @@ export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: {
+              invalidSlug: {
+                summary: 'Invalid mood slug or pagination parameter',
+                value: {
+                  error: {
+                    code: 'VALIDATION_ERROR',
+                    message: 'Validation failed. Please review the highlighted fields.',
+                    details: {
+                      slug: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"',
+                    },
+                  },
+                },
+              },
+            },
           },
         },
       },

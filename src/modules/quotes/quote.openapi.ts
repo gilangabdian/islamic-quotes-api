@@ -7,6 +7,8 @@ import {
   createSuccessResponseSchema,
 } from '../../common/schemas/envelope.schema';
 import { z } from '../../common/utils/zod';
+import { DATASET_VERSION } from '../../config/constants';
+import { ALL_QUOTES } from '../../data/quotes';
 import {
   DailyQuoteCardQuerySchema,
   DailyQuoteQuerySchema,
@@ -18,9 +20,78 @@ import {
   RandomQuoteQuerySchema,
 } from './quote.schema';
 
+const sampleQuranQuote = ALL_QUOTES.find((q) => q.id === 'q-001') ?? ALL_QUOTES[0]!;
+const sampleHadithQuote = ALL_QUOTES.find((q) => q.id === 'h-019') ?? ALL_QUOTES[0]!;
+const sampleScholarQuote = ALL_QUOTES.find((q) => q.id === 's-001') ?? ALL_QUOTES[0]!;
+
+const singleQuoteExamples = {
+  quran: {
+    summary: "Al-Qur'an verse (QS. Al-Insyirah: 5)",
+    value: {
+      data: sampleQuranQuote,
+      meta: { dataset_version: DATASET_VERSION },
+    },
+  },
+  hadith: {
+    summary: 'Sahih Hadith (HR. Bukhari No. 6446)',
+    value: {
+      data: sampleHadithQuote,
+      meta: { dataset_version: DATASET_VERSION },
+    },
+  },
+  scholar: {
+    summary: "Classical scholar quote (Imam al-Syafi'i)",
+    value: {
+      data: sampleScholarQuote,
+      meta: { dataset_version: DATASET_VERSION },
+    },
+  },
+};
+
+const quoteNotFoundByFilterExample = {
+  noMatch: {
+    summary: 'No matching quote found for filters',
+    value: {
+      error: {
+        code: 'QUOTE_NOT_FOUND',
+        message: 'No quotes match the specified filters.',
+        details: null,
+      },
+    },
+  },
+};
+
+const quoteNotFoundByIdExample = {
+  notFound: {
+    summary: 'Quote ID does not exist',
+    value: {
+      error: {
+        code: 'QUOTE_NOT_FOUND',
+        message: 'Quote with ID "q-999" was not found.',
+        details: null,
+      },
+    },
+  },
+};
+
+const validationErrorExample = {
+  invalidQuery: {
+    summary: 'Invalid query parameter value',
+    value: {
+      error: {
+        code: 'VALIDATION_ERROR',
+        message: 'Validation failed. Please review the highlighted fields.',
+        details: {
+          mood: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"',
+        },
+      },
+    },
+  },
+};
+
 const SvgCardResponseSchema = z.string().openapi({
   description: 'Self-contained SVG quote card markup ready for Markdown or HTML embedding',
-  example: '<svg xmlns="http://www.w3.org/2000/svg" width="680" height="240">...</svg>',
+  example: '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318">...</svg>',
 });
 
 export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
@@ -42,6 +113,25 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(QuoteSchema.array(), PaginatedMetaSchema),
+            examples: {
+              paginated: {
+                summary: 'Paginated quote list',
+                value: {
+                  data: [sampleQuranQuote],
+                  meta: {
+                    dataset_version: DATASET_VERSION,
+                    pagination: {
+                      page: 1,
+                      limit: 10,
+                      total: ALL_QUOTES.length,
+                      total_pages: Math.ceil(ALL_QUOTES.length / 10),
+                      has_next: true,
+                      has_prev: false,
+                    },
+                  },
+                },
+              },
+            },
           },
         },
       },
@@ -50,6 +140,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -72,6 +163,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(QuoteSchema, DatasetMetaSchema),
+            examples: singleQuoteExamples,
           },
         },
       },
@@ -80,6 +172,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByFilterExample,
           },
         },
       },
@@ -88,6 +181,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -110,6 +204,18 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(QuoteSchema, DailyMetaSchema),
+            examples: {
+              daily: {
+                summary: 'Deterministic daily quote for a UTC date',
+                value: {
+                  data: sampleQuranQuote,
+                  meta: {
+                    dataset_version: DATASET_VERSION,
+                    date: '2026-12-09',
+                  },
+                },
+              },
+            },
           },
         },
       },
@@ -118,6 +224,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByFilterExample,
           },
         },
       },
@@ -126,6 +233,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -156,6 +264,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByFilterExample,
           },
         },
       },
@@ -164,6 +273,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -194,6 +304,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByFilterExample,
           },
         },
       },
@@ -202,6 +313,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -233,6 +345,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByIdExample,
           },
         },
       },
@@ -241,6 +354,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },
@@ -263,6 +377,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(QuoteSchema, DatasetMetaSchema),
+            examples: singleQuoteExamples,
           },
         },
       },
@@ -271,6 +386,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: quoteNotFoundByIdExample,
           },
         },
       },
@@ -279,6 +395,7 @@ export function registerQuoteOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: ErrorResponseSchema,
+            examples: validationErrorExample,
           },
         },
       },

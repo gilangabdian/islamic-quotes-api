@@ -1,6 +1,6 @@
 import { z } from '../../common/utils/zod';
 import { DEFAULT_LIMIT, DEFAULT_PAGE, MAX_LIMIT } from '../../config/constants';
-import { BilingualTextSchema, MoodSlugSchema } from '../moods/mood.schema';
+import { MoodSlugSchema } from '../moods/mood.schema';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
@@ -16,6 +16,17 @@ export const AuthenticitySchema = z.enum(AUTHENTICITY_LEVELS).openapi({
   description: 'Authenticity grading of the source',
   example: 'quran',
 });
+
+export const QuoteTranslationSchema = z
+  .object({
+    id: z
+      .string()
+      .trim()
+      .min(1)
+      .openapi({ example: 'Maka, sesungguhnya beserta kesulitan ada kemudahan.' }),
+    en: z.string().trim().min(1).openapi({ example: 'For indeed, with hardship [will be] ease.' }),
+  })
+  .openapi('QuoteTranslation');
 
 export const QuoteReflectionSchema = z
   .object({
@@ -74,7 +85,7 @@ export const QuoteSchema = z
       .min(1)
       .nullable()
       .openapi({ example: "Fa'inna ma‘al-‘usri yusrā(n)." }),
-    translation: BilingualTextSchema,
+    translation: QuoteTranslationSchema,
     reflection: QuoteReflectionSchema,
     source: QuoteSourceSchema,
     verification: QuoteVerificationSchema,
@@ -100,9 +111,14 @@ function isValidCalendarDate(value: string): boolean {
   );
 }
 
+const AuthenticityFilterQuerySchema = z.enum(AUTHENTICITY_LEVELS).optional().openapi({
+  description:
+    "Filter by source authenticity grade. Must match 'type' when both are set: 'quran' for quran, 'sahih' or 'hasan' for hadith, 'scholar_verified' for scholar. Leave unchecked/empty when filtering by 'type' alone.",
+});
+
 const BaseFilterQuerySchema = z.object({
   type: QuoteTypeSchema.optional(),
-  authenticity: AuthenticitySchema.optional(),
+  authenticity: AuthenticityFilterQuerySchema,
   q: z
     .string()
     .trim()
@@ -134,7 +150,7 @@ export const ListQuotesByMoodQuerySchema = BaseFilterQuerySchema;
 export const RandomQuoteQuerySchema = z.object({
   mood: MoodSlugSchema.optional(),
   type: QuoteTypeSchema.optional(),
-  authenticity: AuthenticitySchema.optional(),
+  authenticity: AuthenticityFilterQuerySchema,
   exclude: z
     .string()
     .optional()
@@ -152,8 +168,7 @@ export const RandomQuoteQuerySchema = z.object({
     })
     .openapi({
       type: 'string',
-      description: 'Comma-separated quote IDs to exclude from random selection',
-      example: 'q-001,q-002',
+      description: 'Comma-separated quote IDs to exclude from random selection (e.g. q-001,q-002)',
     }),
 });
 

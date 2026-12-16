@@ -15,7 +15,7 @@ export const StatsDataSchema = z
         [QUOTE_TYPES[1]]: countSchema,
         [QUOTE_TYPES[2]]: countSchema,
       })
-      .openapi({ example: { quran: 24, hadith: 20, scholar: 16 } }),
+      .openapi({ example: { quran: 26, hadith: 20, scholar: 14 } }),
     by_authenticity: z
       .object({
         [AUTHENTICITY_LEVELS[0]]: countSchema,
@@ -23,7 +23,7 @@ export const StatsDataSchema = z
         [AUTHENTICITY_LEVELS[2]]: countSchema,
         [AUTHENTICITY_LEVELS[3]]: countSchema,
       })
-      .openapi({ example: { quran: 24, sahih: 16, hasan: 4, scholar_verified: 16 } }),
+      .openapi({ example: { quran: 26, sahih: 19, hasan: 1, scholar_verified: 14 } }),
     by_mood: z
       .object({
         [MOOD_SLUGS[0]]: countSchema,
@@ -35,12 +35,12 @@ export const StatsDataSchema = z
       })
       .openapi({
         example: {
-          anxious: 12,
-          heartbroken: 10,
-          unmotivated: 10,
-          grateful: 10,
-          repentant: 9,
-          tired: 9,
+          anxious: 24,
+          heartbroken: 21,
+          unmotivated: 18,
+          grateful: 15,
+          repentant: 17,
+          tired: 17,
         },
       }),
   })
