@@ -17,6 +17,22 @@ type OpenApiDocument = ReturnType<OpenApiGeneratorV31['generateDocument']>;
 
 let cachedDocument: OpenApiDocument | null = null;
 
+const OPENAPI_DESCRIPTION = `Mood-first, verified-source Islamic Quotes public REST API serving Al-Qur'an verses, Sahih/Hasan Hadith, and classical scholar quotes with bilingual translations (\`id\` & \`en\`) and short reflections.
+
+![Daily Islamic Quote Card](/api/v1/quotes/daily/card.svg?theme=cream&lang=en)
+
+### Quickstart
+
+- **Quote of the Day**: \`GET /api/v1/quotes/daily\`
+- **Random by Mood**: \`GET /api/v1/quotes/random?mood=anxious\`
+- **Embeddable SVG Card**: \`GET /api/v1/quotes/daily/card.svg?theme=matcha&lang=id&arabic=true\`
+
+### Highlights
+
+- **Canonical Moods**: \`anxious\`, \`heartbroken\`, \`unmotivated\`, \`grateful\`, \`repentant\`, \`tired\`
+- **Verified Sources**: Al-Qur'an (LPMQ Kemenag RI 2019 & Saheeh International), Sahih/Hasan Hadith (Sunnah.com), and primary classical books.
+- **No Auth Required**: Free public read-only API with standardized \`{ data, meta }\` / \`{ error }\` responses and rate limiting.`;
+
 export function generateOpenApiDocument(): OpenApiDocument {
   const registry = new OpenAPIRegistry();
 
@@ -39,10 +55,10 @@ export function generateOpenApiDocument(): OpenApiDocument {
     info: {
       title: APP_NAME,
       version: APP_VERSION,
-      description:
-        'Mood-first, verified-source Islamic Quotes public REST API serving Al-Qur’an verses, Sahih/Hasan Hadith, and classical scholar quotes with bilingual translations and reflections.',
+      description: OPENAPI_DESCRIPTION,
       license: {
         name: 'MIT',
+        url: 'https://opensource.org/licenses/MIT',
       },
     },
     servers: [
