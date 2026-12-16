@@ -36,9 +36,58 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
         schemaName,
       );
     }
+
+    const randomCardParams = res.body.paths['/api/v1/quotes/random/card.svg'].get
+      .parameters as Array<{
+      name: string;
+      description?: string;
+      schema?: { example?: unknown };
+      example?: unknown;
+    }>;
+    const authenticityParam = randomCardParams.find((p) => p.name === 'authenticity');
+    const excludeParam = randomCardParams.find((p) => p.name === 'exclude');
+
+    expect(authenticityParam?.description).toContain('scholar_verified');
+    expect(authenticityParam?.description).toContain('sahih');
+    expect(authenticityParam?.schema?.example).toBeUndefined();
+    expect(authenticityParam?.example).toBeUndefined();
+    expect(excludeParam?.schema?.example).toBeUndefined();
+    expect(excludeParam?.example).toBeUndefined();
+
+    // Verify Quote.translation uses a real verse example (not mood label "Cemas"/"Anxious")
+    expect(res.body.components.schemas.QuoteTranslation.properties.id.example).toContain(
+      'kesulitan',
+    );
+    expect(res.body.components.schemas.QuoteTranslation.properties.en.example).toContain(
+      'hardship',
+    );
+
+    // Verify named OpenAPI 3.1 examples on 200, 404, and 422 responses
+    const randomQuoteResponses = res.body.paths['/api/v1/quotes/random'].get.responses;
+    expect(randomQuoteResponses['200'].content['application/json'].examples).toHaveProperty(
+      'quran',
+    );
+    expect(randomQuoteResponses['200'].content['application/json'].examples).toHaveProperty(
+      'hadith',
+    );
+    expect(randomQuoteResponses['200'].content['application/json'].examples).toHaveProperty(
+      'scholar',
+    );
+    expect(
+      randomQuoteResponses['404'].content['application/json'].examples.noMatch.value.error.code,
+    ).toBe('QUOTE_NOT_FOUND');
+    expect(
+      randomQuoteResponses['422'].content['application/json'].examples.invalidQuery.value.error
+        .code,
+    ).toBe('VALIDATION_ERROR');
+
+    const moodQuotesResponses = res.body.paths['/api/v1/moods/{slug}/quotes'].get.responses;
+    expect(
+      moodQuotesResponses['404'].content['application/json'].examples.moodNotFound.value.error.code,
+    ).toBe('MOOD_NOT_FOUND');
   });
 
-  it('GET /docs renders the interactive Scalar API Reference HTML with SVG favicon link', async () => {
+  it('GET /docs renders the interactive Scalar API Reference HTML with moon theme, Emerald accent, and SVG favicon', async () => {
     const res = await request(app).get('/docs');
 
     expect(res.status).toBe(200);
@@ -46,6 +95,10 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(res.text).toContain('/openapi.json');
     expect(res.text).toContain('Islamic Quotes API');
     expect(res.text).toContain('<link rel="icon" type="image/svg+xml" href="/favicon.svg" />');
+    expect(res.text).toMatch(/"theme"\s*:\s*"moon"/);
+    expect(res.text).toMatch(/"favicon"\s*:\s*"\/favicon\.svg"/);
+    expect(res.text).toContain('--scalar-color-accent: #0f6b4e');
+    expect(res.text).not.toMatch(/"showDeveloperTools"\s*:\s*"never"/);
   });
 
   it('GET /favicon.svg and /favicon.ico serve the custom SVG favicon with stable caching', async () => {
