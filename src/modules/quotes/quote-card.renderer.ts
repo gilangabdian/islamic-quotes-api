@@ -7,6 +7,7 @@ export interface RenderQuoteCardOptions {
   lang: CardLang;
   reflection: boolean;
   arabic: boolean;
+  mood?: MoodSlug;
 }
 
 type CardVariant = 'lofi' | 'modern';
@@ -305,8 +306,8 @@ export function wrapArabicText(input: string, maxVisualCharsPerLine: number): st
   return lines;
 }
 
-function resolveMoodLabel(quote: Quote, lang: CardLang): string {
-  const primaryMood = quote.moods[0];
+function resolveMoodLabel(quote: Quote, lang: CardLang, requestedMood?: MoodSlug): string {
+  const primaryMood = requestedMood ?? quote.moods[0];
   if (!primaryMood) {
     return '';
   }
@@ -461,7 +462,7 @@ function renderLofiCard(
   options: RenderQuoteCardOptions,
   palette: CardPalette,
 ): string {
-  const moodLabel = resolveMoodLabel(quote, options.lang);
+  const moodLabel = resolveMoodLabel(quote, options.lang, options.mood);
   const moodPillText = moodLabel.length > 0 ? `✦  ${moodLabel}` : '';
   const sourceReference = formatSourceReference(quote, options.lang);
 
@@ -604,7 +605,7 @@ function renderModernCard(
   palette: CardPalette,
 ): string {
   const paddingX = 36;
-  const moodLabel = resolveMoodLabel(quote, options.lang);
+  const moodLabel = resolveMoodLabel(quote, options.lang, options.mood);
   const moodPillText = moodLabel.length > 0 ? `✦  ${moodLabel}` : '';
   const sourceReference = formatSourceReference(quote, options.lang);
 

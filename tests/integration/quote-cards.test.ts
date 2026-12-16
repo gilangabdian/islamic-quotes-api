@@ -47,8 +47,18 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     expect(res.headers['cross-origin-resource-policy']).toBe('cross-origin');
     expect(res.headers['cache-control']).toBe(CACHE_CONTROL.NO_STORE);
     expect(svg).toContain('#F4F8EE');
+    expect(svg).toContain('✦  Anxious');
     expect(svg).not.toContain('QS. AL-INSYIRAH: 5');
     expect(svg).not.toContain('Al-Qur&#39;an');
+
+    // Repeated random calls with mood=anxious must always keep the Anxious badge consistent
+    for (let i = 0; i < 10; i++) {
+      const repeated = await request(app).get(
+        '/api/v1/quotes/random/card.svg?mood=anxious&theme=twilight&lang=en',
+      );
+      expect(repeated.status).toBe(200);
+      expect(getSvgBody(repeated)).toContain('✦  Anxious');
+    }
   });
 
   it('GET /api/v1/quotes/:id/card.svg renders all 6 themes and all 3 quote categories completely', async () => {

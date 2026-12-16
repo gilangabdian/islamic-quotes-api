@@ -197,6 +197,36 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
       expect(tirmidhiHasan).toContain('HR. TIRMIDZI NO. 3540 · HASAN');
     });
 
+    it('prioritizes requested mood filter over quote.moods[0] in both cozy and modern themes', () => {
+      // h-019 has moods: ['grateful', 'anxious'] -> moods[0] is 'grateful'
+      const lofiFiltered = renderQuoteCardSvg(sahihHadith, {
+        theme: 'twilight',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+        mood: 'anxious',
+      });
+      const modernFiltered = renderQuoteCardSvg(sahihHadith, {
+        theme: 'emerald',
+        lang: 'id',
+        reflection: false,
+        arabic: false,
+        mood: 'anxious',
+      });
+      const unfiltered = renderQuoteCardSvg(sahihHadith, {
+        theme: 'twilight',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+      });
+
+      expect(lofiFiltered).toContain('✦  Anxious');
+      expect(lofiFiltered).not.toContain('✦  Grateful');
+      expect(modernFiltered).toContain('✦  Cemas');
+      expect(modernFiltered).not.toContain('✦  Bersyukur');
+      expect(unfiltered).toContain('✦  Grateful');
+    });
+
     it('scales height dynamically for long quotes, Arabic toggle, and reflection toggle', () => {
       const shortNoArabic = renderQuoteCardSvg(sampleQuran, {
         theme: 'cream',
