@@ -11,6 +11,12 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(res.headers['cache-control']).toBe('public, max-age=3600, s-maxage=86400');
     expect(res.body.openapi).toBe('3.1.0');
     expect(res.body.info.title).toBe('Islamic Quotes API');
+    expect(res.body.info.license).toEqual({
+      name: 'MIT',
+      url: 'https://opensource.org/licenses/MIT',
+    });
+    expect(res.body.info.description).toContain('/api/v1/quotes/daily/card.svg');
+    expect(res.body.info.description).toContain('### Quickstart');
 
     const expectedPaths = [
       '/health',
