@@ -935,4 +935,149 @@ export const QURAN_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 'q-027',
+    type: 'quran',
+    moods: ['anxious', 'repentant', 'heartbroken'],
+    arabic:
+      'وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ',
+    transliteration:
+      'Wa żan-nūni iż żahaba mugāḍiban fa ẓanna allan naqdira ‘alaihi fa nādā fiẓ-ẓulumāti allā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn(a).',
+    translation: {
+      id: '(Ingatlah pula) Zun Nun (Yunus) ketika dia pergi dalam keadaan marah, lalu dia menyangka bahwa Kami tidak akan menyulitkannya. Maka, dia berdoa dalam kegelapan yang berlapis-lapis, “Tidak ada tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang-orang zalim.”',
+      en: 'And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."',
+    },
+    reflection: {
+      id: 'Di ruang paling sempit dan gelap sekalipun, pengakuan tulus dan tasbih Nabi Yunus menjadi jalan paling dekat menuju kelapangan dari Allah.',
+      en: 'Even in the deepest darkness, sincere humility and glorifying Allah—just as Prophet Yunus prayed—opens the path to relief.',
+    },
+    source: {
+      reference: "QS. Al-Anbiya': 87",
+      book: 'Al-Quran',
+      chapter: "Al-Anbiya'",
+      number: '87',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/21/87',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'q-028',
+    type: 'quran',
+    moods: ['anxious', 'heartbroken', 'repentant'],
+    arabic:
+      'وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ',
+    transliteration:
+      "Wa iżā sa'alaka ‘ibādī ‘annī fa innī qarīb(un), ujību da‘watad-dā‘i iżā da‘ān(i), falyastajībū lī walyu'minū bī la‘allahum yarsyudūn(a).",
+    translation: {
+      id: 'Apabila hamba-hamba-Ku bertanya kepadamu (Nabi Muhammad) tentang Aku, sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku. Maka, hendaklah mereka memenuhi (perintah)-Ku dan beriman kepada-Ku agar mereka selalu berada dalam kebenaran.',
+      en: 'And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.',
+    },
+    reflection: {
+      id: 'Kamu tidak perlu berteriak untuk didengar Allah—Dia begitu dekat, dan setiap doa tulus yang terucap di hatimu sudah berada dalam penjagaan-Nya.',
+      en: 'You never have to shout to be heard by Allah—He is near, and every sincere whisper of your heart reaches Him directly.',
+    },
+    source: {
+      reference: 'QS. Al-Baqarah: 186',
+      book: 'Al-Quran',
+      chapter: 'Al-Baqarah',
+      number: '186',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/2/186',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'q-029',
+    type: 'quran',
+    moods: ['tired', 'anxious', 'heartbroken'],
+    arabic: 'فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ',
+    transliteration:
+      'Fasaqā lahumā ṡumma tawallā ilaẓ-ẓilli faqāla rabbi innī limā anzalta ilayya min khairin faqīr(un).',
+    translation: {
+      id: 'Maka, dia (Musa) memberi minum (ternak) kedua perempuan itu. Dia kemudian berpindah ke tempat yang teduh, lalu berdoa, “Ya Tuhanku, sesungguhnya aku sangat memerlukan suatu kebaikan (rezeki) yang Engkau turunkan kepadaku.”',
+      en: 'So he watered [their flocks] for them; then he went back to the shade and said, "My Lord, indeed I am, for whatever good You would send down to me, in need."',
+    },
+    reflection: {
+      id: 'Saat tenaga habis dan kamu merasa sendirian di tempat asing, tetaplah berbuat baik lalu akui kebutuhanmu sepenuhnya di hadapan Allah—kebaikan dari-Nya segera menyusul.',
+      en: 'Even when exhausted and feeling out of place, do one quiet act of kindness and bring your need directly to Allah—His goodness is never far behind.',
+    },
+    source: {
+      reference: 'QS. Al-Qasas: 24',
+      book: 'Al-Quran',
+      chapter: 'Al-Qasas',
+      number: '24',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/28/24',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'q-030',
+    type: 'quran',
+    moods: ['anxious', 'unmotivated'],
+    arabic: 'قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ',
+    transliteration: 'Qāla kallā, inna ma‘iya rabbī sayahdīn(i).',
+    translation: {
+      id: 'Dia (Musa) berkata, “Tidak! Sesungguhnya Tuhanku bersamaku. Dia akan menunjukiku.”',
+      en: '[Moses] said, "No! Indeed, with me is my Lord; He will guide me."',
+    },
+    reflection: {
+      id: 'Ketika jalan di depan tampak buntu dari segala arah, pegang keyakinan Nabi Musa: selama Allah bersamamu, Dia pasti membukakan jalan keluar.',
+      en: 'When every road ahead looks blocked, hold firmly to Prophet Musa’s certainty: with Allah beside you, He will guide the way through.',
+    },
+    source: {
+      reference: "QS. Asy-Syu'ara': 62",
+      book: 'Al-Quran',
+      chapter: "Asy-Syu'ara'",
+      number: '62',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/26/62',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;

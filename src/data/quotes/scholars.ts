@@ -501,4 +501,148 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 's-015',
+    type: 'scholar',
+    moods: ['tired', 'heartbroken'],
+    arabic: 'وَجَدْنَا خَيْرَ عَيْشِنَا بِالصَّبْرِ',
+    transliteration: 'Wajadnaa khaira ‘aisyinaa bish-shabr.',
+    translation: {
+      id: 'Kami mendapati sebaik-baik kehidupan kami dengan kesabaran.',
+      en: 'We found the best of our lives through patience.',
+    },
+    reflection: {
+      id: 'Kesabaran bukan sekadar menahan sakit, melainkan kunci yang membuat hati tetap lapang dan utuh melewati setiap musim berat.',
+      en: 'Patience is not mere endurance—it is what keeps the heart steady, spacious, and whole through every heavy season.',
+    },
+    source: {
+      reference: "Umar bin Al-Khattab — 'Uddat al-Sabirin (Ibnul Qayyim)",
+      book: "'Uddat al-Sabirin",
+      chapter: 'Virtue of Patience',
+      number: null,
+      narrator: 'Umar bin Al-Khattab',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari/81',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-016',
+    type: 'scholar',
+    moods: ['heartbroken', 'grateful', 'anxious'],
+    arabic: 'رُبَّمَا أَعْطَاكَ فَمَنَعَكَ، وَرُبَّمَا مَنَعَكَ فَأَعْطَاكَ',
+    transliteration: 'Rubbamaa a’thaaka famana’aka, wa rubbamaa mana’aka fa-a’thaaka.',
+    translation: {
+      id: 'Boleh jadi Dia memberimu namun hakikatnya menahan (kebaikan), dan boleh jadi Dia menahan darimu namun hakikatnya memberimu karunia.',
+      en: 'Sometimes He gives to you and in truth withholds from you, and sometimes He withholds from you and in truth gives to you.',
+    },
+    reflection: {
+      id: 'Doa yang belum terkabul sesuai keinginanmu bisa jadi adalah penjagaan terbaik Allah—sering kali penundaan justru menyimpan karunia yang lebih indah.',
+      en: 'An unanswered wish is often Allah’s quiet protection—what feels like withholding may be the very gift that saves your heart.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 83',
+      number: '83',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D9%84%D8%AD%D9%83%D9%85+%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%A6%D9%8A%D8%A9',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-017',
+    type: 'scholar',
+    moods: ['unmotivated', 'repentant'],
+    arabic: 'النَّفْسُ إِنْ لَمْ تَشْغَلْهَا بِالْحَقِّ شَغَلَتْكَ بِالْبَاطِلِ',
+    transliteration: 'An-nafsu in lam tasyghalhaa bil-haqqi syaghalatka bil-baathil.',
+    translation: {
+      id: 'Jiwa itu, jika tidak engkau sibukkan dengan kebenaran, niscaya ia akan menyibukkanmu dengan kebatilan.',
+      en: 'The soul, if you do not occupy it with truth, will surely occupy you with falsehood.',
+    },
+    reflection: {
+      id: 'Kekosongan tanpa arah mudah menyeret pikiran pada kegelisahan dan kelalaian; isi harimu dengan satu aktivitas bermanfaat yang mendekatkanmu pada kebaikan.',
+      en: 'Aimless emptiness quickly pulls the mind toward distraction; anchor your day with one purposeful task that moves you toward good.',
+    },
+    source: {
+      reference: 'Ibnul Qayyim al-Jauziyyah — Al-Wabil al-Sayyib',
+      book: 'Al-Wabil al-Sayyib',
+      chapter: 'Benefit 72',
+      number: '72',
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D9%84%D9%88%D8%A7%D8%A8%D9%84+%D8%A7%D9%84%D8%B5%D9%8A%D8%A8',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 's-018',
+    type: 'scholar',
+    moods: ['unmotivated', 'grateful'],
+    arabic: 'يَا ابْنَ آدَمَ، إِنَّمَا أَنْتَ أَيَّامٌ، كُلَّمَا ذَهَبَ يَوْمٌ ذَهَبَ بَعْضُكَ',
+    transliteration:
+      'Yaa bna Aadama, innamaa anta ayyaamun, kullamaa dzahaba yawmun dzahaba ba’dhuka.',
+    translation: {
+      id: 'Wahai anak Adam, sesungguhnya engkau hanyalah kumpulan hari; setiap kali satu hari berlalu, maka sebagian dirimu pun ikut pergi.',
+      en: 'O son of Adam, you are nothing but a collection of days; whenever a day passes, a part of you passes with it.',
+    },
+    reflection: {
+      id: 'Hari ini tidak akan terulang dua kali—hargai waktu yang masih Allah titipkan dengan amal tulus, sekecil apa pun langkahnya.',
+      en: 'Today will never return—treasure the hours Allah has entrusted to you with sincere action, however small the step.',
+    },
+    source: {
+      reference: "Hasan al-Bashri — Hilyat al-Awliya' (Abu Nu'aim al-Isfahani)",
+      book: "Hilyat al-Awliya'",
+      chapter: 'Biography of Hasan al-Bashri',
+      number: null,
+      narrator: 'Hasan al-Bashri',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%AD%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A7%D8%A1',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;

@@ -731,4 +731,147 @@ export const HADITH_QUOTES: readonly Quote[] = [
       image_bg: null,
     },
   },
+  {
+    id: 'h-021',
+    type: 'hadith',
+    moods: ['anxious', 'heartbroken', 'tired'],
+    arabic: 'كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ',
+    transliteration: 'Kun fid-dunyaa ka-annaka ghariibun, aw ‘aabiru sabiil.',
+    translation: {
+      id: 'Jadilah engkau di dunia ini seakan-akan orang asing atau seorang pengembara.',
+      en: 'Be in this world as if you were a stranger or a traveler.',
+    },
+    reflection: {
+      id: 'Dunia hanyalah tempat singgah sebentar—jangan terlalu larut menggenggam hal yang fana, agar hatimu lebih ringan melangkah pulang menuju Allah.',
+      en: 'This world is only a brief stop along the journey—hold worldly worries lightly so your heart stays free on the path back to Allah.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6416',
+      book: 'Sahih al-Bukhari',
+      chapter: 'To Make the Heart Tender (Ar-Riqaq)',
+      number: '6416',
+      narrator: 'Abdullah bin Umar',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6416',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'h-022',
+    type: 'hadith',
+    moods: ['grateful', 'unmotivated'],
+    arabic: 'نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ',
+    transliteration:
+      'Ni’mataani maghbuunun fiihimaa katsiirun minan-naas: ash-shihhatu wal faraagh.',
+    translation: {
+      id: 'Ada dua nikmat yang banyak manusia tertipu di dalamnya, yaitu kesehatan dan waktu luang.',
+      en: 'There are two blessings that many people are deceived into losing: health and free time.',
+    },
+    reflection: {
+      id: 'Selagi badan masih sehat dan waktu masih lapang hari ini, syukuri keduanya dengan melangkah melakukan satu kebaikan yang bermakna.',
+      en: 'While you still hold health and open time today, honor both blessings by investing them in one meaningful good deed.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6412',
+      book: 'Sahih al-Bukhari',
+      chapter: 'To Make the Heart Tender (Ar-Riqaq)',
+      number: '6412',
+      narrator: 'Abdullah bin Abbas',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6412',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'h-023',
+    type: 'hadith',
+    moods: ['tired', 'anxious', 'unmotivated'],
+    arabic: 'يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ تُنَفِّرُوا',
+    transliteration: 'Yassiruu wa laa tu’assiruu, wa basysyiruu wa laa tunaffiruu.',
+    translation: {
+      id: 'Permudahlah dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari.',
+      en: 'Make things easy and do not make them difficult, give glad tidings and do not make people run away.',
+    },
+    reflection: {
+      id: 'Islam datang membawa kemudahan dan harapan—mulailah bersikap lembut kepada diri sendiri maupun orang di sekitarmu hari ini.',
+      en: 'Islam arrives with ease and hope—practice gentleness with yourself and bring calm encouragement to those around you today.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 69',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Knowledge (Al-Ilm)',
+      number: '69',
+      narrator: 'Anas bin Malik',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:69',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
+  {
+    id: 'h-024',
+    type: 'hadith',
+    moods: ['repentant', 'heartbroken', 'anxious'],
+    arabic:
+      'لَمَّا خَلَقَ اللَّهُ الْخَلْقَ كَتَبَ فِي كِتَابِهِ ـ هُوَ يَكْتُبُ عَلَى نَفْسِهِ، وَهْوَ وَضْعٌ عِنْدَهُ عَلَى الْعَرْشِ ـ إِنَّ رَحْمَتِي تَغْلِبُ غَضَبِي',
+    transliteration:
+      'Lammaa khalaqallaahul khalqa kataba fii kitaabihi — huwa yaktubu ‘alaa nafsihi, wa huwa wadh’un ‘indahu ‘alal ‘arsy — inna rahmatii taghlibu ghadhabii.',
+    translation: {
+      id: 'Ketika Allah menciptakan makhluk, Dia menuliskan dalam Kitab-Nya—yang Dia tetapkan atas diri-Nya dan diletakkan di sisi-Nya di atas ‘Arsy—: "Sesungguhnya rahmat-Ku mengalahkan murka-Ku."',
+      en: 'When Allah created the creation, He wrote in His Book—which He wrote upon Himself and which rests with Him above the Throne—: "Verily, My mercy overcomes My anger."',
+    },
+    reflection: {
+      id: 'Sebesar apa pun ketakutan atau penyesalanmu hari ini, ingatlah bahwa kasih sayang Allah jauh melampaui segalanya.',
+      en: 'No matter how heavy your fear or regret feels today, remember that Allah’s mercy always outweighs everything else.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 7404',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Oneness, Uniqueness of Allah (Tawheed)',
+      number: '7404',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:7404',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+    media: {
+      audio_url: null,
+      image_bg: null,
+    },
+  },
 ] as const;
