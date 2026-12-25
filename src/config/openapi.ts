@@ -33,9 +33,31 @@ const OPENAPI_DESCRIPTION = `Mood-first, verified-source Islamic Quotes public R
 
 ### SVG Card Themes
 
-Click any card to open the full-size SVG (\`cream\`, \`matcha\`, \`twilight\`, \`emerald\`, \`dark\`, \`light\`):
+A preview of the card themes you can use (click any card to open full size):
 
-[![Theme: cream — Doa Nabi Yunus (QS. Al-Anbiya': 87)](/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true)](/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true) [![Theme: matcha — QS. Al-Baqarah: 152](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true)](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true) [![Theme: twilight — HR. Bukhari No. 6416](/api/v1/quotes/h-021/card.svg?theme=twilight&lang=en&arabic=true)](/api/v1/quotes/h-021/card.svg?theme=twilight&lang=en&arabic=true) [![Theme: emerald — HR. Bukhari No. 7404](/api/v1/quotes/h-024/card.svg?theme=emerald&lang=id&arabic=true)](/api/v1/quotes/h-024/card.svg?theme=emerald&lang=id&arabic=true) [![Theme: dark — QS. Al-Insyirah: 5](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en)](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en) [![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)`;
+**\`cream\`**
+
+[![Theme: cream — Doa Nabi Yunus (QS. Al-Anbiya': 87)](/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true)](/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true)
+
+**\`matcha\`**
+
+[![Theme: matcha — QS. Al-Baqarah: 152](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true)](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true)
+
+**\`twilight\`**
+
+[![Theme: twilight — HR. Bukhari No. 6416](/api/v1/quotes/h-021/card.svg?theme=twilight&lang=en&arabic=true)](/api/v1/quotes/h-021/card.svg?theme=twilight&lang=en&arabic=true)
+
+**\`emerald\`**
+
+[![Theme: emerald — HR. Bukhari No. 7404](/api/v1/quotes/h-024/card.svg?theme=emerald&lang=id&arabic=true)](/api/v1/quotes/h-024/card.svg?theme=emerald&lang=id&arabic=true)
+
+**\`dark\`**
+
+[![Theme: dark — QS. Al-Insyirah: 5](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en)](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en)
+
+**\`light\`**
+
+[![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)`;
 
 export function generateOpenApiDocument(): OpenApiDocument {
   const registry = new OpenAPIRegistry();

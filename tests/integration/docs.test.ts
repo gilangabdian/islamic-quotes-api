@@ -17,6 +17,17 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     });
     expect(res.body.info.description).toContain('### Quickstart');
     expect(res.body.info.description).toContain('### SVG Card Themes');
+    expect(res.body.info.description).toContain('A preview of the card themes you can use');
+    for (const themeLabel of [
+      '**`cream`**',
+      '**`matcha`**',
+      '**`twilight`**',
+      '**`emerald`**',
+      '**`dark`**',
+      '**`light`**',
+    ]) {
+      expect(res.body.info.description).toContain(themeLabel);
+    }
     for (const cardPath of [
       '/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true',
       '/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true',
@@ -114,7 +125,8 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(res.text).toMatch(/"theme"\s*:\s*"moon"/);
     expect(res.text).toMatch(/"favicon"\s*:\s*"\/favicon\.svg"/);
     expect(res.text).toContain('--scalar-color-accent: #0f6b4e');
-    expect(res.text).toContain('grid-template-columns: repeat(2, minmax(0, 1fr))');
+    expect(res.text).toContain('img[src*="/card.svg"]');
+    expect(res.text).toContain('margin: 6px 0 24px');
     expect(res.text).toContain('transform: scale(1.02)');
     expect(res.text).not.toContain('box-shadow');
     expect(res.text).not.toMatch(/"showDeveloperTools"\s*:\s*"never"/);
