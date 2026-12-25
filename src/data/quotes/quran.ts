@@ -220,7 +220,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-007',
     type: 'quran',
-    moods: ['tired', 'heartbroken'],
+    moods: ['heartbroken', 'tired'],
     arabic: 'وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ',
     transliteration: "Wa lā tahinū wa lā taḥzanū wa antumul-a‘launa in kuntum mu'minīn(a).",
     translation: {
@@ -938,7 +938,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-027',
     type: 'quran',
-    moods: ['anxious', 'repentant', 'heartbroken'],
+    moods: ['repentant', 'anxious', 'heartbroken'],
     arabic:
       'وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ',
     transliteration:

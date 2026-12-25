@@ -151,7 +151,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-005',
     type: 'hadith',
-    moods: ['anxious', 'grateful', 'repentant'],
+    moods: ['repentant', 'anxious', 'grateful'],
     arabic: 'مَنْ قَالَ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ. فِي يَوْمٍ مِائَةَ مَرَّةٍ حُطَّتْ خَطَايَاهُ، وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ',
     transliteration:
       "Man qaala subhaanallaahi wa bihamdihi fii yawmin mi'ata marratin huththat khathaayaahu wa in kaanat mitsla zabadil bahr.",

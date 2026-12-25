@@ -113,4 +113,30 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
       }
     }
   });
+
+  it('assigns audited primary moods at moods[0] and covers every canonical mood as a primary mood', () => {
+    const expectedPrimaryMoods = {
+      'q-027': 'repentant',
+      'q-007': 'heartbroken',
+      'h-005': 'repentant',
+      's-008': 'repentant',
+    } as const;
+
+    for (const [id, expectedMood] of Object.entries(expectedPrimaryMoods)) {
+      const quote = ALL_QUOTES.find((item) => item.id === id);
+      expect(quote, `Missing audited quote "${id}"`).toBeDefined();
+      expect(
+        quote!.moods[0],
+        `Expected primary mood "${expectedMood}" at moods[0] for "${id}"`,
+      ).toBe(expectedMood);
+    }
+
+    const primaryMoodsPresent = new Set(ALL_QUOTES.map((quote) => quote.moods[0]));
+    for (const slug of MOOD_SLUGS) {
+      expect(
+        primaryMoodsPresent.has(slug),
+        `Canonical mood "${slug}" should appear as primary mood (moods[0]) in at least one quote`,
+      ).toBe(true);
+    }
+  });
 });

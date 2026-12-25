@@ -254,7 +254,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
   {
     id: 's-008',
     type: 'scholar',
-    moods: ['unmotivated', 'repentant'],
+    moods: ['repentant', 'unmotivated'],
     arabic: 'حَاسِبُوا أَنْفُسَكُمْ قَبْلَ أَنْ تُحَاسَبُوا، وَزِنُوهَا قَبْلَ أَنْ تُوزَنُوا',
     transliteration: 'Haasibuu anfusakum qabla an tuhaasabuu, wa zinuuhaa qabla an tuuzanuu.',
     translation: {
