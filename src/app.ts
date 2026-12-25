@@ -1,6 +1,6 @@
 import cors from 'cors';
-import express, { type Express } from 'express';
-import helmet from 'helmet';
+import express, { type Express, type RequestHandler } from 'express';
+import helmetModule, { type HelmetOptions } from 'helmet';
 import {
   globalErrorMiddleware,
   notFoundMiddleware,
@@ -12,6 +12,16 @@ import {
 import { createHttpLogger } from './common/utils/logger.js';
 import { env } from './config/env.js';
 import { rootRouter } from './routes/index.js';
+
+type HelmetMiddlewareFactory = (options?: Readonly<HelmetOptions>) => RequestHandler;
+
+// helmet@8 ships `"types": "./index.d.cts"` without a `"types"` condition in `"exports"`.
+// When Vercel's TypeScript host resolves the CJS declaration under ESM, the default import
+// is typed as a namespace (`{ default: Helmet }`) instead of a callable function.
+const helmet: HelmetMiddlewareFactory =
+  typeof helmetModule === 'function'
+    ? (helmetModule as HelmetMiddlewareFactory)
+    : (helmetModule as unknown as { default: HelmetMiddlewareFactory }).default;
 
 export interface CreateAppOptions {
   rateLimit?: RateLimitOptions;
