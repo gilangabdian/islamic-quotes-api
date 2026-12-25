@@ -15,8 +15,18 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       name: 'MIT',
       url: 'https://opensource.org/licenses/MIT',
     });
-    expect(res.body.info.description).toContain('/api/v1/quotes/daily/card.svg');
     expect(res.body.info.description).toContain('### Quickstart');
+    expect(res.body.info.description).toContain('### SVG Card Themes');
+    for (const cardPath of [
+      '/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true',
+      '/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true',
+      '/api/v1/quotes/h-021/card.svg?theme=twilight&lang=en&arabic=true',
+      '/api/v1/quotes/h-024/card.svg?theme=emerald&lang=id&arabic=true',
+      '/api/v1/quotes/q-001/card.svg?theme=dark&lang=en',
+      '/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true',
+    ]) {
+      expect(res.body.info.description).toContain(cardPath);
+    }
 
     const expectedPaths = [
       '/health',
@@ -104,6 +114,9 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(res.text).toMatch(/"theme"\s*:\s*"moon"/);
     expect(res.text).toMatch(/"favicon"\s*:\s*"\/favicon\.svg"/);
     expect(res.text).toContain('--scalar-color-accent: #0f6b4e');
+    expect(res.text).toContain('grid-template-columns: repeat(2, minmax(0, 1fr))');
+    expect(res.text).toContain('transform: scale(1.02)');
+    expect(res.text).not.toContain('box-shadow');
     expect(res.text).not.toMatch(/"showDeveloperTools"\s*:\s*"never"/);
   });
 

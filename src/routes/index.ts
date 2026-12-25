@@ -30,6 +30,31 @@ const SCALAR_CUSTOM_CSS = `
     --scalar-button-1-hover: #1b7a5e;
     --scalar-button-1-color: #ffffff;
   }
+  p:has(> a > img[src*="/card.svg"]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+    margin-top: 12px;
+  }
+  p:has(> a > img[src*="/card.svg"]) > a {
+    display: block;
+    transition: transform 0.2s ease;
+  }
+  p:has(> a > img[src*="/card.svg"]) > a:hover {
+    transform: scale(1.02);
+  }
+  p:has(> a > img[src*="/card.svg"]) > a > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+  @media (max-width: 540px) {
+    p:has(> a > img[src*="/card.svg"]) {
+      grid-template-columns: 1fr;
+    }
+  }
 `;
 
 const scalarDocsHandler = Scalar({
