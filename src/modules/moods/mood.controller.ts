@@ -1,10 +1,10 @@
 import type { Request, Response } from 'express';
-import { getValidated } from '../../common/middlewares/validate.middleware';
-import { sendSuccess } from '../../common/utils/api-response';
-import type { ListQuotesByMoodQuery } from '../quotes/quote.schema';
-import { type QuoteService, quoteService } from '../quotes/quote.service';
-import type { MoodSlugParam } from './mood.schema';
-import { type MoodService, moodService } from './mood.service';
+import { getValidated } from '../../common/middlewares/validate.middleware.js';
+import { sendSuccess } from '../../common/utils/api-response.js';
+import type { ListQuotesByMoodQuery } from '../quotes/quote.schema.js';
+import { type QuoteService, quoteService } from '../quotes/quote.service.js';
+import type { MoodSlugParam } from './mood.schema.js';
+import { type MoodService, moodService } from './mood.service.js';
 
 export interface MoodController {
   listMoods(req: Request, res: Response): void;

@@ -1,13 +1,18 @@
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import app from '../../src/app';
-import { DATASET_VERSION } from '../../src/config/constants';
-import { MOODS } from '../../src/data/moods';
-import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
-import { ReadinessDataSchema } from '../../src/modules/health/health.schema';
-import { MoodWithCountSchema } from '../../src/modules/moods/mood.schema';
-import { QuoteSchema } from '../../src/modules/quotes/quote.schema';
-import { StatsDataSchema } from '../../src/modules/stats/stats.schema';
+import app from '../../src/app.js';
+import { DATASET_VERSION } from '../../src/config/constants.js';
+import { MOODS } from '../../src/data/moods.js';
+import {
+  ALL_QUOTES,
+  HADITH_QUOTES,
+  QURAN_QUOTES,
+  SCHOLAR_QUOTES,
+} from '../../src/data/quotes/index.js';
+import { ReadinessDataSchema } from '../../src/modules/health/health.schema.js';
+import { MoodWithCountSchema } from '../../src/modules/moods/mood.schema.js';
+import { QuoteSchema } from '../../src/modules/quotes/quote.schema.js';
+import { StatsDataSchema } from '../../src/modules/stats/stats.schema.js';
 
 describe('v1 HTTP Endpoints (Stage 4 Integration Verification)', () => {
   describe('GET /api/v1/health', () => {

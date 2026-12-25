@@ -1,7 +1,7 @@
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import app, { createApp } from '../../src/app';
-import { CACHE_CONTROL } from '../../src/config/constants';
+import app, { createApp } from '../../src/app.js';
+import { CACHE_CONTROL } from '../../src/config/constants.js';
 
 describe('Production Hardening (Security, CORS, Rate Limit, Edge Caching)', () => {
   describe('Helmet Security Headers & Scalar /docs CSP Exemption', () => {

@@ -1,4 +1,4 @@
-import { z } from '../utils/zod';
+import { z } from '../utils/zod.js';
 
 export const PaginationMetaSchema = z
   .object({

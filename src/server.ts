@@ -1,6 +1,6 @@
-import app from './app';
-import { logger } from './common/utils/logger';
-import { env } from './config/env';
+import app from './app.js';
+import { logger } from './common/utils/logger.js';
+import { env } from './config/env.js';
 
 if (!env.IS_VERCEL) {
   const server = app.listen(env.PORT, () => {

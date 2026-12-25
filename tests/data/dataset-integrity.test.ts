@@ -1,8 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { MOODS } from '../../src/data/moods';
-import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
-import { MOOD_SLUGS, MoodSchema } from '../../src/modules/moods/mood.schema';
-import { QuoteSchema } from '../../src/modules/quotes/quote.schema';
+import { MOODS } from '../../src/data/moods.js';
+import {
+  ALL_QUOTES,
+  HADITH_QUOTES,
+  QURAN_QUOTES,
+  SCHOLAR_QUOTES,
+} from '../../src/data/quotes/index.js';
+import { MOOD_SLUGS, MoodSchema } from '../../src/modules/moods/mood.schema.js';
+import { QuoteSchema } from '../../src/modules/quotes/quote.schema.js';
 
 describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
   it('validates all moods against MoodSchema with full coverage and zero duplicate slugs', () => {

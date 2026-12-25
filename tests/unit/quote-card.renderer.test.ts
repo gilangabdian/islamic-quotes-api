@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_QUOTES } from '../../src/data/quotes';
+import { ALL_QUOTES } from '../../src/data/quotes/index.js';
 import {
   escapeXml,
   getArabicVisualLength,
   renderQuoteCardSvg,
   wrapArabicText,
   wrapText,
-} from '../../src/modules/quotes/quote-card.renderer';
-import { CARD_THEMES, type Quote } from '../../src/modules/quotes/quote.schema';
+} from '../../src/modules/quotes/quote-card.renderer.js';
+import { CARD_THEMES, type Quote } from '../../src/modules/quotes/quote.schema.js';
 
 const sampleQuran = ALL_QUOTES.find((q) => q.id === 'q-001')!;
 const mediumQuran = ALL_QUOTES.find((q) => q.id === 'q-004')!;

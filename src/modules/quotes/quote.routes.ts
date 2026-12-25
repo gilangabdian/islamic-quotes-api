@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { cacheControl } from '../../common/middlewares/cache.middleware';
-import { validate } from '../../common/middlewares/validate.middleware';
-import { CACHE_CONTROL } from '../../config/constants';
-import { quoteController } from './quote.controller';
+import { cacheControl } from '../../common/middlewares/cache.middleware.js';
+import { validate } from '../../common/middlewares/validate.middleware.js';
+import { CACHE_CONTROL } from '../../config/constants.js';
+import { quoteController } from './quote.controller.js';
 import {
   DailyQuoteCardQuerySchema,
   DailyQuoteQuerySchema,
@@ -11,7 +11,7 @@ import {
   QuoteIdParamSchema,
   RandomQuoteCardQuerySchema,
   RandomQuoteQuerySchema,
-} from './quote.schema';
+} from './quote.schema.js';
 
 export const quoteRouter: Router = Router();
 

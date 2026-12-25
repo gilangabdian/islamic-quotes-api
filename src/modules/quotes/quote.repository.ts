@@ -1,5 +1,5 @@
-import { ALL_QUOTES } from '../../data/quotes';
-import type { Quote } from './quote.schema';
+import { ALL_QUOTES } from '../../data/quotes/index.js';
+import type { Quote } from './quote.schema.js';
 
 export interface IQuoteRepository {
   findAll(): readonly Quote[];

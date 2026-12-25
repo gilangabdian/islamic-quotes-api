@@ -5,17 +5,17 @@ import {
   ErrorResponseSchema,
   PaginatedMetaSchema,
   createSuccessResponseSchema,
-} from '../../src/common/schemas/envelope.schema';
-import { buildPaginationMeta } from '../../src/common/utils/api-response';
-import { LivenessDataSchema, ReadinessDataSchema } from '../../src/modules/health/health.schema';
-import { MoodWithCountSchema } from '../../src/modules/moods/mood.schema';
+} from '../../src/common/schemas/envelope.schema.js';
+import { buildPaginationMeta } from '../../src/common/utils/api-response.js';
+import { LivenessDataSchema, ReadinessDataSchema } from '../../src/modules/health/health.schema.js';
+import { MoodWithCountSchema } from '../../src/modules/moods/mood.schema.js';
 import {
   DailyQuoteQuerySchema,
   ListQuotesQuerySchema,
   QuoteSchema,
   RandomQuoteQuerySchema,
-} from '../../src/modules/quotes/quote.schema';
-import { StatsDataSchema } from '../../src/modules/stats/stats.schema';
+} from '../../src/modules/quotes/quote.schema.js';
+import { StatsDataSchema } from '../../src/modules/stats/stats.schema.js';
 
 describe('Domain Schemas & Response Helpers', () => {
   it('calculates pagination metadata accurately including zero-total and last-page boundaries', () => {

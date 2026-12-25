@@ -1,9 +1,9 @@
-import { AppError } from '../../common/errors/app-error';
-import type { DatasetMeta } from '../../common/utils/api-response';
-import { DATASET_VERSION } from '../../config/constants';
-import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository';
-import { type IMoodRepository, moodRepository } from './mood.repository';
-import type { Mood, MoodSlug, MoodWithCount } from './mood.schema';
+import { AppError } from '../../common/errors/app-error.js';
+import type { DatasetMeta } from '../../common/utils/api-response.js';
+import { DATASET_VERSION } from '../../config/constants.js';
+import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository.js';
+import { type IMoodRepository, moodRepository } from './mood.repository.js';
+import type { Mood, MoodSlug, MoodWithCount } from './mood.schema.js';
 
 export interface ListMoodsResult {
   items: MoodWithCount[];

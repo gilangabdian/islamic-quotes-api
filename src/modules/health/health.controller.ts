@@ -1,10 +1,10 @@
 import type { Request, Response } from 'express';
-import { sendSuccess } from '../../common/utils/api-response';
-import { APP_NAME, APP_VERSION, DATASET_VERSION } from '../../config/constants';
-import { env } from '../../config/env';
-import { type IMoodRepository, moodRepository } from '../moods/mood.repository';
-import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository';
-import type { LivenessData, ReadinessData } from './health.schema';
+import { sendSuccess } from '../../common/utils/api-response.js';
+import { APP_NAME, APP_VERSION, DATASET_VERSION } from '../../config/constants.js';
+import { env } from '../../config/env.js';
+import { type IMoodRepository, moodRepository } from '../moods/mood.repository.js';
+import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository.js';
+import type { LivenessData, ReadinessData } from './health.schema.js';
 
 export interface HealthController {
   getLiveness(req: Request, res: Response): void;

@@ -1,6 +1,6 @@
 import pino from 'pino';
 import { pinoHttp } from 'pino-http';
-import { env } from '../../config/env';
+import { env } from '../../config/env.js';
 
 const isPrettyLocal = env.NODE_ENV === 'development' && !env.IS_VERCEL;
 

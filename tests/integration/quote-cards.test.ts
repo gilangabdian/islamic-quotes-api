@@ -1,8 +1,8 @@
 import request, { type Response } from 'supertest';
 import { describe, expect, it } from 'vitest';
-import app from '../../src/app';
-import { CACHE_CONTROL } from '../../src/config/constants';
-import { CARD_THEMES } from '../../src/modules/quotes/quote.schema';
+import app from '../../src/app.js';
+import { CACHE_CONTROL } from '../../src/config/constants.js';
+import { CARD_THEMES } from '../../src/modules/quotes/quote.schema.js';
 
 function getSvgBody(res: Response): string {
   return Buffer.isBuffer(res.body) ? res.body.toString('utf8') : res.text;

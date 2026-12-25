@@ -1,13 +1,13 @@
 import { Scalar } from '@scalar/express-api-reference';
 import { type Request, type Response, Router } from 'express';
-import { cacheControl } from '../common/middlewares/cache.middleware';
-import { sendSuccess } from '../common/utils/api-response';
-import { APP_NAME, APP_VERSION, CACHE_CONTROL } from '../config/constants';
-import { env } from '../config/env';
-import { FAVICON_SVG } from '../config/favicon';
-import { getOpenApiDocument } from '../config/openapi';
-import { healthController } from '../modules/health/health.controller';
-import { v1Router } from './v1.routes';
+import { cacheControl } from '../common/middlewares/cache.middleware.js';
+import { sendSuccess } from '../common/utils/api-response.js';
+import { APP_NAME, APP_VERSION, CACHE_CONTROL } from '../config/constants.js';
+import { env } from '../config/env.js';
+import { FAVICON_SVG } from '../config/favicon.js';
+import { getOpenApiDocument } from '../config/openapi.js';
+import { healthController } from '../modules/health/health.controller.js';
+import { v1Router } from './v1.routes.js';
 
 export const rootRouter: Router = Router();
 

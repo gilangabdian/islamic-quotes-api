@@ -1,4 +1,4 @@
-import type { Mood } from '../modules/moods/mood.schema';
+import type { Mood } from '../modules/moods/mood.schema.js';
 
 export const MOODS: readonly Mood[] = [
   {

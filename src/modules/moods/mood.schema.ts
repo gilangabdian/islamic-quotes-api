@@ -1,4 +1,4 @@
-import { z } from '../../common/utils/zod';
+import { z } from '../../common/utils/zod.js';
 
 export const MOOD_SLUGS = [
   'anxious',

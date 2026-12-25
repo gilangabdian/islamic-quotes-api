@@ -1,7 +1,7 @@
-import type { Quote } from '../../modules/quotes/quote.schema';
-import { HADITH_QUOTES } from './hadith';
-import { QURAN_QUOTES } from './quran';
-import { SCHOLAR_QUOTES } from './scholars';
+import type { Quote } from '../../modules/quotes/quote.schema.js';
+import { HADITH_QUOTES } from './hadith.js';
+import { QURAN_QUOTES } from './quran.js';
+import { SCHOLAR_QUOTES } from './scholars.js';
 
 export const ALL_QUOTES: readonly Quote[] = [
   ...QURAN_QUOTES,

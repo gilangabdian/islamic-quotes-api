@@ -1,6 +1,6 @@
-import { MOODS } from '../../data/moods';
-import type { Mood, MoodSlug } from '../moods/mood.schema';
-import type { CardLang, CardTheme, Quote } from './quote.schema';
+import { MOODS } from '../../data/moods.js';
+import type { Mood, MoodSlug } from '../moods/mood.schema.js';
+import type { CardLang, CardTheme, Quote } from './quote.schema.js';
 
 export interface RenderQuoteCardOptions {
   theme: CardTheme;

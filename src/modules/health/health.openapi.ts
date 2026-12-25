@@ -1,7 +1,7 @@
 import type { OpenAPIRegistry } from '@asteasolutions/zod-to-openapi';
-import { createSuccessResponseSchema } from '../../common/schemas/envelope.schema';
-import { z } from '../../common/utils/zod';
-import { LivenessDataSchema, ReadinessDataSchema } from './health.schema';
+import { createSuccessResponseSchema } from '../../common/schemas/envelope.schema.js';
+import { z } from '../../common/utils/zod.js';
+import { LivenessDataSchema, ReadinessDataSchema } from './health.schema.js';
 
 export function registerHealthOpenApi(registry: OpenAPIRegistry): void {
   registry.register('LivenessData', LivenessDataSchema);

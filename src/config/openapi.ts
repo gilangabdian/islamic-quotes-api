@@ -6,12 +6,12 @@ import {
   ErrorResponseSchema,
   PaginatedMetaSchema,
   PaginationMetaSchema,
-} from '../common/schemas/envelope.schema';
-import { registerHealthOpenApi } from '../modules/health/health.openapi';
-import { registerMoodOpenApi } from '../modules/moods/mood.openapi';
-import { registerQuoteOpenApi } from '../modules/quotes/quote.openapi';
-import { registerStatsOpenApi } from '../modules/stats/stats.openapi';
-import { APP_NAME, APP_VERSION } from './constants';
+} from '../common/schemas/envelope.schema.js';
+import { registerHealthOpenApi } from '../modules/health/health.openapi.js';
+import { registerMoodOpenApi } from '../modules/moods/mood.openapi.js';
+import { registerQuoteOpenApi } from '../modules/quotes/quote.openapi.js';
+import { registerStatsOpenApi } from '../modules/stats/stats.openapi.js';
+import { APP_NAME, APP_VERSION } from './constants.js';
 
 type OpenApiDocument = ReturnType<OpenApiGeneratorV31['generateDocument']>;
 

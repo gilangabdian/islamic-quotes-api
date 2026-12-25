@@ -1,15 +1,15 @@
 import express from 'express';
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import mainApp from '../../src/app';
-import { AppError } from '../../src/common/errors/app-error';
+import mainApp from '../../src/app.js';
+import { AppError } from '../../src/common/errors/app-error.js';
 import {
   globalErrorMiddleware,
   notFoundMiddleware,
-} from '../../src/common/middlewares/error.middleware';
-import { getValidated, validate } from '../../src/common/middlewares/validate.middleware';
-import { sendSuccess } from '../../src/common/utils/api-response';
-import { z } from '../../src/common/utils/zod';
+} from '../../src/common/middlewares/error.middleware.js';
+import { getValidated, validate } from '../../src/common/middlewares/validate.middleware.js';
+import { sendSuccess } from '../../src/common/utils/api-response.js';
+import { z } from '../../src/common/utils/zod.js';
 
 function createTestApp() {
   const app = express();

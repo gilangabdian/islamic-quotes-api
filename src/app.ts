@@ -1,14 +1,17 @@
 import cors from 'cors';
 import express, { type Express } from 'express';
 import helmet from 'helmet';
-import { globalErrorMiddleware, notFoundMiddleware } from './common/middlewares/error.middleware';
+import {
+  globalErrorMiddleware,
+  notFoundMiddleware,
+} from './common/middlewares/error.middleware.js';
 import {
   type RateLimitOptions,
   createRateLimiter,
-} from './common/middlewares/rate-limit.middleware';
-import { createHttpLogger } from './common/utils/logger';
-import { env } from './config/env';
-import { rootRouter } from './routes';
+} from './common/middlewares/rate-limit.middleware.js';
+import { createHttpLogger } from './common/utils/logger.js';
+import { env } from './config/env.js';
+import { rootRouter } from './routes/index.js';
 
 export interface CreateAppOptions {
   rateLimit?: RateLimitOptions;

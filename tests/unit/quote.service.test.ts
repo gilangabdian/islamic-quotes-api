@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { AppError } from '../../src/common/errors/app-error';
-import { DATASET_VERSION } from '../../src/config/constants';
-import { ALL_QUOTES } from '../../src/data/quotes';
-import { StaticQuoteRepository } from '../../src/modules/quotes/quote.repository';
-import { createQuoteService, quoteService } from '../../src/modules/quotes/quote.service';
+import { AppError } from '../../src/common/errors/app-error.js';
+import { DATASET_VERSION } from '../../src/config/constants.js';
+import { ALL_QUOTES } from '../../src/data/quotes/index.js';
+import { StaticQuoteRepository } from '../../src/modules/quotes/quote.repository.js';
+import { createQuoteService, quoteService } from '../../src/modules/quotes/quote.service.js';
 
 describe('QuoteService (Pure Business Logic)', () => {
   describe('listQuotes', () => {

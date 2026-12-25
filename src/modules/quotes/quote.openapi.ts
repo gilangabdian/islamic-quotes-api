@@ -5,10 +5,10 @@ import {
   ErrorResponseSchema,
   PaginatedMetaSchema,
   createSuccessResponseSchema,
-} from '../../common/schemas/envelope.schema';
-import { z } from '../../common/utils/zod';
-import { DATASET_VERSION } from '../../config/constants';
-import { ALL_QUOTES } from '../../data/quotes';
+} from '../../common/schemas/envelope.schema.js';
+import { z } from '../../common/utils/zod.js';
+import { DATASET_VERSION } from '../../config/constants.js';
+import { ALL_QUOTES } from '../../data/quotes/index.js';
 import {
   DailyQuoteCardQuerySchema,
   DailyQuoteQuerySchema,
@@ -18,7 +18,7 @@ import {
   QuoteSchema,
   RandomQuoteCardQuerySchema,
   RandomQuoteQuerySchema,
-} from './quote.schema';
+} from './quote.schema.js';
 
 const sampleQuranQuote = ALL_QUOTES.find((q) => q.id === 'q-001') ?? ALL_QUOTES[0]!;
 const sampleHadithQuote = ALL_QUOTES.find((q) => q.id === 'h-019') ?? ALL_QUOTES[0]!;

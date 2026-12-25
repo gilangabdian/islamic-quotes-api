@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { MOODS } from '../../src/data/moods';
-import { ALL_QUOTES } from '../../src/data/quotes';
-import { StaticMoodRepository, moodRepository } from '../../src/modules/moods/mood.repository';
-import { StaticQuoteRepository, quoteRepository } from '../../src/modules/quotes/quote.repository';
+import { MOODS } from '../../src/data/moods.js';
+import { ALL_QUOTES } from '../../src/data/quotes/index.js';
+import { StaticMoodRepository, moodRepository } from '../../src/modules/moods/mood.repository.js';
+import {
+  StaticQuoteRepository,
+  quoteRepository,
+} from '../../src/modules/quotes/quote.repository.js';
 
 describe('Static Repositories (O(1) Lookup & DI)', () => {
   describe('StaticMoodRepository', () => {

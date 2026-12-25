@@ -1,13 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { AppError } from '../../src/common/errors/app-error';
-import { DATASET_VERSION } from '../../src/config/constants';
-import { ALL_QUOTES, HADITH_QUOTES, QURAN_QUOTES, SCHOLAR_QUOTES } from '../../src/data/quotes';
-import { StaticMoodRepository } from '../../src/modules/moods/mood.repository';
-import { MOOD_SLUGS } from '../../src/modules/moods/mood.schema';
-import { createMoodService, moodService } from '../../src/modules/moods/mood.service';
-import { StaticQuoteRepository } from '../../src/modules/quotes/quote.repository';
-import { StatsDataSchema } from '../../src/modules/stats/stats.schema';
-import { createStatsService, statsService } from '../../src/modules/stats/stats.service';
+import { AppError } from '../../src/common/errors/app-error.js';
+import { DATASET_VERSION } from '../../src/config/constants.js';
+import {
+  ALL_QUOTES,
+  HADITH_QUOTES,
+  QURAN_QUOTES,
+  SCHOLAR_QUOTES,
+} from '../../src/data/quotes/index.js';
+import { StaticMoodRepository } from '../../src/modules/moods/mood.repository.js';
+import { MOOD_SLUGS } from '../../src/modules/moods/mood.schema.js';
+import { createMoodService, moodService } from '../../src/modules/moods/mood.service.js';
+import { StaticQuoteRepository } from '../../src/modules/quotes/quote.repository.js';
+import { StatsDataSchema } from '../../src/modules/stats/stats.schema.js';
+import { createStatsService, statsService } from '../../src/modules/stats/stats.service.js';
 
 describe('MoodService & StatsService (Pure Business Logic)', () => {
   describe('MoodService', () => {

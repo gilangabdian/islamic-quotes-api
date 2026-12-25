@@ -1,4 +1,4 @@
-import type { Quote } from '../../modules/quotes/quote.schema';
+import type { Quote } from '../../modules/quotes/quote.schema.js';
 
 export const HADITH_QUOTES: readonly Quote[] = [
   {

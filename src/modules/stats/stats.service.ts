@@ -1,9 +1,9 @@
-import { DATASET_VERSION } from '../../config/constants';
-import { type IMoodRepository, moodRepository } from '../moods/mood.repository';
-import { type MoodSlug } from '../moods/mood.schema';
-import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository';
-import type { Authenticity, QuoteType } from '../quotes/quote.schema';
-import type { StatsData } from './stats.schema';
+import { DATASET_VERSION } from '../../config/constants.js';
+import { type IMoodRepository, moodRepository } from '../moods/mood.repository.js';
+import { type MoodSlug } from '../moods/mood.schema.js';
+import { type IQuoteRepository, quoteRepository } from '../quotes/quote.repository.js';
+import type { Authenticity, QuoteType } from '../quotes/quote.schema.js';
+import type { StatsData } from './stats.schema.js';
 
 export interface StatsService {
   getStats(): StatsData;

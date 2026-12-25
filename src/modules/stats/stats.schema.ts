@@ -1,6 +1,6 @@
-import { z } from '../../common/utils/zod';
-import { MOOD_SLUGS } from '../moods/mood.schema';
-import { AUTHENTICITY_LEVELS, QUOTE_TYPES } from '../quotes/quote.schema';
+import { z } from '../../common/utils/zod.js';
+import { MOOD_SLUGS } from '../moods/mood.schema.js';
+import { AUTHENTICITY_LEVELS, QUOTE_TYPES } from '../quotes/quote.schema.js';
 
 const countSchema = z.number().int().min(0);
 

@@ -1,8 +1,8 @@
 import type { ErrorRequestHandler, NextFunction, Request, Response } from 'express';
 import { ZodError } from 'zod';
-import { CACHE_CONTROL } from '../../config/constants';
-import { AppError } from '../errors/app-error';
-import { logger } from '../utils/logger';
+import { CACHE_CONTROL } from '../../config/constants.js';
+import { AppError } from '../errors/app-error.js';
+import { logger } from '../utils/logger.js';
 
 const TRANSPORT_PREFIXES = new Set(['body', 'query', 'params', 'path']);
 

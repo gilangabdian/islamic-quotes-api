@@ -1,4 +1,4 @@
-import type { Quote } from '../../modules/quotes/quote.schema';
+import type { Quote } from '../../modules/quotes/quote.schema.js';
 
 export const QURAN_QUOTES: readonly Quote[] = [
   {

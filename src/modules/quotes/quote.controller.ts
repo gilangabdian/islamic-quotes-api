@@ -1,7 +1,7 @@
 import type { Request, Response } from 'express';
-import { getValidated } from '../../common/middlewares/validate.middleware';
-import { sendSuccess } from '../../common/utils/api-response';
-import { renderQuoteCardSvg } from './quote-card.renderer';
+import { getValidated } from '../../common/middlewares/validate.middleware.js';
+import { sendSuccess } from '../../common/utils/api-response.js';
+import { renderQuoteCardSvg } from './quote-card.renderer.js';
 import type {
   DailyQuoteCardQuery,
   DailyQuoteQuery,
@@ -10,8 +10,8 @@ import type {
   QuoteIdParam,
   RandomQuoteCardQuery,
   RandomQuoteQuery,
-} from './quote.schema';
-import { type QuoteService, quoteService } from './quote.service';
+} from './quote.schema.js';
+import { type QuoteService, quoteService } from './quote.service.js';
 
 export interface QuoteController {
   list(req: Request, res: Response): void;

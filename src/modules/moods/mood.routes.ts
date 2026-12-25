@@ -1,10 +1,10 @@
 import { Router } from 'express';
-import { cacheControl } from '../../common/middlewares/cache.middleware';
-import { validate } from '../../common/middlewares/validate.middleware';
-import { CACHE_CONTROL } from '../../config/constants';
-import { ListQuotesByMoodQuerySchema } from '../quotes/quote.schema';
-import { moodController } from './mood.controller';
-import { MoodSlugParamSchema } from './mood.schema';
+import { cacheControl } from '../../common/middlewares/cache.middleware.js';
+import { validate } from '../../common/middlewares/validate.middleware.js';
+import { CACHE_CONTROL } from '../../config/constants.js';
+import { ListQuotesByMoodQuerySchema } from '../quotes/quote.schema.js';
+import { moodController } from './mood.controller.js';
+import { MoodSlugParamSchema } from './mood.schema.js';
 
 export const moodRouter: Router = Router();
 

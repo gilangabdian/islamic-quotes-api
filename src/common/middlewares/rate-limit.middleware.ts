@@ -1,7 +1,7 @@
 import type { RequestHandler } from 'express';
 import rateLimit from 'express-rate-limit';
-import { CACHE_CONTROL } from '../../config/constants';
-import { env } from '../../config/env';
+import { CACHE_CONTROL } from '../../config/constants.js';
+import { env } from '../../config/env.js';
 
 export interface RateLimitOptions {
   windowMs?: number;

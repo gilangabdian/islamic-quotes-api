@@ -1,6 +1,6 @@
-import { z } from '../../common/utils/zod';
-import { DEFAULT_LIMIT, DEFAULT_PAGE, MAX_LIMIT } from '../../config/constants';
-import { MoodSlugSchema } from '../moods/mood.schema';
+import { z } from '../../common/utils/zod.js';
+import { DEFAULT_LIMIT, DEFAULT_PAGE, MAX_LIMIT } from '../../config/constants.js';
+import { MoodSlugSchema } from '../moods/mood.schema.js';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;

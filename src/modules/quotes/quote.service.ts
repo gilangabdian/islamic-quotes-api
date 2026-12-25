@@ -1,12 +1,12 @@
-import { AppError } from '../../common/errors/app-error';
+import { AppError } from '../../common/errors/app-error.js';
 import {
   type DatasetMeta,
   type PaginatedMeta,
   buildPaginationMeta,
-} from '../../common/utils/api-response';
-import { DATASET_VERSION } from '../../config/constants';
-import { type IQuoteRepository, quoteRepository } from './quote.repository';
-import type { DailyQuoteQuery, ListQuotesQuery, Quote, RandomQuoteQuery } from './quote.schema';
+} from '../../common/utils/api-response.js';
+import { DATASET_VERSION } from '../../config/constants.js';
+import { type IQuoteRepository, quoteRepository } from './quote.repository.js';
+import type { DailyQuoteQuery, ListQuotesQuery, Quote, RandomQuoteQuery } from './quote.schema.js';
 
 export interface DailyMeta extends DatasetMeta {
   date: string;

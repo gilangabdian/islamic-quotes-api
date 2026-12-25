@@ -1,8 +1,8 @@
 import { Router } from 'express';
-import { healthRouter } from '../modules/health/health.routes';
-import { moodRouter } from '../modules/moods/mood.routes';
-import { quoteRouter } from '../modules/quotes/quote.routes';
-import { statsRouter } from '../modules/stats/stats.routes';
+import { healthRouter } from '../modules/health/health.routes.js';
+import { moodRouter } from '../modules/moods/mood.routes.js';
+import { quoteRouter } from '../modules/quotes/quote.routes.js';
+import { statsRouter } from '../modules/stats/stats.routes.js';
 
 export const v1Router: Router = Router();
 

@@ -1,5 +1,5 @@
-import { MOODS } from '../../data/moods';
-import type { Mood, MoodSlug } from './mood.schema';
+import { MOODS } from '../../data/moods.js';
+import type { Mood, MoodSlug } from './mood.schema.js';
 
 export interface IMoodRepository {
   findAll(): readonly Mood[];

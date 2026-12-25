@@ -4,9 +4,9 @@ import {
   ErrorResponseSchema,
   PaginatedMetaSchema,
   createSuccessResponseSchema,
-} from '../../common/schemas/envelope.schema';
-import { ListQuotesByMoodQuerySchema, QuoteSchema } from '../quotes/quote.schema';
-import { MoodSlugParamSchema, MoodWithCountSchema } from './mood.schema';
+} from '../../common/schemas/envelope.schema.js';
+import { ListQuotesByMoodQuerySchema, QuoteSchema } from '../quotes/quote.schema.js';
+import { MoodSlugParamSchema, MoodWithCountSchema } from './mood.schema.js';
 
 export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
   registry.register('MoodWithCount', MoodWithCountSchema);

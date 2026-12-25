@@ -1,6 +1,6 @@
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import app from '../../src/app';
+import app from '../../src/app.js';
 
 describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
   it('GET /openapi.json returns a valid OpenAPI 3.1 document with all v1 paths and schemas', async () => {
