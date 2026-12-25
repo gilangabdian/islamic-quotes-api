@@ -37,7 +37,7 @@ const scalarDocsHandler = Scalar({
   theme: 'moon',
   favicon: '/favicon.svg',
   customCss: SCALAR_CUSTOM_CSS,
-  pageTitle: `${APP_NAME} — API Documentation`,
+  pageTitle: `${APP_NAME} | API Documentation`,
 });
 
 rootRouter.get('/', cacheControl(CACHE_CONTROL.STABLE), (_req, res) => {
