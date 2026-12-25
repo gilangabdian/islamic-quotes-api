@@ -1,5 +1,5 @@
-import type { RequestHandler } from 'express';
-import rateLimit from 'express-rate-limit';
+import type { Request, RequestHandler, Response } from 'express';
+import { rateLimit } from 'express-rate-limit';
 import { CACHE_CONTROL } from '../../config/constants.js';
 import { env } from '../../config/env.js';
 
@@ -14,7 +14,7 @@ export function createRateLimiter(options: RateLimitOptions = {}): RequestHandle
     limit: options.limit ?? env.RATE_LIMIT_MAX,
     standardHeaders: true,
     legacyHeaders: false,
-    handler: (_req, res) => {
+    handler: (_req: Request, res: Response) => {
       res.setHeader('Cache-Control', CACHE_CONTROL.NO_STORE);
       res.status(429).json({
         error: {
