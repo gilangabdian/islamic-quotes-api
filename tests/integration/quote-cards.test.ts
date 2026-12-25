@@ -93,6 +93,25 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     }
   });
 
+  it('renders audited primary mood badge and respects reflection=false in docs showcase cards', async () => {
+    const yunusRes = await request(app).get(
+      '/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true',
+    );
+    const yunusSvg = getSvgBody(yunusRes);
+    expect(yunusRes.status).toBe(200);
+    expect(yunusSvg).toContain('✦  Ingin Taubat');
+    expect(yunusSvg).not.toContain('✦  Cemas');
+    expect(yunusSvg).toContain('Di ruang paling sempit dan gelap sekalipun');
+
+    const baqarahRes = await request(app).get(
+      '/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true&reflection=false',
+    );
+    const baqarahSvg = getSvgBody(baqarahRes);
+    expect(baqarahRes.status).toBe(200);
+    expect(baqarahSvg).toContain('✦  Grateful');
+    expect(baqarahSvg).not.toContain('Pause and reflect');
+  });
+
   it('returns 404 JSON error with no-store for unknown quote ID or impossible random filter combo', async () => {
     const missingId = await request(app).get('/api/v1/quotes/q-9999/card.svg');
     expect(missingId.status).toBe(404);

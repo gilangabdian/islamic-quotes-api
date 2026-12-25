@@ -33,7 +33,7 @@ const OPENAPI_DESCRIPTION = `Mood-first, verified-source Islamic Quotes public R
 
 ### SVG Card Themes
 
-A preview of the card themes you can use (click any card to open full size):
+A preview of the card themes you can use.
 
 **\`cream\`**
 
@@ -41,7 +41,7 @@ A preview of the card themes you can use (click any card to open full size):
 
 **\`matcha\`**
 
-[![Theme: matcha — QS. Al-Baqarah: 152](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true)](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true)
+[![Theme: matcha — QS. Al-Baqarah: 152](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true&reflection=false)](/api/v1/quotes/q-018/card.svg?theme=matcha&lang=en&arabic=true&reflection=false)
 
 **\`twilight\`**
 
@@ -53,11 +53,11 @@ A preview of the card themes you can use (click any card to open full size):
 
 **\`dark\`**
 
-[![Theme: dark — QS. Al-Insyirah: 5](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en)](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en)
+[![Theme: dark — QS. Al-Insyirah: 5](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en&reflection=false)](/api/v1/quotes/q-001/card.svg?theme=dark&lang=en&reflection=false)
 
 **\`light\`**
 
-[![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true)`;
+[![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)`;
 
 export function generateOpenApiDocument(): OpenApiDocument {
   const registry = new OpenAPIRegistry();
