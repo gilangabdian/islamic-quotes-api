@@ -2,6 +2,7 @@ import type { OpenAPIRegistry } from '@asteasolutions/zod-to-openapi';
 import { createSuccessResponseSchema } from '../../common/schemas/envelope.schema.js';
 import { z } from '../../common/utils/zod.js';
 import { StatsDataSchema } from './stats.schema.js';
+import { statsService } from './stats.service.js';
 
 export function registerStatsOpenApi(registry: OpenAPIRegistry): void {
   registry.register('StatsData', StatsDataSchema);
@@ -19,6 +20,15 @@ export function registerStatsOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(StatsDataSchema, z.null()),
+            examples: {
+              summary: {
+                summary: 'Live dataset coverage breakdown',
+                value: {
+                  data: statsService.getStats(),
+                  meta: null,
+                },
+              },
+            },
           },
         },
       },

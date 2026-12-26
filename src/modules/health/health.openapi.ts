@@ -1,6 +1,9 @@
 import type { OpenAPIRegistry } from '@asteasolutions/zod-to-openapi';
 import { createSuccessResponseSchema } from '../../common/schemas/envelope.schema.js';
 import { z } from '../../common/utils/zod.js';
+import { APP_NAME, APP_VERSION, DATASET_VERSION } from '../../config/constants.js';
+import { MOODS } from '../../data/moods.js';
+import { ALL_QUOTES } from '../../data/quotes/index.js';
 import { LivenessDataSchema, ReadinessDataSchema } from './health.schema.js';
 
 export function registerHealthOpenApi(registry: OpenAPIRegistry): void {
@@ -19,6 +22,20 @@ export function registerHealthOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(LivenessDataSchema, z.null()),
+            examples: {
+              healthy: {
+                summary: 'Healthy runtime liveness probe',
+                value: {
+                  data: {
+                    status: 'healthy',
+                    app: APP_NAME,
+                    environment: 'production',
+                    timestamp: '2026-12-26T00:00:00.000Z',
+                  },
+                  meta: null,
+                },
+              },
+            },
           },
         },
       },
@@ -37,6 +54,24 @@ export function registerHealthOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(ReadinessDataSchema, z.null()),
+            examples: {
+              ready: {
+                summary: 'Service and datasets ready',
+                value: {
+                  data: {
+                    status: 'healthy',
+                    app: APP_NAME,
+                    environment: 'production',
+                    timestamp: '2026-12-26T00:00:00.000Z',
+                    version: APP_VERSION,
+                    dataset_version: DATASET_VERSION,
+                    total_quotes: ALL_QUOTES.length,
+                    total_moods: MOODS.length,
+                  },
+                  meta: null,
+                },
+              },
+            },
           },
         },
       },
@@ -45,6 +80,24 @@ export function registerHealthOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(ReadinessDataSchema, z.null()),
+            examples: {
+              unhealthy: {
+                summary: 'Datasets unavailable',
+                value: {
+                  data: {
+                    status: 'unhealthy',
+                    app: APP_NAME,
+                    environment: 'production',
+                    timestamp: '2026-12-26T00:00:00.000Z',
+                    version: APP_VERSION,
+                    dataset_version: DATASET_VERSION,
+                    total_quotes: 0,
+                    total_moods: 0,
+                  },
+                  meta: null,
+                },
+              },
+            },
           },
         },
       },

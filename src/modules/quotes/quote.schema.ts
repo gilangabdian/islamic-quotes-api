@@ -1,6 +1,6 @@
 import { z } from '../../common/utils/zod.js';
 import { DEFAULT_LIMIT, DEFAULT_PAGE, MAX_LIMIT } from '../../config/constants.js';
-import { MoodSlugSchema } from '../moods/mood.schema.js';
+import { MOOD_SLUGS, MoodSlugSchema } from '../moods/mood.schema.js';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
@@ -111,13 +111,21 @@ function isValidCalendarDate(value: string): boolean {
   );
 }
 
+const MoodFilterQuerySchema = z.enum(MOOD_SLUGS).optional().openapi({
+  description: 'Filter by canonical mood slug (e.g. anxious, grateful)',
+});
+
+const QuoteTypeFilterQuerySchema = z.enum(QUOTE_TYPES).optional().openapi({
+  description: 'Filter by source category (quran, hadith, or scholar)',
+});
+
 const AuthenticityFilterQuerySchema = z.enum(AUTHENTICITY_LEVELS).optional().openapi({
   description:
     "Filter by source authenticity grade. Must match 'type' when both are set: 'quran' for quran, 'sahih' or 'hasan' for hadith, 'scholar_verified' for scholar. Leave unchecked/empty when filtering by 'type' alone.",
 });
 
 const BaseFilterQuerySchema = z.object({
-  type: QuoteTypeSchema.optional(),
+  type: QuoteTypeFilterQuerySchema,
   authenticity: AuthenticityFilterQuerySchema,
   q: z
     .string()
@@ -125,31 +133,31 @@ const BaseFilterQuerySchema = z.object({
     .min(1, 'Search query must not be empty')
     .max(100, 'Search query must be at most 100 characters')
     .optional()
-    .openapi({ description: 'Case-insensitive keyword search', example: 'kemudahan' }),
+    .openapi({ description: 'Case-insensitive keyword search (e.g. kemudahan)' }),
   page: z.coerce
     .number()
     .int('Page must be an integer')
     .min(1, 'Page must be at least 1')
     .default(DEFAULT_PAGE)
-    .openapi({ description: 'Page number (1-indexed)', example: 1 }),
+    .openapi({ description: `Page number (1-indexed, default: ${DEFAULT_PAGE})` }),
   limit: z.coerce
     .number()
     .int('Limit must be an integer')
     .min(1, 'Limit must be at least 1')
     .max(MAX_LIMIT, `Limit must be at most ${MAX_LIMIT}`)
     .default(DEFAULT_LIMIT)
-    .openapi({ description: `Items per page (max ${MAX_LIMIT})`, example: 10 }),
+    .openapi({ description: `Items per page (default: ${DEFAULT_LIMIT}, max ${MAX_LIMIT})` }),
 });
 
 export const ListQuotesQuerySchema = BaseFilterQuerySchema.extend({
-  mood: MoodSlugSchema.optional(),
+  mood: MoodFilterQuerySchema,
 });
 
 export const ListQuotesByMoodQuerySchema = BaseFilterQuerySchema;
 
 export const RandomQuoteQuerySchema = z.object({
-  mood: MoodSlugSchema.optional(),
-  type: QuoteTypeSchema.optional(),
+  mood: MoodFilterQuerySchema,
+  type: QuoteTypeFilterQuerySchema,
   authenticity: AuthenticityFilterQuerySchema,
   exclude: z
     .string()
@@ -173,15 +181,14 @@ export const RandomQuoteQuerySchema = z.object({
 });
 
 export const DailyQuoteQuerySchema = z.object({
-  mood: MoodSlugSchema.optional(),
+  mood: MoodFilterQuerySchema,
   date: z
     .string()
     .trim()
     .refine(isValidCalendarDate, 'Date must be a valid calendar date in YYYY-MM-DD format')
     .optional()
     .openapi({
-      description: 'Target UTC date in YYYY-MM-DD format (defaults to today UTC)',
-      example: '2026-12-09',
+      description: 'Target UTC date in YYYY-MM-DD format (e.g. 2026-12-26; defaults to today UTC)',
     }),
 });
 
@@ -194,13 +201,11 @@ export const QuoteIdParamSchema = z.object({
 
 export const CardThemeSchema = z.enum(CARD_THEMES).openapi({
   description:
-    'Visual theme for the SVG quote card (Cozy Lo-Fi: cream, matcha, twilight; Modern Clean: emerald, dark, light)',
-  example: 'cream',
+    'Visual theme for the SVG quote card (default: cream; Cozy Lo-Fi: cream, matcha, twilight; Modern Clean: emerald, dark, light)',
 });
 
 export const CardLangSchema = z.enum(CARD_LANGS).openapi({
-  description: 'Display language for the SVG quote card',
-  example: 'en',
+  description: 'Display language for the SVG quote card (default: en)',
 });
 
 function createBooleanQuerySchema(defaultValue: boolean, description: string) {
@@ -211,7 +216,6 @@ function createBooleanQuerySchema(defaultValue: boolean, description: string) {
     .openapi({
       type: 'boolean',
       description,
-      example: defaultValue,
     });
 }
 
@@ -220,11 +224,11 @@ export const QuoteCardQuerySchema = z.object({
   lang: CardLangSchema.default('en'),
   reflection: createBooleanQuerySchema(
     true,
-    'Include the short reflection beneath the quote (true or false)',
+    'Include the short reflection beneath the quote (true or false, default: true)',
   ),
   arabic: createBooleanQuerySchema(
     false,
-    'Include the original Arabic script above the translation (true or false)',
+    'Include the original Arabic script above the translation (true or false, default: false)',
   ),
 });
 

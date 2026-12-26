@@ -5,11 +5,23 @@ import {
   PaginatedMetaSchema,
   createSuccessResponseSchema,
 } from '../../common/schemas/envelope.schema.js';
+import { buildPaginationMeta } from '../../common/utils/api-response.js';
+import { DATASET_VERSION, DEFAULT_LIMIT, DEFAULT_PAGE } from '../../config/constants.js';
+import { MOODS } from '../../data/moods.js';
+import { ALL_QUOTES } from '../../data/quotes/index.js';
 import { ListQuotesByMoodQuerySchema, QuoteSchema } from '../quotes/quote.schema.js';
 import { MoodSlugParamSchema, MoodWithCountSchema } from './mood.schema.js';
 
 export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
   registry.register('MoodWithCount', MoodWithCountSchema);
+
+  const moodsWithCountsExample = MOODS.map((mood) => ({
+    ...mood,
+    quote_count: ALL_QUOTES.filter((quote) => quote.moods.includes(mood.slug)).length,
+  }));
+
+  const anxiousQuotes = ALL_QUOTES.filter((quote) => quote.moods.includes('anxious'));
+  const sampleAnxiousQuote = anxiousQuotes[0] ?? ALL_QUOTES[0]!;
 
   registry.registerPath({
     method: 'get',
@@ -24,6 +36,17 @@ export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(MoodWithCountSchema.array(), DatasetMetaSchema),
+            examples: {
+              allMoods: {
+                summary: 'All canonical moods with live quote counts',
+                value: {
+                  data: moodsWithCountsExample,
+                  meta: {
+                    dataset_version: DATASET_VERSION,
+                  },
+                },
+              },
+            },
           },
         },
       },
@@ -47,6 +70,22 @@ export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
         content: {
           'application/json': {
             schema: createSuccessResponseSchema(QuoteSchema.array(), PaginatedMetaSchema),
+            examples: {
+              anxiousQuotes: {
+                summary: 'Paginated quotes for mood "anxious"',
+                value: {
+                  data: [sampleAnxiousQuote],
+                  meta: {
+                    dataset_version: DATASET_VERSION,
+                    pagination: buildPaginationMeta(
+                      DEFAULT_PAGE,
+                      DEFAULT_LIMIT,
+                      anxiousQuotes.length,
+                    ),
+                  },
+                },
+              },
+            },
           },
         },
       },

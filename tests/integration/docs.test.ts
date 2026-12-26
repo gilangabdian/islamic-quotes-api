@@ -64,22 +64,62 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       );
     }
 
+    const pathsWithOptionalQueries = [
+      '/api/v1/quotes',
+      '/api/v1/quotes/random',
+      '/api/v1/quotes/daily',
+      '/api/v1/quotes/random/card.svg',
+      '/api/v1/quotes/daily/card.svg',
+      '/api/v1/quotes/{id}/card.svg',
+      '/api/v1/moods/{slug}/quotes',
+    ];
+
+    for (const pathKey of pathsWithOptionalQueries) {
+      const params = res.body.paths[pathKey].get.parameters as Array<{
+        name: string;
+        in: string;
+        description?: string;
+        schema?: { example?: unknown };
+        example?: unknown;
+      }>;
+
+      for (const param of params.filter((p) => p.in === 'query')) {
+        expect(
+          param.schema?.example,
+          `Optional query "${param.name}" on "${pathKey}" should not force schema.example`,
+        ).toBeUndefined();
+        expect(
+          param.example,
+          `Optional query "${param.name}" on "${pathKey}" should not force example`,
+        ).toBeUndefined();
+      }
+    }
+
     const randomCardParams = res.body.paths['/api/v1/quotes/random/card.svg'].get
       .parameters as Array<{
       name: string;
       description?: string;
-      schema?: { example?: unknown };
-      example?: unknown;
     }>;
     const authenticityParam = randomCardParams.find((p) => p.name === 'authenticity');
-    const excludeParam = randomCardParams.find((p) => p.name === 'exclude');
-
     expect(authenticityParam?.description).toContain('scholar_verified');
     expect(authenticityParam?.description).toContain('sahih');
-    expect(authenticityParam?.schema?.example).toBeUndefined();
-    expect(authenticityParam?.example).toBeUndefined();
-    expect(excludeParam?.schema?.example).toBeUndefined();
-    expect(excludeParam?.example).toBeUndefined();
+
+    // Required path params and response models must still preserve examples
+    const quoteByIdParams = res.body.paths['/api/v1/quotes/{id}'].get.parameters as Array<{
+      name: string;
+      in: string;
+      schema?: { example?: unknown };
+    }>;
+    expect(quoteByIdParams.find((p) => p.name === 'id')?.schema?.example).toBe('q-001');
+
+    const moodQuotesParams = res.body.paths['/api/v1/moods/{slug}/quotes'].get.parameters as Array<{
+      name: string;
+      in: string;
+      schema?: { example?: unknown };
+    }>;
+    expect(moodQuotesParams.find((p) => p.name === 'slug')?.schema?.example).toBe('anxious');
+    expect(res.body.components.schemas.Quote.properties.type.example).toBe('quran');
+    expect(res.body.components.schemas.Mood.properties.slug.example).toBe('anxious');
 
     // Verify Quote.translation uses a real verse example (not mood label "Cemas"/"Anxious")
     expect(res.body.components.schemas.QuoteTranslation.properties.id.example).toContain(
@@ -109,9 +149,40 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     ).toBe('VALIDATION_ERROR');
 
     const moodQuotesResponses = res.body.paths['/api/v1/moods/{slug}/quotes'].get.responses;
+    expect(moodQuotesResponses['200'].content['application/json'].examples).toHaveProperty(
+      'anxiousQuotes',
+    );
     expect(
       moodQuotesResponses['404'].content['application/json'].examples.moodNotFound.value.error.code,
     ).toBe('MOOD_NOT_FOUND');
+
+    // Verify named response examples on /health, /api/v1/health, /api/v1/moods, and /api/v1/stats
+    expect(
+      res.body.paths['/health'].get.responses['200'].content['application/json'].examples,
+    ).toHaveProperty('healthy');
+    expect(
+      res.body.paths['/api/v1/health'].get.responses['200'].content['application/json'].examples,
+    ).toHaveProperty('ready');
+    expect(
+      res.body.paths['/api/v1/health'].get.responses['503'].content['application/json'].examples,
+    ).toHaveProperty('unhealthy');
+    expect(
+      res.body.paths['/api/v1/moods'].get.responses['200'].content['application/json'].examples
+        .allMoods.value.data,
+    ).toHaveLength(6);
+    expect(
+      res.body.paths['/api/v1/stats'].get.responses['200'].content['application/json'].examples
+        .summary.value.data.total_quotes,
+    ).toBe(72);
+    const moodWithCountSchema = res.body.components.schemas.MoodWithCount as {
+      allOf?: Array<{ properties?: { quote_count?: { example?: number } } }>;
+      properties?: { quote_count?: { example?: number } };
+    };
+    const quoteCountExample =
+      moodWithCountSchema.properties?.quote_count?.example ??
+      moodWithCountSchema.allOf?.find((part) => part.properties?.quote_count)?.properties
+        ?.quote_count?.example;
+    expect(quoteCountExample).toBe(32);
   });
 
   it('GET /docs renders the interactive Scalar API Reference HTML with moon theme, Emerald accent, and SVG favicon', async () => {
