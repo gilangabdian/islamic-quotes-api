@@ -5,7 +5,7 @@ All notable changes to **Islamic Quotes API** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.0.0] - 2026-12-16
+## [1.0.0] - 2026-12-26
 
 ### Added
 
@@ -29,9 +29,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Harakat-aware Arabic RTL wrapping with isolated BiDi lines, Mood-First header badge synced to `?mood=`, and zero ellipsis truncation.
 - **Interactive OpenAPI 3.1 Docs & Branding**:
   - Auto-generated OpenAPI 3.1 spec at `GET /openapi.json` with named `200`/`404`/`422` examples.
-  - Scalar interactive UI at `GET /docs` (`moon` theme + Emerald accent, live Daily SVG Card preview & Quickstart).
+  - Scalar interactive UI at `GET /docs` (`moon` theme + Emerald accent, Quickstart, and 6-theme `SVG Card Themes` live showcase).
   - Bundled custom SVG favicon at `GET /favicon.svg` and `GET /favicon.ico`.
 - **Production Hardening, Testing & CI/CD**:
   - Standardized `{ data, meta }` / `{ error }` JSON contract, Zod v4 request validation, global error handling, CORS, Helmet, per-IP rate limiting, Pino structured logging, and CDN `Cache-Control` headers.
-  - `94` automated tests (unit, dataset integrity, and Supertest integration) across `12` test suites.
-  - Zero-config Express deployment configuration for Vercel Singapore (`sin1`) and GitHub Actions CI (`Node 22 & 24`, `pnpm 12`).
+  - `96` automated tests (unit, dataset integrity, and Supertest integration) across `12` test suites.
+  - Native `NodeNext` ESM production deployment on Vercel Singapore (`sin1`) at `https://islamic-quote-api.vercel.app` and GitHub Actions CI (`Node 22 & 24`, `pnpm 12`).

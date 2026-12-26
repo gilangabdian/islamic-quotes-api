@@ -2,10 +2,10 @@
 
 Quick reference for the **Islamic Quotes API (v1)**. For interactive request testing and complete field-level schemas, open the live Scalar documentation at `/docs` or fetch the OpenAPI 3.1 spec at `/openapi.json`.
 
-## Base URLs
+## Base URL
 
-- **Local Development**: `http://localhost:3000` _(start locally with `pnpm dev`)_
-- **Production (Vercel `sin1`)**: _Will be added upon v1.0.0 deployment_
+- **Live URL**: `https://islamic-quote-api.vercel.app`
+- **Interactive Docs (Scalar)**: `https://islamic-quote-api.vercel.app/docs`
 
 ## Endpoints
 
@@ -49,7 +49,7 @@ Quick reference for the **Islamic Quotes API (v1)**. For interactive request tes
 ### Fetch a Random Quote by Mood
 
 ```bash
-curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
+curl "https://islamic-quote-api.vercel.app/api/v1/quotes/random?mood=anxious&exclude=q-001"
 ```
 
 ```json
@@ -98,19 +98,19 @@ curl "http://localhost:3000/api/v1/quotes/random?mood=anxious&exclude=q-001"
 ### Embed a Dynamic SVG Quote Card (GitHub README / Blog)
 
 ```markdown
-![Daily Islamic Quote](http://localhost:3000/api/v1/quotes/daily/card.svg?theme=cream&lang=en)
+![Daily Islamic Quote](https://islamic-quote-api.vercel.app/api/v1/quotes/daily/card.svg?theme=cream&lang=en)
 ```
 
 You can customize the style (**Cozy Lo-Fi**: `cream`, `matcha`, `twilight`; **Modern**: `emerald`, `dark`, `light`), language (`en`, `id`), mood, reflection visibility, or optional Arabic script:
 
 ```bash
-curl "http://localhost:3000/api/v1/quotes/q-001/card.svg?theme=matcha&lang=id&arabic=true"
+curl "https://islamic-quote-api.vercel.app/api/v1/quotes/q-001/card.svg?theme=matcha&lang=id&arabic=true"
 ```
 
 ### Validation Error Example (`422 Unprocessable Entity`)
 
 ```bash
-curl "http://localhost:3000/api/v1/quotes?mood=unknown&limit=999"
+curl "https://islamic-quote-api.vercel.app/api/v1/quotes?mood=unknown&limit=999"
 ```
 
 ```json

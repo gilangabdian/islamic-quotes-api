@@ -1,8 +1,5 @@
 # Islamic Quotes API
 
-> [!NOTE]
-> This project is still under development
-
 An API that serves Islamic vibes, built for anyone who wants to get Islamic quotes, Al-Qur'an verses, Hadith, and more.
 
 This project exists to add more choices to the Muslim API ecosystem. Even though similar APIs already exist, each comes with its own variation and features—so with more options available, you can choose the one that best suits your needs.
