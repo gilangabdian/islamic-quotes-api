@@ -172,11 +172,11 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(
       res.body.paths['/api/v1/moods'].get.responses['200'].content['application/json'].examples
         .allMoods.value.data,
-    ).toHaveLength(6);
+    ).toHaveLength(9);
     expect(
       res.body.paths['/api/v1/stats'].get.responses['200'].content['application/json'].examples
         .summary.value.data.total_quotes,
-    ).toBe(72);
+    ).toBe(100);
     const moodWithCountSchema = res.body.components.schemas.MoodWithCount as {
       allOf?: Array<{ properties?: { quote_count?: { example?: number } } }>;
       properties?: { quote_count?: { example?: number } };
@@ -185,7 +185,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       moodWithCountSchema.properties?.quote_count?.example ??
       moodWithCountSchema.allOf?.find((part) => part.properties?.quote_count)?.properties
         ?.quote_count?.example;
-    expect(quoteCountExample).toBe(32);
+    expect(quoteCountExample).toBe(42);
   });
 
   it('GET /docs renders the interactive Scalar API Reference HTML with moon theme, Emerald accent, and SVG favicon', async () => {

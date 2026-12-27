@@ -45,9 +45,9 @@ describe('QuoteService (Pure Business Logic)', () => {
       const byReference = quoteService.listQuotes({ q: 'AL-INSYIRAH', page: 1, limit: 20 });
       expect(byReference.items.some((q) => q.id === 'q-001')).toBe(true);
 
-      const byNarrator = quoteService.listQuotes({ q: 'bukhari', page: 1, limit: 20 });
-      expect(byNarrator.items.length).toBeGreaterThan(0);
-      expect(byNarrator.items.every((q) => q.type === 'hadith')).toBe(true);
+      const bySource = quoteService.listQuotes({ q: 'sahih al-bukhari', page: 1, limit: 20 });
+      expect(bySource.items.length).toBeGreaterThan(0);
+      expect(bySource.items.every((q) => q.type === 'hadith')).toBe(true);
     });
 
     it('returns empty items with consistent metadata when page exceeds total_pages', () => {

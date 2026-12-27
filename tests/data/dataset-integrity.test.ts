@@ -26,11 +26,11 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
     }
   });
 
-  it('meets MVP v1 dataset volume across Quran, Hadith, and Scholar categories', () => {
-    expect(QURAN_QUOTES.length).toBeGreaterThanOrEqual(20);
-    expect(HADITH_QUOTES.length).toBeGreaterThanOrEqual(15);
-    expect(SCHOLAR_QUOTES.length).toBeGreaterThanOrEqual(10);
-    expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(50);
+  it('meets expanded dataset volume (100 quotes across Quran, Hadith, and Scholar categories)', () => {
+    expect(QURAN_QUOTES.length).toBeGreaterThanOrEqual(40);
+    expect(HADITH_QUOTES.length).toBeGreaterThanOrEqual(34);
+    expect(SCHOLAR_QUOTES.length).toBeGreaterThanOrEqual(26);
+    expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(100);
   });
 
   it('validates every quote against QuoteSchema with unique IDs and category prefixes', () => {
@@ -67,7 +67,7 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
     }
   });
 
-  it('ensures every mood has balanced quote coverage (>= 8 quotes per mood)', () => {
+  it('ensures every mood has balanced quote coverage (>= 12 quotes per mood)', () => {
     const counts = new Map<string, number>(MOOD_SLUGS.map((slug) => [slug, 0]));
 
     for (const quote of ALL_QUOTES) {
@@ -80,8 +80,8 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
       const count = counts.get(slug) ?? 0;
       expect(
         count,
-        `Mood "${slug}" only has ${count} quotes (expected >= 8)`,
-      ).toBeGreaterThanOrEqual(8);
+        `Mood "${slug}" only has ${count} quotes (expected >= 12)`,
+      ).toBeGreaterThanOrEqual(12);
     }
   });
 
@@ -124,7 +124,17 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
       'q-027': 'repentant',
       'q-007': 'heartbroken',
       'h-005': 'repentant',
+      'h-008': 'angry',
       's-008': 'repentant',
+      'q-031': 'angry',
+      'q-035': 'lonely',
+      'q-038': 'confused',
+      'h-025': 'angry',
+      'h-029': 'lonely',
+      'h-032': 'confused',
+      's-019': 'angry',
+      's-022': 'lonely',
+      's-025': 'confused',
     } as const;
 
     for (const [id, expectedMood] of Object.entries(expectedPrimaryMoods)) {
