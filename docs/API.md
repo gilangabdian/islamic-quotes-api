@@ -83,10 +83,6 @@ curl "https://islamic-quote-api.vercel.app/api/v1/quotes/random?mood=anxious&exc
         "id": "Kemenag RI (2019)",
         "en": "Saheeh International"
       }
-    },
-    "media": {
-      "audio_url": null,
-      "image_bg": null
     }
   },
   "meta": {

@@ -112,7 +112,7 @@ Every endpoint across all modules uses an **enveloped JSON contract** (`{ data, 
 }
 ```
 
-_(Example `data` is abbreviated to highlight the envelope structure — full Quote fields such as `moods`, `arabic`, `transliteration`, `translation`, `reflection`, `source`, `verification`, and `media` are defined in `quote.schema.ts` and `/docs`. System routes like `GET /` and `GET /health` return `meta: null`; contextual endpoints like `GET /api/v1/quotes/daily` include extra metadata such as `date` inside `meta`.)_
+_(Example `data` is abbreviated to highlight the envelope structure — full Quote fields such as `moods`, `arabic`, `transliteration`, `translation`, `reflection`, `source`, and `verification` are defined in `quote.schema.ts` and `/docs`. System routes like `GET /` and `GET /health` return `meta: null`; contextual endpoints like `GET /api/v1/quotes/daily` include extra metadata such as `date` inside `meta`.)_
 
 ### Paginated Collection (`2xx`)
 
