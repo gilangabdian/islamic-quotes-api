@@ -167,7 +167,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-006',
     type: 'hadith',
-    moods: ['anxious', 'heartbroken', 'repentant'],
+    moods: ['anxious', 'lonely', 'heartbroken', 'repentant'],
     arabic:
       'يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ، وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً',
     transliteration:
@@ -232,7 +232,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-008',
     type: 'hadith',
-    moods: ['anxious', 'tired'],
+    moods: ['angry', 'anxious', 'tired'],
     arabic: 'لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ',
     transliteration:
       'Laisasy-syadiidu bish-shura’ati, innamasy-syadiidul ladzii yamliku nafsahu ‘indal ghadhab.',
@@ -772,6 +772,329 @@ export const HADITH_QUOTES: readonly Quote[] = [
     verification: {
       status: 'verified',
       reference_url: 'https://sunnah.com/bukhari:7404',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-025',
+    type: 'hadith',
+    moods: ['angry'],
+    arabic:
+      'أَنَّ رَجُلاً قَالَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَوْصِنِي. قَالَ: «لَا تَغْضَبْ». فَرَدَّدَ مِرَارًا، قَالَ: «لَا تَغْضَبْ».',
+    transliteration:
+      'Anna rajulan qaala lin-nabiyyi shallallaahu ‘alaihi wa sallama: Awshinii. Qaala: Laa taghdhab. Faraddada miraaran, qaala: Laa taghdhab.',
+    translation: {
+      id: 'Seorang laki-laki berkata kepada Nabi ﷺ, "Berilah aku nasihat." Beliau bersabda, "Janganlah engkau marah." Orang itu mengulangi permintaannya berkali-kali, dan beliau tetap bersabda, "Janganlah engkau marah."',
+      en: 'A man said to the Prophet ﷺ, "Advise me!" The Prophet ﷺ said, "Do not become angry." The man repeated his request several times, and each time he said, "Do not become angry."',
+    },
+    reflection: {
+      id: 'Nasihat singkat yang diulang Nabi ﷺ ini menjadi pengingat bahwa menjaga diri dari ledakan amarah menyelamatkan kita dari banyak penyesalan.',
+      en: 'Repeated again and again by the Prophet ﷺ, this brief counsel reminds us that guarding against anger spares us countless regrets.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6116',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Good Manners and Form (Al-Adab)',
+      number: '6116',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6116',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-026',
+    type: 'hadith',
+    moods: ['angry', 'tired'],
+    arabic: 'إِذَا غَضِبَ أَحَدُكُمْ وَهُوَ قَائِمٌ فَلْيَجْلِسْ، فَإِنْ ذَهَبَ عَنْهُ الْغَضَبُ وَإِلَّا فَلْيَضْطَجِعْ',
+    transliteration:
+      'Idzaa ghadhiba ahadukum wa huwa qaa’imun falyajlis, fa in dzahaba ‘anhul ghadhabu wa illaa falyadhthaji’.',
+    translation: {
+      id: 'Apabila salah seorang di antara kalian marah dalam keadaan berdiri, hendaklah ia duduk. Jika amarahnya hilang (maka itu baik), dan jika belum, hendaklah ia berbaring.',
+      en: 'When one of you becomes angry while standing, he should sit down. If the anger leaves him, well and good; otherwise he should lie down.',
+    },
+    reflection: {
+      id: 'Mengubah posisi tubuh memberi jeda fisik bagi emosi yang mendidih—berhenti sejenak sebelum ucapan atau tindakan melukai.',
+      en: 'Changing your physical posture creates a calming pause when temper boils—step back before words or actions leave a scar.',
+    },
+    source: {
+      reference: 'HR. Abu Dawud No. 4782',
+      book: 'Sunan Abi Dawud',
+      chapter: 'General Behavior (Kitab Al-Adab)',
+      number: '4782',
+      narrator: 'Abu Dzarr al-Ghifari',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/abudawud:4782',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-027',
+    type: 'hadith',
+    moods: ['angry', 'anxious'],
+    arabic: 'إِنِّي لَأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ ذَا عَنْهُ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ',
+    transliteration:
+      'Innii la’a’lamu kalimatan law qaalahaa ladzahaba dzaa ‘anhu: A’uudzu billaahi minasy-syaythaanir-rajiim.',
+    translation: {
+      id: 'Sungguh aku mengetahui satu kalimat yang seandainya ia mengucapkannya, niscaya hilanglah amarah yang ada padanya: "Aku berlindung kepada Allah dari godaan setan yang terkutuk."',
+      en: 'I know of a wording; if he were to utter it, what he is feeling would leave him: "I seek refuge with Allah from Satan, the accursed."',
+    },
+    reflection: {
+      id: 'Saat dada terasa panas oleh emosi, tarik napas pelan dan ucapkan ta’awudz—minta perlindungan Allah agar amarah tidak menguasai dirimu.',
+      en: 'When your chest burns with frustration, breathe slowly and seek refuge in Allah before anger takes control.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2610b',
+      book: 'Sahih Muslim',
+      chapter: 'The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship',
+      number: '2610b',
+      narrator: 'Sulaiman bin Shurad',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2610b',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-028',
+    type: 'hadith',
+    moods: ['angry', 'repentant'],
+    arabic:
+      'مَنْ كَظَمَ غَيْظًا وَهُوَ يَسْتَطِيعُ أَنْ يُنَفِّذَهُ، دَعَاهُ اللَّهُ يَوْمَ الْقِيَامَةِ عَلَى رُءُوسِ الْخَلَائِقِ حَتَّى يُخَيِّرَهُ فِي أَيِّ الْحُورِ شَاءَ',
+    transliteration:
+      'Man kazhama ghayzhan wa huwa yastathii’u an yunaffidzahu, da’aahullaahu yawmal qiyaamati ‘alaa ru’uusil khalaa’iqi hattaa yukhayyirahu fii ayyil huuri syaa’a.',
+    translation: {
+      id: 'Barang siapa menahan amarahnya padahal ia mampu melampiaskannya, maka Allah akan memanggilnya di hadapan seluruh makhluk pada hari kiamat hingga memberinya pilihan bidadari mana saja yang ia kehendaki.',
+      en: 'Whoever suppresses his rage while he is able to unleash it, Allah will call him before the heads of creation on the Day of Judgment so that He lets him choose whichever of the maidens of Paradise he wishes.',
+    },
+    reflection: {
+      id: 'Menahan diri saat kamu sebenarnya berkuasa untuk membalas bukanlah kerugian—Allah menyiapkan kemuliaan besar atas kesabaranmu.',
+      en: 'Holding back when you have every power to strike back is never a loss—Allah honors that restraint with immense reward.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2021',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Righteousness and Maintaining Good Relations with Relatives',
+      number: '2021',
+      narrator: 'Mu’adz bin Anas al-Juhani',
+      authenticity: 'hasan',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2021',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-029',
+    type: 'hadith',
+    moods: ['lonely', 'unmotivated'],
+    arabic: 'بَدَأَ الإِسْلَامُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا، فَطُوبَى لِلْغُرَبَاءِ',
+    transliteration:
+      'Bada’al islaamu ghariiban wa saya’uudu kamaa bada’a ghariiban, fathuubaa lil-ghurabaa’.',
+    translation: {
+      id: 'Islam bermula dalam keadaan asing dan akan kembali asing sebagaimana awalnya, maka berbahagialah orang-orang yang terasing itu.',
+      en: 'Islam began as something strange and will revert to being strange as it began, so glad tidings for the strangers.',
+    },
+    reflection: {
+      id: 'Jika menjaga prinsip dan kebaikan membuatmu terasa terasing di keramaian, jangan berkecil hati—ada kabar gembira dari Nabi ﷺ untukmu.',
+      en: 'If holding onto your values makes you feel out of place in a crowded world, take heart—the Prophet ﷺ gave glad tidings to the strangers.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 145',
+      book: 'Sahih Muslim',
+      chapter: 'The Book of Faith',
+      number: '145',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:145',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-030',
+    type: 'hadith',
+    moods: ['lonely', 'anxious', 'repentant'],
+    arabic: 'أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ',
+    transliteration: 'Aqrabu maa yakuunul ‘abdu min rabbihi wa huwa saajidun, fa’aktsirud-du’aa’.',
+    translation: {
+      id: 'Keadaan paling dekat seorang hamba dengan Tuhannya adalah ketika ia sedang sujud, maka perbanyaklah doa (di dalamnya).',
+      en: 'The nearest a servant comes to his Lord is when he is prostrating himself, so make supplication abundantly in this state.',
+    },
+    reflection: {
+      id: 'Saat merasa sendirian dan tidak tahu harus bercerita ke mana, rebahkan keningmu dalam sujud—di sanalah jarakmu dengan Allah paling dekat.',
+      en: 'When loneliness settles in and you have no one to talk to, place your forehead in prostration—there you are closest to your Lord.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 482',
+      book: 'Sahih Muslim',
+      chapter: 'The Book of Prayers',
+      number: '482',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:482',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-031',
+    type: 'hadith',
+    moods: ['lonely', 'repentant', 'anxious'],
+    arabic:
+      'يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ: مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ، مَنْ يَسْأَلُنِي فَأُعْطِيَهُ، مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ',
+    transliteration:
+      'Yanzilu rabbunaa tabaaraka wa ta’aalaa kulla laylatin ilas-samaa’id-dunyaa hiina yabqaa tsulutsul-laylil aakhiru yaquulu: Man yad’uunii fa’astajiiba lahu, man yas’alunii fa’u’thiyahu, man yastaghfirunii fa’aghfira lahu.',
+    translation: {
+      id: 'Tuhan kita Yang Mahasuci lagi Mahatinggi turun setiap malam ke langit dunia ketika tersisa sepertiga malam terakhir seraya berfirman, "Siapa yang berdoa kepada-Ku, maka Aku akan mengabulkannya; siapa yang meminta kepada-Ku, maka Aku akan memberinya; siapa yang memohon ampun kepada-Ku, maka Aku akan mengampuninya."',
+      en: 'Our Lord, the Blessed, the Superior, descends every night to the nearest heaven when the last third of the night remains, saying: "Is there anyone to invoke Me, so that I may respond to his invocation? Is there anyone to ask Me, so that I may grant him his request? Is there anyone seeking My forgiveness, so that I may forgive him?"',
+    },
+    reflection: {
+      id: 'Di sunyi malam ketika semua orang terlelap, kamu tidak sendirian—Allah menyambut setiap doa, permintaan, dan istighfarmu.',
+      en: 'In the quietest hours of the night when the world is asleep, you are not alone—Allah welcomes every prayer, need, and plea for forgiveness.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 1145',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Prayer at Night (Tahajjud)',
+      number: '1145',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:1145',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-032',
+    type: 'hadith',
+    moods: ['confused', 'anxious'],
+    arabic: 'دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ، فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ وَإِنَّ الْكَذِبَ رِيبَةٌ',
+    transliteration:
+      'Da’ maa yariibuka ilaa maa laa yariibuka, fa’innash-shidqa thuma’niinatun wa innal kadziba riibah.',
+    translation: {
+      id: 'Tinggalkanlah apa yang meragukanmu menuju apa yang tidak meragukanmu, karena sesungguhnya kejujuran itu membawa ketenangan sedangkan dusta membawa keraguan.',
+      en: 'Leave what makes you in doubt for what does not make you in doubt. Truly, truth brings tranquility while falsehood sows doubt.',
+    },
+    reflection: {
+      id: 'Saat dihadapkan pada pilihan yang samar dan memicu bimbang, pilih jalan yang paling jelas kejujurannya dan paling menenangkan hati.',
+      en: 'When torn over a cloudy choice, step away from what breeds unease and choose the path rooted in honesty and peace of mind.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2518',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on the Description of the Day of Judgement, Ar-Riqaq, and Al-Wara’',
+      number: '2518',
+      narrator: 'Al-Hasan bin Ali',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2518',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-033',
+    type: 'hadith',
+    moods: ['confused', 'anxious'],
+    arabic: 'قُلِ: اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي، وَاذْكُرْ بِالْهُدَى هِدَايَتَكَ الطَّرِيقَ، وَالسَّدَادِ سَدَادَ السَّهْمِ',
+    transliteration:
+      'Qul: Allaahummahdinii wa saddidnii, wadzkur bil-hudaa hidaayatakath-thariiq, was-sadaadi sadaadas-sahm.',
+    translation: {
+      id: 'Ucapkanlah: "Ya Allah, berilah aku petunjuk dan luruskanlah aku." Dan ingatlah dengan kata petunjuk itu akan petunjukmu menuju jalan yang benar, serta dengan kelurusan itu akan lurusnya anak panah.',
+      en: 'Say: "O Allah, guide me and keep me straight." And when you mention guidance, keep in mind being guided along the right path, and when you mention straightness, keep in mind the straightness of an arrow.',
+    },
+    reflection: {
+      id: 'Bila langkah terasa bimbang dan arah belum jelas, biasakan doa ringkas yang diajarkan Nabi ﷺ ini agar Allah meluruskan keputusanmu.',
+      en: 'Whenever your next step feels unclear, repeat this short Prophetic prayer asking Allah for steady direction and right judgment.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2725a',
+      book: 'Sahih Muslim',
+      chapter:
+        'The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness',
+      number: '2725a',
+      narrator: 'Ali bin Abi Thalib',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2725a',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-034',
+    type: 'hadith',
+    moods: ['confused', 'repentant'],
+    arabic: 'الْبِرُّ حُسْنُ الْخُلُقِ، وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ',
+    transliteration:
+      'Al-birru husnul khuluqi, wal-itsmu maa haaka fii shadrika wa karihta an yaththali’a ‘alaihin-naas.',
+    translation: {
+      id: 'Kebaikan adalah akhlak yang mulia, sedangkan dosa adalah apa yang menggelisahkan dadamu dan engkau tidak suka bila diketahui oleh manusia.',
+      en: 'Righteousness is good character, and sin is that which wavers in your heart and which you dislike people finding out about.',
+    },
+    reflection: {
+      id: 'Ketika ragu menimbang sebuah tindakan, dengarkan kejujuran nuranimu—kebaikan menenangkan dada, sementara keburukan membuatmu ingin menyembunyikannya.',
+      en: 'When unsure whether an action is right, listen to your honest conscience—goodness brings calm, while wrong makes you want to hide it.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2553a',
+      book: 'Sahih Muslim',
+      chapter: 'The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship',
+      number: '2553a',
+      narrator: 'An-Nawwas bin Sam’an al-Anshari',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2553a',
       translation_source: {
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',

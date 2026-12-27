@@ -98,7 +98,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-004',
     type: 'quran',
-    moods: ['anxious', 'unmotivated'],
+    moods: ['anxious', 'unmotivated', 'confused'],
     arabic:
       'وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ ۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍۢ قَدْرًۭا',
     transliteration:
@@ -259,7 +259,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-009',
     type: 'quran',
-    moods: ['heartbroken', 'anxious'],
+    moods: ['heartbroken', 'lonely', 'anxious'],
     arabic: 'مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ',
     transliteration: 'Mā wadda‘aka rabbuka wa mā qalā.',
     translation: {
@@ -353,7 +353,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-012',
     type: 'quran',
-    moods: ['heartbroken', 'anxious'],
+    moods: ['heartbroken', 'anxious', 'confused'],
     arabic:
       'كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ وَهُوَ كُرْهٌۭ لَّكُمْ ۖ وَعَسَىٰٓ أَن تَكْرَهُوا۟ شَيْـًۭٔا وَهُوَ خَيْرٌۭ لَّكُمْ ۖ وَعَسَىٰٓ أَن تُحِبُّوا۟ شَيْـًۭٔا وَهُوَ شَرٌّۭ لَّكُمْ ۗ وَٱللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ',
     transliteration:
@@ -450,7 +450,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-015',
     type: 'quran',
-    moods: ['unmotivated', 'tired'],
+    moods: ['unmotivated', 'tired', 'confused'],
     arabic: 'وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ',
     transliteration:
       'Wal-lażīna jāhadū fīnā lanahdiyannahum subulanā, wa innallāha lama‘al-muḥsinīn(a).',
@@ -867,7 +867,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-028',
     type: 'quran',
-    moods: ['anxious', 'heartbroken', 'repentant'],
+    moods: ['anxious', 'lonely', 'heartbroken', 'repentant'],
     arabic:
       'وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ',
     transliteration:
@@ -932,7 +932,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-030',
     type: 'quran',
-    moods: ['anxious', 'unmotivated'],
+    moods: ['anxious', 'lonely', 'unmotivated'],
     arabic: 'قَالَ كَلَّآ ۖ إِنَّ مَعِىَ رَبِّى سَيَهْدِينِ',
     transliteration: 'Qāla kallā, inna ma‘iya rabbī sayahdīn(i).',
     translation: {
@@ -954,6 +954,326 @@ export const QURAN_QUOTES: readonly Quote[] = [
     verification: {
       status: 'verified',
       reference_url: 'https://quran.com/26/62',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-031',
+    type: 'quran',
+    moods: ['angry', 'repentant'],
+    arabic: 'ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ',
+    transliteration:
+      "Al-lażīna yunfiqūna fis-sarrā'i waḍ-ḍarrā'i wal-kāẓimīnal gaiẓa wal-‘āfīna ‘anin-nās(i), wallāhu yuḥibbul-muḥsinīn(a).",
+    translation: {
+      id: '(yaitu) orang-orang yang selalu berinfak, baik di waktu lapang maupun sempit, orang-orang yang mengendalikan kemurkaannya, dan orang-orang yang memaafkan (kesalahan) orang lain. Allah mencintai orang-orang yang berbuat kebaikan.',
+      en: 'Who spend [in the cause of Allāh] during ease and hardship and who restrain anger and who pardon the people - and Allāh loves the doers of good;',
+    },
+    reflection: {
+      id: 'Menahan amarah bukan tanda kelemahan, melainkan sifat orang bertakwa yang justru mengundang cinta Allah.',
+      en: 'Restraining anger is not a sign of weakness—it is a mark of the righteous that draws Allah’s love.',
+    },
+    source: {
+      reference: "QS. Ali 'Imran: 134",
+      book: 'Al-Quran',
+      chapter: "Ali 'Imran",
+      number: '134',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/3/134',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-032',
+    type: 'quran',
+    moods: ['angry', 'heartbroken'],
+    arabic:
+      'وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ',
+    transliteration:
+      "Wa lā tastawil-ḥasanatu wa las-sayyi'ah(tu), idfa‘ bil-latī hiya aḥsanu fa'iżal-lażī bainaka wa bainahū ‘adāwatun ka'annahū waliyyun ḥamīm(un).",
+    translation: {
+      id: 'Tidaklah sama kebaikan dengan kejahatan. Tolaklah (kejahatan) dengan perilaku yang lebih baik sehingga orang yang ada permusuhan denganmu serta-merta menjadi seperti teman yang sangat setia.',
+      en: 'And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon, the one whom between you and him is enmity [will become] as though he was a devoted friend.',
+    },
+    reflection: {
+      id: 'Membalas kekasaran dengan amarah hanya memperpanjang luka; memilih respons yang lebih santun justru memadamkan api permusuhan.',
+      en: 'Answering harshness with anger only prolongs the wound; responding with dignity and grace can soften even deep hostility.',
+    },
+    source: {
+      reference: 'QS. Fussilat: 34',
+      book: 'Al-Quran',
+      chapter: 'Fussilat',
+      number: '34',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/41/34',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-033',
+    type: 'quran',
+    moods: ['angry', 'repentant'],
+    arabic: 'وَٱلَّذِينَ يَجْتَنِبُونَ كَبَـٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ وَإِذَا مَا غَضِبُوا۟ هُمْ يَغْفِرُونَ',
+    transliteration:
+      "Wal-lażīna yajtanibūna kabā'iral-iṡmi wal-fawāḥisya wa iżā mā gaḍibū hum yagfirūn(a).",
+    translation: {
+      id: '(Kenikmatan itu juga lebih baik dan lebih kekal bagi) orang-orang yang menjauhi dosa-dosa besar dan perbuatan-perbuatan keji, dan apabila mereka marah segera memberi maaf;',
+      en: 'And those who avoid the major sins and immoralities, and when they are angry, they forgive,',
+    },
+    reflection: {
+      id: 'Rasa marah itu manusiawi, tetapi segera memaafkan saat mampu membalas adalah kelapangan jiwa yang menjaga hatimu tetap tenang.',
+      en: 'Feeling angry is human, yet choosing to forgive when you could retaliate keeps your heart free and serene.',
+    },
+    source: {
+      reference: 'QS. Asy-Syura: 37',
+      book: 'Al-Quran',
+      chapter: 'Asy-Syura',
+      number: '37',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/42/37',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-034',
+    type: 'quran',
+    moods: ['angry', 'tired'],
+    arabic: 'خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَـٰهِلِينَ',
+    transliteration: "Khużil-‘afwa wa'mur bil-‘urfi wa a‘riḍ ‘anil-jāhilīn(a).",
+    translation: {
+      id: 'Jadilah pemaaf, perintahlah (orang-orang) pada yang makruf, dan berpalinglah dari orang-orang bodoh.',
+      en: 'Take what is given freely, enjoin what is good, and turn away from the ignorant.',
+    },
+    reflection: {
+      id: 'Tidak setiap provokasi pantas menyita energimu—maafkan yang bisa dimaafkan, jaga kebaikan, dan tinggalkan debat yang tak berguna.',
+      en: 'Not every provocation deserves your energy—forgive what you can, stand by what is right, and walk away from pointless arguments.',
+    },
+    source: {
+      reference: "QS. Al-A'raf: 199",
+      book: 'Al-Quran',
+      chapter: "Al-A'raf",
+      number: '199',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/7/199',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-035',
+    type: 'quran',
+    moods: ['lonely', 'anxious'],
+    arabic: 'قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ',
+    transliteration: 'Qāla lā takhāfā innanī ma‘akumā asma‘u wa arā.',
+    translation: {
+      id: 'Dia (Allah) berfirman, “Janganlah kamu berdua khawatir! Sesungguhnya Aku bersama kamu berdua. Aku mendengar dan melihat.”',
+      en: '[Allāh] said, "Fear not. Indeed, I am with you both; I hear and I see."',
+    },
+    reflection: {
+      id: 'Meski kamu merasa menghadapi hari yang berat seorang diri, Allah menyertaimu—Dia mendengar setiap bisikan hatimu dan melihat setiap usahamu.',
+      en: 'Even when you feel alone facing a daunting moment, Allah is with you—hearing every quiet prayer and seeing every effort.',
+    },
+    source: {
+      reference: 'QS. Taha: 46',
+      book: 'Al-Quran',
+      chapter: 'Taha',
+      number: '46',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/20/46',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-036',
+    type: 'quran',
+    moods: ['lonely', 'anxious'],
+    arabic: 'وَلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ وَنَعْلَمُ مَا تُوَسْوِسُ بِهِۦ نَفْسُهُۥ ۖ وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ ٱلْوَرِيدِ',
+    transliteration:
+      'Wa laqad khalaqnal-insāna wa na‘lamu mā tuwaswisu bihī nafsuh(ū), wa naḥnu aqrabu ilaihi min ḥablil-warīd(i).',
+    translation: {
+      id: 'Sungguh, Kami benar-benar telah menciptakan manusia dan mengetahui apa yang dibisikkan oleh dirinya. Kami lebih dekat kepadanya daripada urat lehernya.',
+      en: 'And We have already created man and know what his soul whispers to him, and We are closer to him than [his] jugular vein.',
+    },
+    reflection: {
+      id: 'Saat tidak seorang pun memahami isi pikiranmu, ingatlah bahwa Allah mengenal seluruh bisikan jiwamu dan jauh lebih dekat daripada yang kamu kira.',
+      en: 'When no one around you understands what is running through your mind, remember that Allah knows every whisper of your soul and is nearer than you imagine.',
+    },
+    source: {
+      reference: 'QS. Qaf: 16',
+      book: 'Al-Quran',
+      chapter: 'Qaf',
+      number: '16',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/50/16',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-037',
+    type: 'quran',
+    moods: ['lonely', 'heartbroken'],
+    arabic: 'وَإِن تَوَلَّوْا۟ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَوْلَىٰكُمْ ۚ نِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ',
+    transliteration: 'Wa in tawallau fa‘lamū annallāha maulākum, ni‘mal-maulā wa ni‘man-naṣīr(u).',
+    translation: {
+      id: 'Jika mereka berpaling, ketahuilah bahwa sesungguhnya Allah pelindungmu. Dia adalah sebaik-baik pelindung dan sebaik-baik penolong.',
+      en: 'But if they turn away - then know that Allāh is your protector. Excellent is the protector, and excellent is the helper.',
+    },
+    reflection: {
+      id: 'Ketika orang-orang yang kamu harapkan memilih menjauh, kamu tidak pernah benar-benar kehilangan sandaran—Allah tetap menjadi Pelindung terbaikmu.',
+      en: 'When people you counted on turn away, you are never truly left without support—Allah remains the finest Protector and Helper.',
+    },
+    source: {
+      reference: 'QS. Al-Anfal: 40',
+      book: 'Al-Quran',
+      chapter: 'Al-Anfal',
+      number: '40',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/8/40',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-038',
+    type: 'quran',
+    moods: ['confused', 'anxious'],
+    arabic: 'إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ فَقَالُوا۟ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا',
+    transliteration:
+      "Iż awal-fityatu ilal-kahfi fa qālū rabbanā ātinā mil ladunka raḥmataw wa hayyi' lanā min amrinā rasyadā(n).",
+    translation: {
+      id: '(Ingatlah) ketika pemuda-pemuda itu berlindung ke dalam gua lalu berdoa, “Ya Tuhan kami, anugerahkanlah kepada kami rahmat dari sisi-Mu dan mudahkanlah bagi kami petunjuk untuk segala urusan kami.”',
+      en: '[Mention] when the youths retreated to the cave and said, "Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance."',
+    },
+    reflection: {
+      id: 'Saat bingung menghadapi persimpangan hidup, panjatkan doa Ashabul Kahfi ini—minta rahmat dan petunjuk lurus agar langkahmu dimudahkan Allah.',
+      en: 'When standing at a confusing crossroads, make this du’a of the Companions of the Cave—asking Allah for mercy and clear guidance in your affairs.',
+    },
+    source: {
+      reference: 'QS. Al-Kahf: 10',
+      book: 'Al-Quran',
+      chapter: 'Al-Kahf',
+      number: '10',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/18/10',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-039',
+    type: 'quran',
+    moods: ['confused', 'angry'],
+    arabic:
+      'فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ',
+    transliteration:
+      'Fabimā raḥmatim minallāhi linta lahum, wa lau kunta faẓẓan galīẓal-qalbi lanfaḍḍū min ḥaulik(a), fa‘fu ‘anhum wastagfir lahum wa syāwirhum fil-amr(i), fa iżā ‘azamta fa tawakkal ‘alallāh(i), innallāha yuḥibbul-mutawakkilīn(a).',
+    translation: {
+      id: 'Maka, berkat rahmat Allah engkau (Nabi Muhammad) berlaku lemah lembut terhadap mereka. Seandainya engkau bersikap keras dan berhati kasar, tentulah mereka akan menjauh dari sekitarmu. Oleh karena itu, maafkanlah mereka, mohonkanlah ampunan untuk mereka, dan bermusyawarahlah dengan mereka dalam segala urusan (penting). Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah. Sesungguhnya Allah mencintai orang-orang yang bertawakal.',
+      en: 'So by mercy from Allāh, [O Muḥammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allāh. Indeed, Allāh loves those who rely [upon Him].',
+    },
+    reflection: {
+      id: 'Inilah kompas mengambil keputusan dalam Islam: tenangkan hati, minta masukan orang terpercaya, bulatkan tekad, lalu serahkan hasilnya kepada Allah.',
+      en: 'Here is the Islamic compass for tough decisions: stay gentle, seek sincere counsel, commit to a clear choice, and place your full trust in Allah.',
+    },
+    source: {
+      reference: "QS. Ali 'Imran: 159",
+      book: 'Al-Quran',
+      chapter: "Ali 'Imran",
+      number: '159',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/3/159',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-040',
+    type: 'quran',
+    moods: ['confused', 'repentant'],
+    arabic:
+      'يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَتَّقُوا۟ ٱللَّهَ يَجْعَل لَّكُمْ فُرْقَانًا وَيُكَفِّرْ عَنكُمْ سَيِّـَٔاتِكُمْ وَيَغْفِرْ لَكُمْ ۗ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ',
+    transliteration:
+      "Yā ayyuhal-lażīna āmanū in tattaqullāha yaj‘al lakum furqānaw wa yukaffir ‘ankum sayyi'ātikum wa yagfir lakum, wallāhu żul-faḍlil-‘aẓīm(i).",
+    translation: {
+      id: 'Wahai orang-orang yang beriman, jika kamu bertakwa kepada Allah, niscaya Dia akan memberikan furqan (kemampuan membedakan antara yang hak dan batil) kepadamu, menghapus segala kesalahanmu, dan mengampuni (dosa-dosa)-mu. Allah memiliki karunia yang besar.',
+      en: 'O you who have believed, if you fear Allāh, He will grant you a criterion and will remove from you your misdeeds and forgive you. And Allāh is the possessor of great bounty.',
+    },
+    reflection: {
+      id: 'Kejernihan melihat pilihan yang benar sering hadir bukan dari terlalu banyak berpikir, melainkan dari ketulusan menjaga ketakwaan kepada Allah.',
+      en: 'Clarity in choosing the right path often comes not from overthinking alone, but from guarding your sincerity and mindfulness of Allah.',
+    },
+    source: {
+      reference: 'QS. Al-Anfal: 29',
+      book: 'Al-Quran',
+      chapter: 'Al-Anfal',
+      number: '29',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/8/29',
       translation_source: {
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',

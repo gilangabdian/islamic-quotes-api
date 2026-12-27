@@ -163,7 +163,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
   {
     id: 's-006',
     type: 'scholar',
-    moods: ['anxious', 'tired'],
+    moods: ['anxious', 'tired', 'confused'],
     arabic: 'أَرِحْ نَفْسَكَ مِنَ التَّدْبِيرِ، فَمَا قَامَ بِهِ غَيْرُكَ عَنْكَ لَا تَقُمْ بِهِ لِنَفْسِكَ',
     transliteration:
       'Arih nafsaka minat-tadbiir, famaa qaama bihi ghairuka ‘anka laa taqum bihi linafsika.',
@@ -570,6 +570,270 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       translation_source: {
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-019',
+    type: 'scholar',
+    moods: ['angry', 'repentant'],
+    arabic:
+      'أَرْبَعٌ مَنْ كُنَّ فِيهِ عَصَمَهُ اللَّهُ مِنَ الشَّيْطَانِ، وَحَرَّمَهُ عَلَى النَّارِ: مَنْ مَلَكَ نَفْسَهُ عِنْدَ الرَّغْبَةِ، وَالرَّهْبَةِ، وَالشَّهْوَةِ، وَالْغَضَبِ',
+    transliteration:
+      'Arba’un man kunna fiihi ‘ashamahullaahu minasy-syaythaani wa harramahu ‘alan-naar: man malaka nafsahu ‘indar-raghbati, war-rahbati, wasy-syahwati, wal-ghadhab.',
+    translation: {
+      id: 'Ada empat perkara yang apabila terdapat pada diri seseorang, niscaya Allah melindunginya dari setan dan mengharamkannya atas neraka: orang yang mampu menguasai dirinya saat berharap, saat takut, saat dorongan syahwat, dan saat marah.',
+      en: 'There are four traits that, if found in a person, Allah protects him from Satan and forbids him to the Fire: the one who masters himself in desire, in fear, in lust, and in anger.',
+    },
+    reflection: {
+      id: 'Emosi terkuat menguji kendali dirimu; mampu berhenti dan menguasai diri saat marah adalah benteng paling kokoh bagi hati.',
+      en: 'Intense emotions test self-mastery; holding steady when anger rises is one of the strongest shields of the heart.',
+    },
+    source: {
+      reference: "Hasan al-Bashri — Jami' al-'Ulum wal-Hikam (Ibnu Rajab)",
+      book: "Jami' al-'Ulum wal-Hikam",
+      chapter: 'Hadith 16 (Do Not Be Angry)',
+      number: '16',
+      narrator: 'Hasan al-Bashri',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%AC%D8%A7%D9%85%D8%B9+%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85+%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-020',
+    type: 'scholar',
+    moods: ['angry', 'tired'],
+    arabic:
+      'يُخَاطِبُنِي السَّفِيهُ بِكُلِّ قُبْحٍ، فَأَكْرَهُ أَنْ أَكُونَ لَهُ مُجِيبَا، يَزِيدُ سَفَاهَةً فَأَزِيدُ حِلْمًا، كَعُودٍ زَادَهُ الإِحْرَاقُ طِيبَا',
+    transliteration:
+      'Yukhaathibuniis-safiihu bikulli qubhin, fa’akrahu an akuuna lahu mujiibaa; yaziidu safaahatan fa’aziidu hilman, ka’uudin zaadahul ihraaqu thiibaa.',
+    translation: {
+      id: 'Orang jahil menyapaku dengan segala keburukan, maka aku enggan menjadi penjawab baginya; ia menambah kebodohannya, aku pun menambah kesantunanku—bagaikan kayu gaharu yang justru semakin harum ketika dibakar.',
+      en: 'The foolish one addresses me with every ugliness, yet I dislike answering him back; he increases in folly, so I increase in forbearance—like agarwood whose fragrance grows sweeter when burned.',
+    },
+    reflection: {
+      id: 'Ketika kata-kata kasar memancing emosimu, memilih tenang dan tetap santun justru mengangkat martabatmu jauh lebih tinggi.',
+      en: 'When harsh words try to pull you into a fight, answering with calm forbearance elevates your character far above the noise.',
+    },
+    source: {
+      reference: "Imam al-Syafi'i — Diwan al-Imam al-Syafi'i",
+      book: "Diwan al-Imam al-Syafi'i",
+      chapter: 'Qafiyat al-Ba’',
+      number: null,
+      narrator: "Imam al-Syafi'i",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%8A%D8%AE%D8%A7%D8%B7%D8%A8%D9%86%D9%8A+%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D9%87',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-021',
+    type: 'scholar',
+    moods: ['angry', 'heartbroken'],
+    arabic:
+      'وَالِانْتِقَامُ ظَاهِرُهُ عِزٌّ وَبَاطِنُهُ ذُلٌّ، فَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلَّا عِزًّا، وَلَا انْتَقَمَ أَحَدٌ لِنَفْسِهِ إِلَّا ذَلَّ',
+    transliteration:
+      'Wal-intiqaamu zhaahiruhu ‘izzun wa baathinuhu dzullun, famaa zaadallaahu ‘abdan bi’afwin illaa ‘izzan, wa lan-taqama ahadun linafsihi illaa dzalla.',
+    translation: {
+      id: 'Balas dendam tampak seperti kemuliaan di luar namun sejatinya kehinaan di dalam; tidaklah Allah menambah bagi seorang hamba yang pemaaf melainkan kemuliaan, dan tidaklah seseorang membalas dendam demi dirinya sendiri melainkan ia akan merendah.',
+      en: 'Vengeance appears like honor on the outside yet is humiliation within; Allah never increases a servant who forgives except in honor, and no one avenges himself except that it lowers him.',
+    },
+    reflection: {
+      id: 'Keinginan membalas terasa memuaskan sesaat, tetapi melepaskan dendam dan memaafkan jauh lebih memuliakan serta melegakan hatimu.',
+      en: 'Seeking payback feels tempting for a moment, yet letting go and forgiving brings lasting honor and peace to the heart.',
+    },
+    source: {
+      reference: 'Ibnul Qayyim al-Jauziyyah — Al-Ruh',
+      book: 'Al-Ruh',
+      chapter: 'Difference Between Vengeance and Justice',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85+%D8%B8%D8%A7%D9%87%D8%B1%D9%87+%D8%B9%D8%B2',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-022',
+    type: 'scholar',
+    moods: ['lonely', 'heartbroken', 'anxious'],
+    arabic: 'فَفِي الْقَلْبِ شَعَثٌ لَا يَلُمُّهُ إِلَّا الإِقْبَالُ عَلَى اللَّهِ، وَفِيهِ وَحْشَةٌ لَا يُزِيلُهَا إِلَّا الأُنْسُ بِهِ فِي خَلْوَتِهِ',
+    transliteration:
+      'Fafil-qalbi sya’atsun laa yalummuhu illal-iqbaalu ‘alallaah, wa fiihi wahsyatun laa yuziiluhaa illal-unsu bihi fii khalwatihi.',
+    translation: {
+      id: 'Di dalam hati ada ketercerai-beraian yang tidak dapat dihimpun kecuali dengan menghadap kepada Allah, dan di dalamnya ada rasa kesepian yang tidak dapat dihilangkan kecuali dengan merasa akrab bersama-Nya dalam kesendirian.',
+      en: 'In the heart there is a disorder that nothing can gather except turning to Allah, and within it is a loneliness that nothing can remove except intimacy with Him in solitude.',
+    },
+    reflection: {
+      id: 'Rasa hampa di tengah keramaian sering kali bukan karena kurangnya teman, melainkan rindunya hati untuk duduk tenang berdua bersama Allah.',
+      en: 'Emptiness even in a crowd is often not a shortage of company, but the heart’s quiet longing to sit privately with Allah.',
+    },
+    source: {
+      reference: 'Ibnul Qayyim al-Jauziyyah — Madarij al-Salikin',
+      book: 'Madarij al-Salikin',
+      chapter: 'Manzilah al-Uns',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%81%D9%81%D9%8A+%D8%A7%D9%84%D9%82%D9%84%D8%A8+%D8%B4%D8%B9%D8%AB',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-023',
+    type: 'scholar',
+    moods: ['lonely', 'heartbroken'],
+    arabic: 'اسْتَوْحِشْ مِمَّا لَا يَدُومُ مَعَكَ، وَاسْتَأْنِسْ بِمَنْ لَا يُفَارِقُكَ',
+    transliteration: 'Istauhisy mimmaa laa yaduumu ma’aka, wasta’nis biman laa yufaariquka.',
+    translation: {
+      id: 'Merasalah asing dari segala sesuatu yang tidak akan kekal bersamamu, dan rasakanlah ketenangan bersama Dzat yang tidak pernah meninggalkanmu.',
+      en: 'Feel detached from whatever will not remain with you forever, and find true companionship in the One who never leaves you.',
+    },
+    reflection: {
+      id: 'Manusia dan suasana bisa datang lalu pergi, tetapi kebersamaan dengan Allah tidak pernah pudar—jadikan Dia tempat pulang utamamu.',
+      en: 'People and seasons come and go, yet closeness with Allah never fades—make Him your truest home.',
+    },
+    source: {
+      reference: "Ibnul Qayyim al-Jauziyyah — Al-Fawa'id",
+      book: "Al-Fawa'id",
+      chapter: 'Fruits of Solitude',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D8%B3%D8%AA%D9%88%D8%AD%D8%B4+%D9%85%D9%85%D8%A7+%D9%84%D8%A7+%D9%8A%D8%AF%D9%88%D9%85+%D9%85%D8%B9%D9%83',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-024',
+    type: 'scholar',
+    moods: ['lonely', 'unmotivated'],
+    arabic: 'اتَّبِعْ طُرُقَ الْهُدَى وَلَا يَضُرُّكَ قِلَّةُ السَّالِكِينَ، وَإِيَّاكَ وَطُرُقَ الضَّلَالَةِ وَلَا تَغْتَرَّ بِكَثْرَةِ الْهَالِكِينَ',
+    transliteration:
+      'Ittabi’ thuruqal hudaa wa laa yadhurruka qillatus-saalikiin, wa iyyaaka wa thuruqadh-dhalaalati wa laa taghtarra bikatsratil haalikiin.',
+    translation: {
+      id: 'Ikutilah jalan-jalan petunjuk dan janganlah sedikitnya orang yang menempuhnya membuatmu gentar; serta jauhilah jalan-jalan kesesatan dan janganlah engkau tertipu oleh banyaknya orang yang binasa.',
+      en: 'Follow the paths of guidance and let not the fewness of those who walk them harm you; and beware the paths of misguidance and let not the multitude of those who perish deceive you.',
+    },
+    reflection: {
+      id: 'Berjalan di jalan kebaikan kadang terasa sepi, tetapi kebenaran tidak pernah diukur dari ramainya pengikut—tetaplah melangkah dengan tenang.',
+      en: 'Walking the right path can feel solitary, yet truth is never measured by crowd size—keep walking steadily.',
+    },
+    source: {
+      reference: "Fudhail bin 'Iyadh — Al-Adzkar (Imam An-Nawawi)",
+      book: 'Al-Adzkar',
+      chapter: 'Steadfastness on Guidance',
+      number: null,
+      narrator: "Fudhail bin 'Iyadh",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D8%AA%D8%A8%D8%B9+%D8%B7%D8%B1%D9%82+%D8%A7%D9%84%D9%87%D8%AF%D9%89+%D9%88%D9%84%D8%A7+%D9%8A%D8%B6%D8%B1%D9%83',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-025',
+    type: 'scholar',
+    moods: ['confused', 'anxious'],
+    arabic: 'مَا نَدِمَ مَنِ اسْتَخَارَ الْخَالِقَ، وَشَاوَرَ الْمَخْلُوقِينَ، وَتَثَبَّتَ فِي أَمْرِهِ',
+    transliteration:
+      'Maa nadima manistakhaaral khaaliqa, wa syaawaral makhluuqiina, wa tatsabbata fii amrihi.',
+    translation: {
+      id: 'Tidak akan pernah menyesal orang yang beristikharah kepada Sang Pencipta, bermusyawarah dengan sesama manusia, dan bersikap tenang lagi cermat dalam urusannya.',
+      en: 'He will never regret who seeks guidance (istikhara) from the Creator, consults fellow people, and proceeds with deliberation in his affair.',
+    },
+    reflection: {
+      id: 'Tiga langkah sederhana saat hati bimbang: shalat istikharah meminta petunjuk Allah, berdiskusi dengan orang bijak, lalu melangkah tanpa tergesa.',
+      en: 'Three steady steps whenever you feel torn: pray istikhara for Allah’s guidance, ask wise counsel, and decide without haste.',
+    },
+    source: {
+      reference: 'Ibnu Taimiyyah — Al-Wabil al-Sayyib (Ibnul Qayyim)',
+      book: 'Al-Wabil al-Sayyib',
+      chapter: 'Chapter 16 (On Istikhara)',
+      number: '16',
+      narrator: 'Ibnu Taimiyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%85%D8%A7+%D9%86%D8%AF%D9%85+%D9%85%D9%86+%D8%A7%D8%B3%D8%AA%D8%AE%D8%A7%D8%B1+%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D9%82',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-026',
+    type: 'scholar',
+    moods: ['confused', 'unmotivated'],
+    arabic: 'مَا اسْتَشَارَ قَوْمٌ قَطُّ إِلَّا هُدُوا لِأَرْشَدِ أُمُورِهِمْ',
+    transliteration: 'Mastasyaara qawmun qaththu illaa huduu li’arsyadi umuurihim.',
+    translation: {
+      id: 'Tidaklah suatu kaum bermusyawarah sama sekali, melainkan mereka akan ditunjukkan kepada jalan yang paling tepat bagi urusan mereka.',
+      en: 'People never seek counsel without being guided to the wisest course available in their affairs.',
+    },
+    reflection: {
+      id: 'Jangan memikul kebingungan sendirian—berbagi pandangan dengan orang yang amanah sering membuka jalan yang sebelumnya tak terlihat.',
+      en: 'Do not carry uncertainty all by yourself—honest consultation with trustworthy people often reveals a clarity you could not see alone.',
+    },
+    source: {
+      reference: 'Hasan al-Bashri — Al-Adab al-Mufrad No. 258 (Imam al-Bukhari)',
+      book: 'Al-Adab al-Mufrad',
+      chapter: 'Consultation (Kitab al-Masyurah)',
+      number: '258',
+      narrator: 'Hasan al-Bashri',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/adab:258',
+      translation_source: {
+        id: 'Curated Classical Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
       },
     },
   },
