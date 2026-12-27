@@ -67,4 +67,37 @@ export const MOODS: readonly Mood[] = [
       en: 'When feeling physically or mentally drained from life trials and responsibilities.',
     },
   },
+  {
+    slug: 'angry',
+    label: {
+      id: 'Marah',
+      en: 'Angry',
+    },
+    description: {
+      id: 'Saat emosi memuncak, tersinggung, atau sedang berjuang menahan amarah.',
+      en: 'When emotions flare, feeling provoked, or struggling to restrain anger.',
+    },
+  },
+  {
+    slug: 'lonely',
+    label: {
+      id: 'Kesepian',
+      en: 'Lonely',
+    },
+    description: {
+      id: 'Saat merasa sendiri, terasing, atau seperti tidak ada yang benar-benar memahami.',
+      en: 'When feeling alone, isolated, or misunderstood by those around you.',
+    },
+  },
+  {
+    slug: 'confused',
+    label: {
+      id: 'Bimbang',
+      en: 'Confused',
+    },
+    description: {
+      id: 'Saat bingung menentukan pilihan hidup, butuh petunjuk, dan ingin memantapkan tawakal.',
+      en: 'When uncertain about life decisions, seeking guidance, and grounding your heart in tawakkul.',
+    },
+  },
 ] as const;

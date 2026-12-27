@@ -38,6 +38,9 @@ export function createStatsService(
         grateful: 0,
         repentant: 0,
         tired: 0,
+        angry: 0,
+        lonely: 0,
+        confused: 0,
       };
 
       for (const quote of quotes) {
