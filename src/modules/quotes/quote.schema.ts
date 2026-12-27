@@ -63,13 +63,6 @@ export const QuoteVerificationSchema = z
   })
   .openapi('QuoteVerification');
 
-export const QuoteMediaSchema = z
-  .object({
-    audio_url: z.url().nullable().openapi({ example: null }),
-    image_bg: z.url().nullable().openapi({ example: null }),
-  })
-  .openapi('QuoteMedia');
-
 export const QuoteSchema = z
   .object({
     id: z.string().trim().min(1).openapi({ example: 'q-001' }),
@@ -89,7 +82,6 @@ export const QuoteSchema = z
     reflection: QuoteReflectionSchema,
     source: QuoteSourceSchema,
     verification: QuoteVerificationSchema,
-    media: QuoteMediaSchema,
   })
   .openapi('Quote');
 

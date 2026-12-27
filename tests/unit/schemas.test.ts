@@ -108,10 +108,6 @@ describe('Domain Schemas & Response Helpers', () => {
           en: 'Saheeh International',
         },
       },
-      media: {
-        audio_url: null,
-        image_bg: null,
-      },
     };
 
     expect(QuoteSchema.safeParse(sampleQuote).success).toBe(true);

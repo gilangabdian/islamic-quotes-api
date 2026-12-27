@@ -31,10 +31,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-002',
@@ -65,10 +61,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -101,10 +93,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -139,10 +127,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-005',
@@ -176,10 +160,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-006',
@@ -212,10 +192,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-007',
@@ -246,10 +222,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -283,10 +255,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-009',
@@ -317,10 +285,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -353,10 +317,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-011',
@@ -388,10 +348,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -426,10 +382,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-013',
@@ -463,10 +415,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-014',
@@ -497,10 +445,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -534,10 +478,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-016',
@@ -568,10 +508,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -605,10 +541,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-018',
@@ -639,10 +571,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -675,10 +603,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-020',
@@ -709,10 +633,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -747,10 +667,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-022',
@@ -784,10 +700,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-023',
@@ -819,10 +731,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -857,10 +765,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-025',
@@ -894,10 +798,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-026',
@@ -929,10 +829,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -967,10 +863,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-028',
@@ -1004,10 +896,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-029',
@@ -1040,10 +928,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         en: 'Saheeh International',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'q-030',
@@ -1074,10 +958,6 @@ export const QURAN_QUOTES: readonly Quote[] = [
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
 ] as const;

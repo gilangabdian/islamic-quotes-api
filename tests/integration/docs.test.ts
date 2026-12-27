@@ -119,6 +119,9 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     }>;
     expect(moodQuotesParams.find((p) => p.name === 'slug')?.schema?.example).toBe('anxious');
     expect(res.body.components.schemas.Quote.properties.type.example).toBe('quran');
+    expect(res.body.components.schemas.Quote.properties).not.toHaveProperty('media');
+    expect(res.body.components.schemas).not.toHaveProperty('QuoteMedia');
+    expect(JSON.stringify(res.body)).not.toContain('audio_url');
     expect(res.body.components.schemas.Mood.properties.slug.example).toBe('anxious');
 
     // Verify Quote.translation uses a real verse example (not mood label "Cemas"/"Anxious")

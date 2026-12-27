@@ -33,10 +33,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-002',
@@ -69,10 +65,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -107,10 +99,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-004',
@@ -143,10 +131,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-005',
@@ -178,10 +162,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -216,10 +196,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-007',
@@ -252,10 +228,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-008',
@@ -287,10 +259,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -325,10 +293,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-010',
@@ -361,10 +325,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -399,10 +359,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-012',
@@ -436,10 +392,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-013',
@@ -472,10 +424,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-014',
@@ -507,10 +455,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -545,10 +489,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-016',
@@ -581,10 +521,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -619,10 +555,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-018',
@@ -654,10 +586,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-019',
@@ -688,10 +616,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -726,10 +650,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-021',
@@ -760,10 +680,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -797,10 +713,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         en: 'Sunnah.com',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 'h-023',
@@ -831,10 +743,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -868,10 +776,6 @@ export const HADITH_QUOTES: readonly Quote[] = [
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
 ] as const;

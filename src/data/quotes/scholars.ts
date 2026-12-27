@@ -31,10 +31,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-002',
@@ -66,10 +62,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -104,10 +96,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-004',
@@ -138,10 +126,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -175,10 +159,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-006',
@@ -211,10 +191,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-007',
@@ -245,10 +221,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -281,10 +253,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-009',
@@ -315,10 +283,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -352,10 +316,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-011',
@@ -388,10 +348,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-012',
@@ -422,10 +378,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -458,10 +410,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -496,10 +444,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-015',
@@ -530,10 +474,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -567,10 +507,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         en: 'Curated Classical Translation',
       },
     },
-    media: {
-      audio_url: null,
-      image_bg: null,
-    },
   },
   {
     id: 's-017',
@@ -602,10 +538,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
   {
@@ -639,10 +571,6 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',
       },
-    },
-    media: {
-      audio_url: null,
-      image_bg: null,
     },
   },
 ] as const;
