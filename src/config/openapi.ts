@@ -27,7 +27,7 @@ const OPENAPI_DESCRIPTION = `Mood-first, verified-source Islamic Quotes public R
 
 ### Highlights
 
-- **Canonical Moods**: \`anxious\`, \`heartbroken\`, \`unmotivated\`, \`grateful\`, \`repentant\`, \`tired\`
+- **Canonical Moods**: \`anxious\`, \`heartbroken\`, \`unmotivated\`, \`grateful\`, \`repentant\`, \`tired\`, \`angry\`, \`lonely\`, \`confused\`
 - **Verified Sources**: Al-Qur'an (LPMQ Kemenag RI 2019 & Saheeh International), Sahih/Hasan Hadith (Sunnah.com), and primary classical books.
 - **No Auth Required**: Free public read-only API with standardized \`{ data, meta }\` / \`{ error }\` responses and rate limiting.
 
