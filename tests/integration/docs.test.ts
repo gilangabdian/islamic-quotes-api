@@ -172,11 +172,11 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(
       res.body.paths['/api/v1/moods'].get.responses['200'].content['application/json'].examples
         .allMoods.value.data,
-    ).toHaveLength(9);
+    ).toHaveLength(10);
     expect(
       res.body.paths['/api/v1/stats'].get.responses['200'].content['application/json'].examples
         .summary.value.data.total_quotes,
-    ).toBe(100);
+    ).toBe(111);
     const moodWithCountSchema = res.body.components.schemas.MoodWithCount as {
       allOf?: Array<{ properties?: { quote_count?: { example?: number } } }>;
       properties?: { quote_count?: { example?: number } };

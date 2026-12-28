@@ -314,8 +314,8 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
       expect(svg).not.toContain('>undefined<');
     });
 
-    it('renders all 100 quotes completely with zero ellipsis truncation, zero NaN, and isolated RTL lines', () => {
-      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(100);
+    it('renders all 111 quotes completely with zero ellipsis truncation, zero NaN, and isolated RTL lines', () => {
+      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(111);
 
       for (const quote of ALL_QUOTES) {
         const svg = renderQuoteCardSvg(quote, {

@@ -133,11 +133,11 @@ describe('v1 HTTP Endpoints (Stage 4 Integration Verification)', () => {
   });
 
   describe('GET /api/v1/moods & GET /api/v1/moods/:slug/quotes', () => {
-    it('lists all 9 moods with dynamic quote_count values', async () => {
+    it('lists all 10 moods with dynamic quote_count values', async () => {
       const res = await request(app).get('/api/v1/moods');
 
       expect(res.status).toBe(200);
-      expect(res.body.data).toHaveLength(9);
+      expect(res.body.data).toHaveLength(10);
       expect(res.body.meta).toEqual({ dataset_version: DATASET_VERSION });
       for (const mood of res.body.data) {
         expect(MoodWithCountSchema.safeParse(mood).success).toBe(true);
@@ -145,8 +145,8 @@ describe('v1 HTTP Endpoints (Stage 4 Integration Verification)', () => {
       }
     });
 
-    it('returns paginated quotes for a valid mood slug including angry, lonely, and confused', async () => {
-      for (const slug of ['repentant', 'angry', 'lonely', 'confused'] as const) {
+    it('returns paginated quotes for a valid mood slug including angry, lonely, confused, and distracted', async () => {
+      for (const slug of ['repentant', 'angry', 'lonely', 'confused', 'distracted'] as const) {
         const res = await request(app).get(`/api/v1/moods/${slug}/quotes?limit=3`);
 
         expect(res.status).toBe(200);
