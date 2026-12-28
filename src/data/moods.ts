@@ -100,4 +100,15 @@ export const MOODS: readonly Mood[] = [
       en: 'When uncertain about life decisions, seeking guidance, and grounding your heart in tawakkul.',
     },
   },
+  {
+    slug: 'distracted',
+    label: {
+      id: 'Terlena',
+      en: 'Distracted',
+    },
+    description: {
+      id: 'Saat hati terlena oleh gemerlap dunia, terlalu sibuk mengejar materi, atau butuh pengingat muhasabah.',
+      en: 'When caught up in worldly distractions, chasing excess, or needing a humbling reminder of accountability.',
+    },
+  },
 ] as const;

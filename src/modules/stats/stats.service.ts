@@ -41,6 +41,7 @@ export function createStatsService(
         angry: 0,
         lonely: 0,
         confused: 0,
+        distracted: 0,
       };
 
       for (const quote of quotes) {

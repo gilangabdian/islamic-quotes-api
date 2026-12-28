@@ -10,6 +10,7 @@ export const MOOD_SLUGS = [
   'angry',
   'lonely',
   'confused',
+  'distracted',
 ] as const;
 
 export const MoodSlugSchema = z.enum(MOOD_SLUGS).openapi({
