@@ -226,7 +226,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
   {
     id: 's-008',
     type: 'scholar',
-    moods: ['repentant', 'unmotivated'],
+    moods: ['repentant', 'unmotivated', 'distracted'],
     arabic: 'حَاسِبُوا أَنْفُسَكُمْ قَبْلَ أَنْ تُحَاسَبُوا، وَزِنُوهَا قَبْلَ أَنْ تُوزَنُوا',
     transliteration: 'Haasibuu anfusakum qabla an tuhaasabuu, wa zinuuhaa qabla an tuuzanuu.',
     translation: {
@@ -543,7 +543,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
   {
     id: 's-018',
     type: 'scholar',
-    moods: ['unmotivated', 'grateful'],
+    moods: ['unmotivated', 'grateful', 'distracted'],
     arabic: 'يَا ابْنَ آدَمَ، إِنَّمَا أَنْتَ أَيَّامٌ، كُلَّمَا ذَهَبَ يَوْمٌ ذَهَبَ بَعْضُكَ',
     transliteration:
       'Yaa bna Aadama, innamaa anta ayyaamun, kullamaa dzahaba yawmun dzahaba ba’dhuka.',
@@ -834,6 +834,107 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       translation_source: {
         id: 'Curated Classical Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 's-027',
+    type: 'scholar',
+    moods: ['distracted', 'unmotivated', 'repentant'],
+    arabic:
+      'أَلَا إِنَّ الدُّنْيَا قَدِ ارْتَحَلَتْ مُدْبِرَةً، وَالآخِرَةَ مُقْبِلَةً، وَلِكُلِّ وَاحِدَةٍ مِنْهُمَا بَنُونَ، فَكُونُوا مِنْ أَبْنَاءِ الآخِرَةِ، وَلَا تَكُونُوا مِنْ أَبْنَاءِ الدُّنْيَا، فَإِنَّ الْيَوْمَ عَمَلٌ وَلَا حِسَابٌ، وَغَدًا حِسَابٌ وَلَا عَمَلٌ',
+    transliteration:
+      'Alaa innad-dunyaa qadirtahalat mudbiratan, wal-aakhirata muqbilatan, wa likulli waahidatin minhumaa banuuna, fakuunuu min abnaa’il aakhirati, wa laa takuunuu min abnaa’id-dunyaa, fa’innal yawma ‘amalun wa laa hisaab, wa ghadan hisaabun wa laa ‘amal.',
+    translation: {
+      id: 'Ketahuilah, sesungguhnya dunia telah beranjak pergi membelakangi dan akhirat datang menyongsong, dan masing-masing memiliki anak-anak. Jadilah kalian anak-anak akhirat dan jangan menjadi anak-anak dunia; karena hari ini adalah masa beramal tanpa hisab, sedangkan esok adalah masa hisab tanpa amal.',
+      en: 'Know that this world is departing behind you and the Hereafter is approaching ahead, and each of the two has its children. Be among the children of the Hereafter and not the children of this world; for today is action without reckoning, while tomorrow is reckoning without action.',
+    },
+    reflection: {
+      id: 'Selagi napas masih diberi, kesempatan beramal masih terbuka lebar—manfaatkan hari ini sebelum datang hari ketika kita hanya bisa mempertanggungjawabkannya.',
+      en: 'While breath remains, the window to do good is still open—invest today well before the day arrives when only accountability remains.',
+    },
+    source: {
+      reference:
+        "Ali bin Abi Thalib — Kitab al-Zuhd (Abu Dawud) & Mu'allaq al-Bukhari (Kitab al-Riqaq)",
+      book: 'Kitab al-Zuhd (Abu Dawud)',
+      chapter: "Mu'allaq in Kitab al-Riqaq (Bab fi al-Amal wa Tulihi)",
+      number: null,
+      narrator: 'Ali bin Abi Thalib',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D8%B1%D8%AA%D8%AD%D9%84%D8%AA+%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7+%D9%85%D8%AF%D8%A8%D8%B1%D8%A9',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-028',
+    type: 'scholar',
+    moods: ['distracted', 'grateful'],
+    arabic:
+      'النَّعِيمُ: صِحَّةُ الأَبْدَانِ وَالأَسْمَاعِ وَالأَبْصَارِ، يَسْأَلُ اللَّهُ الْعِبَادَ فِيمَا اسْتَعْمَلُوهَا، وَهُوَ أَعْلَمُ بِذَلِكَ مِنْهُمْ',
+    transliteration:
+      'An-na’iimu: shihhatul abdaani wal-asmaa’i wal-abshaari, yas’alullaahul ‘ibaada fiimasta’maluuhaa, wa huwa a’lamu bidzaalika minhum.',
+    translation: {
+      id: 'Kenikmatan itu adalah kesehatan badan, pendengaran, dan penglihatan; Allah akan menanyai para hamba untuk apa semua itu mereka gunakan, padahal Dia lebih mengetahuinya daripada mereka.',
+      en: 'The blessings are the health of bodies, hearing, and sight; Allah will ask His servants how they used them, though He knows it better than they do.',
+    },
+    reflection: {
+      id: 'Menjaga kesehatan, telinga, dan pandangan bukan sekadar kebiasaan baik—itu wujud syukur atas nikmat yang kelak akan dimintai pertanggungjawabannya.',
+      en: 'Caring for your body, ears, and eyes is more than self-discipline—it is gratitude for trusts you will one day account for.',
+    },
+    source: {
+      reference: 'Abdullah bin Abbas — Tafsir Ibnu Katsir (QS. At-Takasur: 8)',
+      book: 'Tafsir al-Qur’an al-‘Azim (Ibnu Katsir)',
+      chapter: 'Surah At-Takasur: 8',
+      number: '102:8',
+      narrator: 'Abdullah bin Abbas',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%B5%D8%AD%D8%A9+%D8%A7%D9%84%D8%A3%D8%A8%D8%AF%D8%A7%D9%86+%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D8%B9+%D9%88%D8%A7%D9%84%D8%A3%D8%A8%D8%B5%D8%A7%D8%B1',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-029',
+    type: 'scholar',
+    moods: ['distracted', 'unmotivated', 'repentant'],
+    arabic: 'اشْتَرِ نَفْسَكَ؛ فَالسُّوقُ قَائِمَةٌ، وَالثَّمَنُ مَوْجُودٌ',
+    transliteration: 'Isytari nafsaka; fas-suuqu qaa’imatun, wats-tsamanu mawjuud.',
+    translation: {
+      id: 'Tebuslah dirimu sekarang; karena pasar (amal) masih terbuka, dan modal (waktu serta kesempatan)-nya masih tersedia.',
+      en: 'Ransom your soul today; for the market of good deeds is still open, and the price is still in your hands.',
+    },
+    reflection: {
+      id: 'Jangan menunda perbaikan diri hingga esok—waktu dan tenaga yang ada di tanganmu hari ini adalah modal paling berharga.',
+      en: 'Do not postpone turning back to what matters—the time and energy in your hands right now are priceless currency.',
+    },
+    source: {
+      reference: "Ibnul Qayyim al-Jauziyyah — Al-Fawa'id",
+      book: "Al-Fawa'id",
+      chapter: 'Seizing the Opportunity of Life',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A7%D8%B4%D8%AA%D8%B1+%D9%86%D9%81%D8%B3%D9%83+%D9%81%D8%A7%D9%84%D8%B3%D9%88%D9%82+%D9%82%D8%A7%D8%A6%D9%85%D8%A9',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
       },
     },
   },

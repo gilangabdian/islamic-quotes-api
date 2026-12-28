@@ -1280,4 +1280,163 @@ export const QURAN_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 'q-041',
+    type: 'quran',
+    moods: ['distracted', 'repentant'],
+    arabic: 'أَلْهَىٰكُمُ ٱلتَّكَاثُرُ',
+    transliteration: 'Alhākumut-takāṡur(u).',
+    translation: {
+      id: 'Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu,',
+      en: 'Competition in [worldly] increase diverts you',
+    },
+    reflection: {
+      id: 'Berhenti sejenak dari perlombaan membandingkan pencapaian dunia—ingat kembali tujuan hakiki hidupmu agar hati tidak terus terlena.',
+      en: 'Pause the endless race of worldly comparison—re-center your heart on what truly lasts before distraction consumes your days.',
+    },
+    source: {
+      reference: 'QS. At-Takasur: 1',
+      book: 'Al-Quran',
+      chapter: 'At-Takasur',
+      number: '1',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/102/1',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-042',
+    type: 'quran',
+    moods: ['distracted', 'grateful', 'repentant'],
+    arabic: 'ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ',
+    transliteration: "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+    translation: {
+      id: 'Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).',
+      en: 'Then you will surely be asked that Day about pleasure.',
+    },
+    reflection: {
+      id: 'Setiap nikmat—dari kesehatan, waktu luang, hingga seteguk air—adalah amanah yang kelak akan ditanyakan; gunakan ia untuk kebaikan dan syukur.',
+      en: 'Every blessing—health, quiet hours, even a cool cup of water—is a trust you will be asked about; honor it with gratitude and purpose.',
+    },
+    source: {
+      reference: 'QS. At-Takasur: 8',
+      book: 'Al-Quran',
+      chapter: 'At-Takasur',
+      number: '8',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/102/8',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-043',
+    type: 'quran',
+    moods: ['distracted', 'repentant'],
+    arabic: 'وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَـٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا',
+    transliteration:
+      "Wa lā taqfu mā laisa laka bihī ‘ilm(un), innas-sam‘a wal-baṣara wal-fu'āda kullu ulā'ika kāna ‘anhu mas'ūlā(n).",
+    translation: {
+      id: 'Janganlah engkau mengikuti sesuatu yang tidak kauketahui. Sesungguhnya pendengaran, penglihatan, dan hati nurani, semua itu akan diminta pertanggungjawabannya.',
+      en: 'And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned.',
+    },
+    reflection: {
+      id: 'Jaga apa yang kamu dengar, tonton, dan simpan di hati hari ini—setiap nikmat pancaindra akan bersaksi atas bagaimana kita menggunakannya.',
+      en: 'Guard what you listen to, watch, and dwell on today—every gift of your senses and heart carries real accountability.',
+    },
+    source: {
+      reference: "QS. Al-Isra': 36",
+      book: 'Al-Quran',
+      chapter: "Al-Isra'",
+      number: '36',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/17/36',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-044',
+    type: 'quran',
+    moods: ['distracted', 'repentant', 'unmotivated'],
+    arabic:
+      'يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ',
+    transliteration:
+      'Yā ayyuhal-lażīna āmanuttaqullāha waltanẓur nafsum mā qaddamat ligad(in), wattaqullāh(a), innallāha khabīrum bimā ta‘malūn(a).',
+    translation: {
+      id: 'Wahai orang-orang yang beriman, bertakwalah kepada Allah dan hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok (akhirat). Bertakwalah kepada Allah. Sesungguhnya Allah Maha Teliti terhadap apa yang kamu kerjakan.',
+      en: 'O you who have believed, fear Allāh. And let every soul look to what it has put forth for tomorrow - and fear Allāh. Indeed, Allāh is Aware of what you do.',
+    },
+    reflection: {
+      id: 'Luangkan beberapa menit untuk muhasabah: dari kesibukanmu hari ini, bekal kebaikan apa yang sungguh-sungguh kamu kirim untuk akhirat?',
+      en: 'Take a quiet minute to reflect: amid all your busyness today, what lasting good are you sending ahead for your tomorrow?',
+    },
+    source: {
+      reference: 'QS. Al-Hasyr: 18',
+      book: 'Al-Quran',
+      chapter: 'Al-Hasyr',
+      number: '18',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/59/18',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-045',
+    type: 'quran',
+    moods: ['distracted', 'heartbroken', 'tired'],
+    arabic: 'وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَعِبٌ وَلَهْوٌ ۖ وَلَلدَّارُ ٱلْـَٔاخِرَةُ خَيْرٌ لِّلَّذِينَ يَتَّقُونَ ۗ أَفَلَا تَعْقِلُونَ',
+    transliteration:
+      'Wa mal-ḥayātud-dun-yā illā la‘ibuw wa lahw(un), wa lad-dārul-ākhiratu khairul lil-lażīna yattaqūn(a), afalā ta‘qilūn(a).',
+    translation: {
+      id: 'Kehidupan dunia hanyalah permainan dan kelengahan, sedangkan negeri akhirat itu, sungguh lebih baik bagi orang-orang yang bertakwa. Tidakkah kamu mengerti?',
+      en: 'And the worldly life is not but amusement and diversion; but the home of the Hereafter is best for those who fear Allāh, so will you not reason?',
+    },
+    reflection: {
+      id: 'Jangan biarkan hiruk-pikuk dunia yang sementara membuat hatimu lupa pada rumah keabadian yang jauh lebih indah dan kekal.',
+      en: 'Do not let fleeting worldly noise steal your peace or distract you from the far better, everlasting home ahead.',
+    },
+    source: {
+      reference: "QS. Al-An'am: 32",
+      book: 'Al-Quran',
+      chapter: "Al-An'am",
+      number: '32',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/6/32',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
 ] as const;

@@ -200,7 +200,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-007',
     type: 'hadith',
-    moods: ['grateful'],
+    moods: ['grateful', 'distracted'],
     arabic: 'إِذَا نَظَرَ أَحَدُكُمْ إِلَى مَنْ فُضِّلَ عَلَيْهِ فِي الْمَالِ وَالْخَلْقِ، فَلْيَنْظُرْ إِلَى مَنْ هُوَ أَسْفَلَ مِنْهُ',
     transliteration:
       'Idzaa nazhara ahadukum ilaa man fudhdhila ‘alaihi fil maali wal khalqi falyanzhur ilaa man huwa asfala minhu.',
@@ -654,7 +654,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-021',
     type: 'hadith',
-    moods: ['anxious', 'heartbroken', 'tired'],
+    moods: ['anxious', 'heartbroken', 'tired', 'distracted'],
     arabic: 'كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ',
     transliteration: 'Kun fid-dunyaa ka-annaka ghariibun, aw ‘aabiru sabiil.',
     translation: {
@@ -685,7 +685,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-022',
     type: 'hadith',
-    moods: ['grateful', 'unmotivated'],
+    moods: ['grateful', 'unmotivated', 'distracted'],
     arabic: 'نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ',
     transliteration:
       'Ni’mataani maghbuunun fiihimaa katsiirun minan-naas: ash-shihhatu wal faraagh.',
@@ -1095,6 +1095,102 @@ export const HADITH_QUOTES: readonly Quote[] = [
     verification: {
       status: 'verified',
       reference_url: 'https://sunnah.com/muslim:2553a',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-035',
+    type: 'hadith',
+    moods: ['distracted', 'grateful'],
+    arabic:
+      'إِنَّ أَوَّلَ مَا يُسْأَلُ عَنْهُ يَوْمَ الْقِيَامَةِ يَعْنِي الْعَبْدَ مِنَ النَّعِيمِ أَنْ يُقَالَ لَهُ: أَلَمْ نُصِحَّ لَكَ جِسْمَكَ وَنُرْوِيكَ مِنَ الْمَاءِ الْبَارِدِ',
+    transliteration:
+      'Inna awwala maa yus’alu ‘anhu yawmal qiyaamati ya’nil ‘abda minan-na’iimi an yuqaala lahu: Alam nushihha laka jismaka wa nurwiika minal maa’il baarid.',
+    translation: {
+      id: 'Sesungguhnya nikmat pertama yang akan ditanyakan kepada seorang hamba pada hari kiamat adalah ketika dikatakan kepadanya: "Bukankah Kami telah menyehatkan tubuhmu dan menyegarkanmu dengan air yang sejuk?"',
+      en: 'Indeed, the first of the blessings about which a servant will be asked on the Day of Judgment is that it will be said to him: "Did We not make your body healthy and quench your thirst with cool water?"',
+    },
+    reflection: {
+      id: 'Nikmat yang sering kita anggap sepele—tubuh yang sehat dan segelas air sejuk—justru menjadi pertanyaan pertama di akhirat; syukuri sebelum terlupa.',
+      en: 'Blessings we treat as ordinary—a healthy body and a cool glass of water—are the very first gifts we will be asked about; cherish them consciously.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 3358',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Tafsir',
+      number: '3358',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:3358',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-036',
+    type: 'hadith',
+    moods: ['grateful', 'distracted'],
+    arabic: 'مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي جَسَدِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا',
+    transliteration:
+      'Man ashbaha minkum aaminan fii sirbihi, mu’aafan fii jasadihi, ‘indahu quutu yawmihi, faka’annamaa hiizat lahud-dunyaa.',
+    translation: {
+      id: 'Barang siapa di antara kalian bangun di pagi hari dalam keadaan aman di tempat tinggalnya, sehat badannya, dan memiliki makanan untuk hari itu, maka seolah-olah dunia seluruhnya telah dikumpulkan untuknya.',
+      en: 'Whoever among you wakes up in the morning secure in his dwelling, healthy in his body, and having his food for the day, it is as if the entire world has been gathered for him.',
+    },
+    reflection: {
+      id: 'Sebelum mengejar lebih banyak lagi, sadari betapa kayanya dirimu hari ini jika masih memiliki rasa aman, kesehatan, dan rezeki untuk makan.',
+      en: 'Before chasing more, pause and realize how rich you already are today with safety, health, and enough food for the day.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2346',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Zuhd',
+      number: '2346',
+      narrator: 'Ubaidullah bin Mihshan al-Khathmi',
+      authenticity: 'hasan',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2346',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-037',
+    type: 'hadith',
+    moods: ['distracted', 'repentant'],
+    arabic: 'يَكْبَرُ ابْنُ آدَمَ وَيَكْبَرُ مَعَهُ اثْنَانِ: حُبُّ الْمَالِ، وَطُولُ الْعُمُرِ',
+    transliteration: 'Yakburubnu Aadama wa yakburu ma’ahutsnaani: hubbul maali, wa thuulul ‘umr.',
+    translation: {
+      id: 'Anak Adam semakin menua, dan ikut membesar bersamanya dua hal: kecintaan terhadap harta dan keinginan berumur panjang.',
+      en: 'The son of Adam grows old, and two desires grow old along with him: love of wealth and the wish for a long life.',
+    },
+    reflection: {
+      id: 'Keinginan menumpuk dunia tidak akan pernah berhenti dengan sendirinya kecuali kita sendiri yang melatih hati untuk merasa cukup.',
+      en: 'The appetite to accumulate never slows down on its own unless we intentionally train our hearts toward contentment.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6421',
+      book: 'Sahih al-Bukhari',
+      chapter: 'To Make the Heart Tender (Ar-Riqaq)',
+      number: '6421',
+      narrator: 'Anas bin Malik',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6421',
       translation_source: {
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',
