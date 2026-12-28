@@ -16,8 +16,8 @@ export const LivenessDataSchema = z
 export const ReadinessDataSchema = LivenessDataSchema.extend({
   version: z.string().openapi({ example: '1.0.0' }),
   dataset_version: z.string().openapi({ example: '1.0.0' }),
-  total_quotes: z.number().int().min(0).openapi({ example: 100 }),
-  total_moods: z.number().int().min(0).openapi({ example: 9 }),
+  total_quotes: z.number().int().min(0).openapi({ example: 111 }),
+  total_moods: z.number().int().min(0).openapi({ example: 10 }),
 }).openapi('ReadinessData');
 
 export type LivenessData = z.infer<typeof LivenessDataSchema>;

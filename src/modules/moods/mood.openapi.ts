@@ -122,7 +122,7 @@ export function registerMoodOpenApi(registry: OpenAPIRegistry): void {
                     code: 'VALIDATION_ERROR',
                     message: 'Validation failed. Please review the highlighted fields.',
                     details: {
-                      slug: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"|"angry"|"lonely"|"confused"',
+                      slug: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"|"angry"|"lonely"|"confused"|"distracted"',
                     },
                   },
                 },
