@@ -104,7 +104,7 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
   });
 
   describe('Themes, Mood-First Header, Clean Footer & Dynamic Layout', () => {
-    it('renders valid self-contained SVG across all 6 themes with Mood-First header and clean footer', () => {
+    it('renders valid self-contained SVG across all 9 themes with theme-aware badge defaults and clean footer', () => {
       const expectedPaletteMarker = {
         cream: '#F8F5EE',
         matcha: '#F4F8EE',
@@ -112,7 +112,11 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
         emerald: '#062c22',
         dark: '#0d1117',
         light: '#ffffff',
+        clear: '#F7F7F7',
+        ink: '#121417',
+        paper: '#F6F1E8',
       } as const;
+      const minimalThemes = new Set(['clear', 'ink', 'paper']);
 
       for (const theme of CARD_THEMES) {
         const svg = renderQuoteCardSvg(sampleQuran, {
@@ -127,14 +131,95 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
         expect(svg).not.toContain('<script');
         expect(svg).not.toContain('<foreignObject');
         expect(svg).toContain(expectedPaletteMarker[theme]);
-        // Mood-First pill without redundant "Al-Qur'an" header label
-        expect(svg).toContain('✦  Anxious');
         expect(svg).not.toContain('AL-QUR&#39;AN');
         expect(svg).not.toContain('Al-Qur&#39;an');
         // Clean footer without "verified ·"
         expect(svg).toContain('>islamic quotes api</text>');
         expect(svg.toLowerCase()).not.toContain('verified ·');
+
+        if (minimalThemes.has(theme)) {
+          // Minimalist themes hide mood badge by default and render italic bracketed reference
+          expect(svg).not.toContain('✦  Anxious');
+          expect(svg).toContain('[QS. Al-Insyirah: 5]');
+        } else {
+          // Cozy & Modern themes show Mood-First pill by default
+          expect(svg).toContain('✦  Anxious');
+        }
       }
+    });
+
+    it('renders safe paper grain on paper theme only and excludes hills/grain on clear and ink', () => {
+      const clearSvg = renderQuoteCardSvg(sampleQuran, {
+        theme: 'clear',
+        lang: 'en',
+        reflection: false,
+        arabic: true,
+      });
+      const inkSvg = renderQuoteCardSvg(sampleQuran, {
+        theme: 'ink',
+        lang: 'id',
+        reflection: false,
+        arabic: true,
+      });
+      const paperSvg = renderQuoteCardSvg(sampleQuran, {
+        theme: 'paper',
+        lang: 'id',
+        reflection: true,
+        arabic: true,
+      });
+
+      expect(clearSvg).not.toContain('paper-grain');
+      expect(clearSvg).not.toContain('hill-back');
+      expect(inkSvg).not.toContain('paper-grain');
+      expect(inkSvg).not.toContain('hill-back');
+      expect(paperSvg).toContain('<feTurbulence');
+      expect(paperSvg).toContain('fill="transparent" filter="url(#paper-grain)"');
+      expect(paperSvg).not.toContain('hill-back');
+    });
+
+    it('supports universal badge=true|false override across cozy, modern, and minimalist themes', () => {
+      const creamHidden = renderQuoteCardSvg(sampleQuran, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+        badge: false,
+      });
+      const creamShown = renderQuoteCardSvg(sampleQuran, {
+        theme: 'cream',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+        badge: true,
+      });
+      const emeraldHidden = renderQuoteCardSvg(sampleQuran, {
+        theme: 'emerald',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+        badge: false,
+      });
+      const emeraldShown = renderQuoteCardSvg(sampleQuran, {
+        theme: 'emerald',
+        lang: 'en',
+        reflection: false,
+        arabic: false,
+        badge: true,
+      });
+      const clearShown = renderQuoteCardSvg(sampleQuran, {
+        theme: 'clear',
+        lang: 'id',
+        reflection: false,
+        arabic: false,
+        badge: true,
+      });
+
+      expect(creamHidden).not.toContain('✦  Anxious');
+      expect(creamShown).toContain('✦  Anxious');
+      expect(emeraldHidden).not.toContain('✦  Anxious');
+      expect(emeraldShown).toContain('✦  Anxious');
+      expect(extractSvgHeight(emeraldShown)).toBeGreaterThan(extractSvgHeight(emeraldHidden));
+      expect(clearShown).toContain('✦  Cemas');
     });
 
     it('uses safe transparent paper-grain, layered hills, and clean twilight horizon (no silhouette)', () => {
@@ -269,8 +354,10 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
     });
   });
 
-  describe('Isolated RTL Arabic Lines, Fallbacks & Full 60-Quote Dataset Sweep', () => {
-    it('renders each Arabic line as an isolated centered <text> element to avoid Chromium BiDi drift', () => {
+  describe('Isolated RTL Arabic Lines, Fallbacks & Full 120-Quote Dataset Sweep', () => {
+    it('renders each Arabic line as an isolated <text> element (centered on cozy/modern, left-aligned on minimal)', () => {
+      const minimalThemes = new Set(['clear', 'ink', 'paper']);
+
       for (const theme of CARD_THEMES) {
         const svg = renderQuoteCardSvg(mediumQuran, {
           theme,
@@ -279,15 +366,17 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
           arabic: true,
         });
 
-        const isolatedMatches = svg.match(
-          /<text [^>]*text-anchor="middle" direction="rtl" unicode-bidi="isolate"[^>]*>[^<]+<\/text>/g,
+        const expectedAnchor = minimalThemes.has(theme) ? 'end' : 'middle';
+        const isolatedPattern = new RegExp(
+          `<text [^>]*text-anchor="${expectedAnchor}" direction="rtl" unicode-bidi="isolate"[^>]*>[^<]+<\\/text>`,
+          'g',
         );
+        const isolatedMatches = svg.match(isolatedPattern);
         expect(
           isolatedMatches,
-          `Expected isolated Arabic <text> lines for ${theme}`,
+          `Expected isolated Arabic <text> lines with anchor="${expectedAnchor}" for ${theme}`,
         ).not.toBeNull();
         expect(isolatedMatches!.length).toBeGreaterThanOrEqual(2);
-        expect(svg).not.toContain('text-anchor="end" direction="rtl"');
       }
     });
 
@@ -314,25 +403,40 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
       expect(svg).not.toContain('>undefined<');
     });
 
-    it('renders all 111 quotes completely with zero ellipsis truncation, zero NaN, and isolated RTL lines', () => {
-      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(111);
+    it('renders all 120 quotes completely across cozy and minimal themes with zero truncation and zero NaN', () => {
+      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(120);
 
       for (const quote of ALL_QUOTES) {
-        const svg = renderQuoteCardSvg(quote, {
+        const creamSvg = renderQuoteCardSvg(quote, {
           theme: 'cream',
           lang: 'id',
           reflection: true,
           arabic: true,
         });
 
-        expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
-        expect(svg.endsWith('</svg>')).toBe(true);
-        expect(svg).not.toContain('NaN');
-        expect(svg).not.toContain('undefined');
-        expect(svg).not.toContain('…');
-        expect(svg).not.toContain('...');
-        expect(svg).not.toContain('text-anchor="end" direction="rtl"');
-        expect(extractSvgHeight(svg)).toBeGreaterThanOrEqual(310);
+        expect(creamSvg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
+        expect(creamSvg.endsWith('</svg>')).toBe(true);
+        expect(creamSvg).not.toContain('NaN');
+        expect(creamSvg).not.toContain('undefined');
+        expect(creamSvg).not.toContain('…');
+        expect(creamSvg).not.toContain('...');
+        expect(creamSvg).not.toContain('text-anchor="end" direction="rtl"');
+        expect(extractSvgHeight(creamSvg)).toBeGreaterThanOrEqual(310);
+
+        const paperSvg = renderQuoteCardSvg(quote, {
+          theme: 'paper',
+          lang: 'en',
+          reflection: true,
+          arabic: true,
+        });
+
+        expect(paperSvg.startsWith('<svg xmlns="http://www.w3.org/2000/svg"')).toBe(true);
+        expect(paperSvg.endsWith('</svg>')).toBe(true);
+        expect(paperSvg).not.toContain('NaN');
+        expect(paperSvg).not.toContain('undefined');
+        expect(paperSvg).not.toContain('…');
+        expect(paperSvg).not.toContain('...');
+        expect(extractSvgHeight(paperSvg)).toBeGreaterThanOrEqual(276);
       }
     });
   });

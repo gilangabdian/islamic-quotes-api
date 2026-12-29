@@ -26,11 +26,11 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
     }
   });
 
-  it('meets expanded dataset volume (111 quotes across Quran, Hadith, and Scholar categories)', () => {
-    expect(QURAN_QUOTES.length).toBeGreaterThanOrEqual(45);
-    expect(HADITH_QUOTES.length).toBeGreaterThanOrEqual(37);
-    expect(SCHOLAR_QUOTES.length).toBeGreaterThanOrEqual(29);
-    expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(111);
+  it('meets expanded dataset volume (120 quotes across Quran, Hadith, and Scholar categories)', () => {
+    expect(QURAN_QUOTES.length).toBeGreaterThanOrEqual(49);
+    expect(HADITH_QUOTES.length).toBeGreaterThanOrEqual(40);
+    expect(SCHOLAR_QUOTES.length).toBeGreaterThanOrEqual(31);
+    expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(120);
   });
 
   it('validates every quote against QuoteSchema with unique IDs and category prefixes', () => {
@@ -137,9 +137,18 @@ describe('Dataset Integrity Guard (Sanad & Schema Compliance)', () => {
       's-025': 'confused',
       'q-041': 'distracted',
       'q-042': 'distracted',
+      'q-046': 'anxious',
+      'q-047': 'anxious',
+      'q-048': 'anxious',
+      'q-049': 'heartbroken',
       'h-035': 'distracted',
       'h-036': 'grateful',
+      'h-038': 'anxious',
+      'h-039': 'confused',
+      'h-040': 'anxious',
       's-027': 'distracted',
+      's-030': 'heartbroken',
+      's-031': 'anxious',
     } as const;
 
     for (const [id, expectedMood] of Object.entries(expectedPrimaryMoods)) {

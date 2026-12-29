@@ -61,7 +61,9 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     }
   });
 
-  it('GET /api/v1/quotes/:id/card.svg renders all 6 themes and all 3 quote categories completely', async () => {
+  it('GET /api/v1/quotes/:id/card.svg renders all 9 themes, badge overrides, and all 3 quote categories completely', async () => {
+    const minimalThemes = new Set(['clear', 'ink', 'paper']);
+
     for (const theme of CARD_THEMES) {
       const res = await request(app).get(
         `/api/v1/quotes/q-004/card.svg?theme=${theme}&lang=id&arabic=true`,
@@ -72,12 +74,34 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
       expect(res.headers['content-type']).toMatch(/image\/svg\+xml/);
       expect(res.headers['cross-origin-resource-policy']).toBe('cross-origin');
       expect(res.headers['cache-control']).toBe(CACHE_CONTROL.STABLE);
-      expect(svg).toContain('✦  Cemas');
-      expect(svg).toContain('text-anchor="middle" direction="rtl" unicode-bidi="isolate"');
-      expect(svg).not.toContain('text-anchor="end" direction="rtl"');
       expect(svg).not.toContain('…');
       expect(svg).toContain('>islamic quotes api</text>');
+
+      if (minimalThemes.has(theme)) {
+        expect(svg).not.toContain('✦  Cemas');
+        expect(svg).toContain('text-anchor="end" direction="rtl" unicode-bidi="isolate"');
+        expect(svg).toContain('[QS. At-Talaq: 3]');
+      } else {
+        expect(svg).toContain('✦  Cemas');
+        expect(svg).toContain('text-anchor="middle" direction="rtl" unicode-bidi="isolate"');
+        expect(svg).not.toContain('text-anchor="end" direction="rtl"');
+      }
     }
+
+    // Explicit badge override across themes
+    const creamNoBadge = await request(app).get(
+      '/api/v1/quotes/q-047/card.svg?theme=cream&lang=en&badge=false',
+    );
+    expect(creamNoBadge.status).toBe(200);
+    expect(getSvgBody(creamNoBadge)).not.toContain('✦  Anxious');
+
+    const clearWithBadge = await request(app).get(
+      '/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&badge=true&arabic=true&reflection=false',
+    );
+    const clearSvg = getSvgBody(clearWithBadge);
+    expect(clearWithBadge.status).toBe(200);
+    expect(clearSvg).toContain('✦  Anxious');
+    expect(clearSvg).toContain('[QS. Al-Anfal: 30]');
 
     for (const [id, expectedRef] of [
       ['q-025', 'QS. LUQMAN: 12'],
@@ -93,7 +117,7 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     }
   });
 
-  it('renders audited primary mood badge and respects reflection=false in docs showcase cards', async () => {
+  it('renders audited primary mood badge, minimalist showcase cards, and respects reflection=false', async () => {
     const yunusRes = await request(app).get(
       '/api/v1/quotes/q-027/card.svg?theme=cream&lang=id&arabic=true',
     );
@@ -110,6 +134,32 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     expect(baqarahRes.status).toBe(200);
     expect(baqarahSvg).toContain('✦  Grateful');
     expect(baqarahSvg).not.toContain('Pause and reflect');
+
+    const clearShowcase = await request(app).get(
+      '/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false',
+    );
+    const clearShowcaseSvg = getSvgBody(clearShowcase);
+    expect(clearShowcase.status).toBe(200);
+    expect(clearShowcaseSvg).toContain('#F7F7F7');
+    expect(clearShowcaseSvg).toContain('[QS. Al-Anfal: 30]');
+    expect(clearShowcaseSvg).not.toContain('✦  Anxious');
+
+    const inkShowcase = await request(app).get(
+      '/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false',
+    );
+    const inkShowcaseSvg = getSvgBody(inkShowcase);
+    expect(inkShowcase.status).toBe(200);
+    expect(inkShowcaseSvg).toContain('#121417');
+    expect(inkShowcaseSvg).toContain('[QS. At-Takasur: 1]');
+
+    const paperShowcase = await request(app).get(
+      '/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
+    );
+    const paperShowcaseSvg = getSvgBody(paperShowcase);
+    expect(paperShowcase.status).toBe(200);
+    expect(paperShowcaseSvg).toContain('filter="url(#paper-grain)"');
+    expect(paperShowcaseSvg).toContain('[QS. Fatir: 2]');
+    expect(paperShowcaseSvg).toContain('rahmat');
   });
 
   it('returns 404 JSON error with no-store for unknown quote ID or impossible random filter combo', async () => {
@@ -130,7 +180,7 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
 
   it('returns 422 JSON validation error with no-store for invalid card options or impossible date', async () => {
     const badOptions = await request(app).get(
-      '/api/v1/quotes/daily/card.svg?theme=neon&lang=fr&reflection=maybe&arabic=yes&mood=invalid&date=2026-02-30',
+      '/api/v1/quotes/daily/card.svg?theme=neon&lang=fr&reflection=maybe&arabic=yes&badge=nope&mood=invalid&date=2026-02-30',
     );
 
     expect(badOptions.status).toBe(422);
@@ -141,6 +191,7 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     expect(badOptions.body.error.details.lang).toBeDefined();
     expect(badOptions.body.error.details.reflection).toBeDefined();
     expect(badOptions.body.error.details.arabic).toBeDefined();
+    expect(badOptions.body.error.details.badge).toBeDefined();
     expect(badOptions.body.error.details.mood).toBeDefined();
     expect(badOptions.body.error.details.date).toBeDefined();
   });
