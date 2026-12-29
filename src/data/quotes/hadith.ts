@@ -1197,4 +1197,99 @@ export const HADITH_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 'h-038',
+    type: 'hadith',
+    moods: ['anxious', 'confused', 'heartbroken'],
+    arabic: 'كَتَبَ اللَّهُ مَقَادِيرَ الْخَلَائِقِ قَبْلَ أَنْ يَخْلُقَ السَّمَاوَاتِ وَالأَرْضَ بِخَمْسِينَ أَلْفَ سَنَةٍ، وَعَرْشُهُ عَلَى الْمَاءِ',
+    transliteration:
+      'Kataballaahu maqaadiiral khalaa’iqi qabla an yakhluqas-samaawaati wal-ardha bikhamsiina alfa sanatin, wa ‘arsyuhu ‘alal maa’.',
+    translation: {
+      id: 'Allah telah menetapkan takdir seluruh makhluk lima puluh ribu tahun sebelum Dia menciptakan langit dan bumi, sementara ‘Arsy-Nya berada di atas air.',
+      en: 'Allah ordained the measures of the creation fifty thousand years before He created the heavens and the earth, while His Throne was upon the water.',
+    },
+    reflection: {
+      id: 'Kisah hidupmu sudah ditulis dengan penuh hikmah jauh sebelum kamu lahir—ikhtiar dengan tenang, lalu percaya penuh pada ketetapan-Nya.',
+      en: 'Your story was written with perfect wisdom long before you arrived—do your part sincerely and trust His decree.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2653b',
+      book: 'Sahih Muslim',
+      chapter: 'The Book of Destiny (Kitab al-Qadar)',
+      number: '2653b',
+      narrator: 'Abdullah bin Amr bin al-Ash',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2653b',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-039',
+    type: 'hadith',
+    moods: ['confused', 'anxious', 'repentant'],
+    arabic: 'يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ، إِنَّ الْقُلُوبَ بَيْنَ أَصْبُعَيْنِ مِنْ أَصَابِعِ اللَّهِ يُقَلِّبُهَا كَيْفَ يَشَاءُ',
+    transliteration:
+      'Yaa muqallibal quluubi tsabbit qalbii ‘alaa diinik; innal quluuba bayna ashbu’ayni min ashaabi’illaahi yuqallibuhaa kayfa yasyaa’.',
+    translation: {
+      id: 'Wahai Dzat yang membolak-balikkan hati, teguhkanlah hatiku di atas agama-Mu. Sesungguhnya hati manusia berada di antara dua jari dari jari-jari Allah, Dia membolak-balikkannya sebagaimana yang Dia kehendaki.',
+      en: 'O Turner of the hearts, make my heart firm upon Your religion. Indeed, the hearts are between two of Allah’s Fingers; He turns them however He wills.',
+    },
+    reflection: {
+      id: 'Saat hati terasa goyah dan bimbang oleh keadaan, pegang doa yang paling sering Nabi ﷺ baca ini agar Allah meneguhkan langkahmu.',
+      en: 'Whenever your heart feels unsettled by changing circumstances, hold fast to this prayer the Prophet ﷺ repeated most for steadiness.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2140',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Al-Qadar',
+      number: '2140',
+      narrator: 'Anas bin Malik',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2140',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-040',
+    type: 'hadith',
+    moods: ['anxious', 'heartbroken', 'confused'],
+    arabic: 'لَا يَرُدُّ الْقَضَاءَ إِلَّا الدُّعَاءُ، وَلَا يَزِيدُ فِي الْعُمُرِ إِلَّا الْبِرُّ',
+    transliteration: 'Laa yaruddul qadhaa’a illad-du’aa’u, wa laa yaziidu fil ‘umri illal birr.',
+    translation: {
+      id: 'Tidak ada yang dapat menolak ketetapan takdir kecuali doa, dan tidak ada yang dapat menambah keberkahan umur kecuali kebaikan.',
+      en: 'Nothing turns back the decree except supplication, and nothing increases lifespan except righteousness.',
+    },
+    reflection: {
+      id: 'Jangan pernah meremehkan kekuatan doa yang tulus—ketika jalan terasa sempit, doa mampu mengubah arah keadaan atas izin Allah.',
+      en: 'Never underestimate a sincere prayer—when circumstances feel locked in, du’a can reshape what lies ahead by Allah’s will.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2139',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Al-Qadar',
+      number: '2139',
+      narrator: 'Salman al-Farisi',
+      authenticity: 'hasan',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2139',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
 ] as const;

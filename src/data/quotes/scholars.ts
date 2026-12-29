@@ -938,4 +938,70 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 's-030',
+    type: 'scholar',
+    moods: ['heartbroken', 'anxious', 'grateful'],
+    arabic: 'مَا بَقِيَ لِي سُرُورٌ إِلَّا فِي مَوَاقِعِ الْقَدَرِ',
+    transliteration: 'Maa baqiya lii suruurun illaa fii mawaaqi’il qadar.',
+    translation: {
+      id: 'Tidak tersisa bagiku kebahagiaan melainkan pada tempat-tempat terjadinya ketetapan takdir Allah.',
+      en: 'No joy remains for me except wherever the decree of Allah falls.',
+    },
+    reflection: {
+      id: 'Kedamaian terdalam hadir ketika hati belajar rida—bukan karena semua berjalan sesuai mau kita, melainkan karena kita percaya pada pilihan Allah.',
+      en: 'Deepest peace arrives when the heart learns contentment—not because everything goes our way, but because we trust Allah’s choice.',
+    },
+    source: {
+      reference: "Umar bin Abdul Aziz — Ihya' Ulum al-Din & Hilyat al-Awliya'",
+      book: "Ihya' Ulum al-Din",
+      chapter: 'Kitab al-Mahabbah wal-Rida',
+      number: null,
+      narrator: 'Umar bin Abdul Aziz',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%85%D8%A7+%D8%A8%D9%82%D9%8A+%D9%84%D9%8A+%D8%B3%D8%B1%D9%88%D8%B1+%D8%A5%D9%84%D8%A7+%D9%81%D9%8A+%D9%85%D9%88%D8%A7%D9%82%D8%B9+%D8%A7%D9%84%D9%82%D8%AF%D8%B1',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-031',
+    type: 'scholar',
+    moods: ['anxious', 'heartbroken', 'confused'],
+    arabic:
+      'فَلَوْ كُشِفَ الْغِطَاءُ عَنْ أَلْطَافِهِ وَبِرِّهِ وَصُنْعِهِ لَهُ مِنْ حَيْثُ يَعْلَمُ وَمِنْ حَيْثُ لَا يَعْلَمُ، لَذَابَ قَلْبُهُ حُبًّا لَهُ وَشَوْقًا إِلَيْهِ',
+    transliteration:
+      'Falaw kusyifal ghithaa’u ‘an althaafihi wa birrihi wa shun’ihi lahu min haytsu ya’lamu wa min haytsu laa ya’lamu, ladzaaba qalbuhu hubban lahu wa syawqan ilayh.',
+    translation: {
+      id: 'Seandainya disingkapkan tabir atas kelembutan, kebaikan, dan pengaturan Allah baginya—dari arah yang ia ketahui maupun yang tidak ia ketahui—niscaya hatinya akan meleleh karena cinta dan rindu kepada-Nya.',
+      en: 'If the veil were lifted to reveal Allah’s gentleness, kindness, and careful arrangement for His servant—from ways he knows and ways he does not—his heart would melt with love and longing for Him.',
+    },
+    reflection: {
+      id: 'Banyak kebaikan Allah bekerja diam-diam di balik peristiwa yang belum kita mengerti hari ini; percayalah bahwa Dia sedang merawatmu dengan lembut.',
+      en: 'So much of Allah’s tenderness works quietly behind events we do not yet understand; trust that He is caring for you gently.',
+    },
+    source: {
+      reference: "Ibnul Qayyim al-Jauziyyah — Al-Fawa'id",
+      book: "Al-Fawa'id",
+      chapter: 'Entrusting Affairs to Allah',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%A3%D9%84%D8%B7%D8%A7%D9%81%D9%87+%D9%88%D8%A8%D8%B1%D9%87+%D9%88%D8%B5%D9%86%D8%B9%D9%87',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
 ] as const;

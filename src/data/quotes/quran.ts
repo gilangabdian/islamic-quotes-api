@@ -1439,4 +1439,133 @@ export const QURAN_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 'q-046',
+    type: 'quran',
+    moods: ['anxious', 'heartbroken', 'confused'],
+    arabic: 'وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ',
+    transliteration: 'Wa makarū wa makarallāh(u), wallāhu khairul-mākirīn(a).',
+    translation: {
+      id: 'Mereka (orang-orang kafir) membuat tipu daya dan Allah pun membalas tipu daya (mereka). Allah sebaik-baik pembalas tipu daya.',
+      en: 'And they [i.e., the disbelievers] planned, but Allāh planned. And Allāh is the best of planners.',
+    },
+    reflection: {
+      id: 'Ketika rencanamu terasa runtuh atau orang lain berniat buruk kepadamu, tenangkan hatimu—rencana Allah selalu jauh lebih indah dan tak terkalahkan.',
+      en: 'When your own plans unravel or others plot against you, rest your heart—Allah’s plan is always wiser and beyond defeat.',
+    },
+    source: {
+      reference: "QS. Ali 'Imran: 54",
+      book: 'Al-Quran',
+      chapter: "Ali 'Imran",
+      number: '54',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/3/54',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-047',
+    type: 'quran',
+    moods: ['anxious', 'angry', 'lonely'],
+    arabic:
+      'وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ',
+    transliteration:
+      'Wa iż yamkuru bikal-lażīna kafarū liyuṡbitūka au yaqtulūka au yukhrijūk(a), wa yamkurūna wa yamkurullāh(u), wallāhu khairul-mākirīn(a).',
+    translation: {
+      id: '(Ingatlah) ketika orang-orang yang kufur merencanakan tipu daya terhadapmu (Nabi Muhammad) untuk menahan, membunuh, atau mengusirmu. Mereka membuat tipu daya dan Allah membalas tipu daya itu. Allah adalah sebaik-baik pembalas tipu daya.',
+      en: 'And [remember, O Muḥammad], when those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allāh plans. And Allāh is the best of planners.',
+    },
+    reflection: {
+      id: 'Sebesar apa pun upaya manusia untuk menjatuhkan atau menyudutkanmu, tidak ada yang mampu mengalahkan penjagaan dan pengaturan Allah.',
+      en: 'No matter how fiercely people try to corner or undermine you, no scheme can ever outsmart Allah’s protection and plan.',
+    },
+    source: {
+      reference: 'QS. Al-Anfal: 30',
+      book: 'Al-Quran',
+      chapter: 'Al-Anfal',
+      number: '30',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/8/30',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-048',
+    type: 'quran',
+    moods: ['anxious', 'confused', 'grateful'],
+    arabic:
+      'مَّا يَفْتَحِ ٱللَّهُ لِلنَّاسِ مِن رَّحْمَةٍ فَلَا مُمْسِكَ لَهَا ۖ وَمَا يُمْسِكْ فَلَا مُرْسِلَ لَهُۥ مِنۢ بَعْدِهِۦ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ',
+    transliteration:
+      'Mā yaftaḥillāhu lin-nāsi mir raḥmatin falā mumsika lahā, wa mā yumsik falā mursila lahū mim ba‘dih(ī), wa huwal-‘azīzul-ḥakīm(u).',
+    translation: {
+      id: 'Apa saja yang Allah anugerahkan kepada manusia berupa rahmat, tidak ada yang dapat menahannya. (Demikian pula) apa saja yang ditahan-Nya, tidak ada yang sanggup untuk melepaskannya. Dialah Yang Maha Perkasa lagi Maha Bijaksana.',
+      en: 'Whatever Allāh grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter. And He is the Exalted in Might, the Wise.',
+    },
+    reflection: {
+      id: 'Apa yang Allah bukakan sebagai rahmat dan rezeki untukmu takkan sanggup dihalangi siapa pun—dan apa yang Dia tahan pasti menyimpan hikmah terbaik.',
+      en: 'Whatever mercy Allah opens for you, no one on earth can block—and whatever He holds back carries His perfect wisdom.',
+    },
+    source: {
+      reference: 'QS. Fatir: 2',
+      book: 'Al-Quran',
+      chapter: 'Fatir',
+      number: '2',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/35/2',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-049',
+    type: 'quran',
+    moods: ['heartbroken', 'anxious', 'confused'],
+    arabic: 'مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ ۚ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ',
+    transliteration:
+      "Mā aṣāba mim muṣībatin illā bi'iżnillāh(i), wa may yu'mim billāhi yahdi qalbah(ū), wallāhu bikulli syai'in ‘alīm(un).",
+    translation: {
+      id: 'Tidak ada suatu musibah pun yang menimpa (seseorang), kecuali dengan izin Allah. Siapa yang beriman kepada Allah, niscaya Dia akan memberi petunjuk kepada hatinya. Allah Maha Mengetahui segala sesuatu.',
+      en: 'No disaster strikes except by permission of Allāh. And whoever believes in Allāh - He will guide his heart. And Allāh is Knowing of all things.',
+    },
+    reflection: {
+      id: 'Tidak ada kejadian yang kebetulan di hidupmu; saat kamu menerimanya dengan iman, Allah langsung menguatkan dan menenangkan hatimu.',
+      en: 'Nothing that touches your life happens by accident; when you meet trials with faith, Allah Himself steadies and guides your heart.',
+    },
+    source: {
+      reference: 'QS. At-Tagabun: 11',
+      book: 'Al-Quran',
+      chapter: 'At-Tagabun',
+      number: '11',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/64/11',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
 ] as const;
