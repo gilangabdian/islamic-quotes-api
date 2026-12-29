@@ -7,10 +7,11 @@ export interface RenderQuoteCardOptions {
   lang: CardLang;
   reflection: boolean;
   arabic: boolean;
+  badge?: boolean;
   mood?: MoodSlug;
 }
 
-type CardVariant = 'lofi' | 'modern';
+type CardVariant = 'lofi' | 'modern' | 'minimal';
 
 interface CardPalette {
   variant: CardVariant;
@@ -168,6 +169,72 @@ const PALETTES: Record<CardTheme, CardPalette> = {
     hillFrontStart: '#dcebe3',
     hillFrontEnd: '#f4faf7',
   },
+  clear: {
+    variant: 'minimal',
+    bgStart: '#F7F7F7',
+    bgEnd: '#F7F7F7',
+    border: '#EAEAEA',
+    innerBorder: '#EAEAEA',
+    accent: '#1E2022',
+    badgeBg: 'transparent',
+    badgeText: '#686D73',
+    arabicText: '#1A1C1E',
+    quoteText: '#1E2022',
+    reflectionText: '#5C6166',
+    divider: '#E2E4E7',
+    footerRef: '#2B2E31',
+    footerMeta: '#8B9096',
+    ornament: '#1E2022',
+    ornamentSoft: '#EAEAEA',
+    hillBackStart: '#F7F7F7',
+    hillBackEnd: '#F7F7F7',
+    hillFrontStart: '#F7F7F7',
+    hillFrontEnd: '#F7F7F7',
+  },
+  ink: {
+    variant: 'minimal',
+    bgStart: '#121417',
+    bgEnd: '#121417',
+    border: '#242830',
+    innerBorder: '#242830',
+    accent: '#ECEFF1',
+    badgeBg: 'transparent',
+    badgeText: '#9AA3AE',
+    arabicText: '#F4F6F8',
+    quoteText: '#ECEFF1',
+    reflectionText: '#A8B1BC',
+    divider: '#2B303A',
+    footerRef: '#D0D6DD',
+    footerMeta: '#747D88',
+    ornament: '#ECEFF1',
+    ornamentSoft: '#242830',
+    hillBackStart: '#121417',
+    hillBackEnd: '#121417',
+    hillFrontStart: '#121417',
+    hillFrontEnd: '#121417',
+  },
+  paper: {
+    variant: 'minimal',
+    bgStart: '#F6F1E8',
+    bgEnd: '#F2ECE1',
+    border: '#E3DACB',
+    innerBorder: '#E3DACB',
+    accent: '#25211C',
+    badgeBg: 'transparent',
+    badgeText: '#756A5D',
+    arabicText: '#211D18',
+    quoteText: '#25211C',
+    reflectionText: '#5E554B',
+    divider: '#DDD3C2',
+    footerRef: '#3B342C',
+    footerMeta: '#8A7F72',
+    ornament: '#25211C',
+    ornamentSoft: '#E3DACB',
+    hillBackStart: '#F6F1E8',
+    hillBackEnd: '#F2ECE1',
+    hillFrontStart: '#F6F1E8',
+    hillFrontEnd: '#F2ECE1',
+  },
 };
 
 const MOOD_BY_SLUG = new Map<MoodSlug, Mood>(MOODS.map((mood) => [mood.slug, mood]));
@@ -179,6 +246,7 @@ const LOFI_WIDTH = 760;
 const LOFI_CENTER_X = LOFI_WIDTH / 2;
 const MODERN_WIDTH = 680;
 const MODERN_CENTER_X = MODERN_WIDTH / 2;
+const MINIMAL_WIDTH = 720;
 
 const SANS_FONT =
   "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
@@ -439,11 +507,12 @@ ${layeredHills}
  */
 function renderIsolatedArabicLines(
   arabicLines: string[],
-  centerX: number,
+  anchorX: number,
   startY: number,
   lineHeight: number,
   fontSize: number,
   color: string,
+  textAnchor: 'middle' | 'end' = 'middle',
 ): string {
   if (arabicLines.length === 0) {
     return '';
@@ -452,7 +521,7 @@ function renderIsolatedArabicLines(
   return `${arabicLines
     .map(
       (line, idx) =>
-        `  <text x="${centerX}" y="${startY + idx * lineHeight}" text-anchor="middle" direction="rtl" unicode-bidi="isolate" fill="${color}" font-family="${ARABIC_FONT}" font-size="${fontSize}" font-weight="500">${escapeXml(line)}</text>`,
+        `  <text x="${anchorX}" y="${startY + idx * lineHeight}" text-anchor="${textAnchor}" direction="rtl" unicode-bidi="isolate" fill="${color}" font-family="${ARABIC_FONT}" font-size="${fontSize}" font-weight="500">${escapeXml(line)}</text>`,
     )
     .join('\n')}\n`;
 }
@@ -462,7 +531,8 @@ function renderLofiCard(
   options: RenderQuoteCardOptions,
   palette: CardPalette,
 ): string {
-  const moodLabel = resolveMoodLabel(quote, options.lang, options.mood);
+  const showBadge = options.badge ?? true;
+  const moodLabel = showBadge ? resolveMoodLabel(quote, options.lang, options.mood) : '';
   const moodPillText = moodLabel.length > 0 ? `✦  ${moodLabel}` : '';
   const sourceReference = formatSourceReference(quote, options.lang);
 
@@ -605,7 +675,8 @@ function renderModernCard(
   palette: CardPalette,
 ): string {
   const paddingX = 36;
-  const moodLabel = resolveMoodLabel(quote, options.lang, options.mood);
+  const showBadge = options.badge ?? true;
+  const moodLabel = showBadge ? resolveMoodLabel(quote, options.lang, options.mood) : '';
   const moodPillText = moodLabel.length > 0 ? `✦  ${moodLabel}` : '';
   const sourceReference = formatSourceReference(quote, options.lang);
 
@@ -717,10 +788,135 @@ ${dividerBlock}${reflectionBlock}
 </svg>`;
 }
 
+function renderMinimalCard(
+  quote: Quote,
+  options: RenderQuoteCardOptions,
+  palette: CardPalette,
+): string {
+  const paddingX = 80;
+  const showBadge = options.badge ?? false;
+  const moodLabel = showBadge ? resolveMoodLabel(quote, options.lang, options.mood) : '';
+  const moodEyebrowText = moodLabel.length > 0 ? `✦  ${moodLabel}` : '';
+  const sourceReference = `[${formatSourceReference(quote, options.lang)}]`;
+
+  const arabicLines = options.arabic && quote.arabic ? wrapArabicText(quote.arabic, 34) : [];
+  const mainTranslation = quote.translation[options.lang];
+  const quoteLines = wrapText(mainTranslation, 52);
+
+  const reflectionSource =
+    options.lang === 'en' ? (quote.reflection.en ?? quote.reflection.id) : quote.reflection.id;
+  const reflectionLines = options.reflection ? wrapText(reflectionSource, 66) : [];
+
+  const eyebrowY = 52;
+  let cursorY = moodEyebrowText.length > 0 ? eyebrowY + 34 : 68;
+
+  const arabicStartY = cursorY + 20;
+  const arabicLineHeight = 40;
+  if (arabicLines.length > 0) {
+    cursorY += arabicLines.length * arabicLineHeight + 24;
+  }
+
+  const quoteStartY = cursorY + 18;
+  const quoteLineHeight = 32;
+  cursorY += quoteLines.length * quoteLineHeight + 20;
+
+  const refLineY = cursorY + 14;
+  cursorY += 28;
+
+  let reflectionStartY = 0;
+  const reflectionLineHeight = 22;
+  if (reflectionLines.length > 0) {
+    reflectionStartY = cursorY + 18;
+    cursorY += reflectionLines.length * reflectionLineHeight + 24;
+  }
+
+  const footerMetaY = Math.max(cursorY + 34, 240);
+  const cardHeight = footerMetaY + 36;
+
+  const titleText = escapeXml(`${quote.source.reference} — Islamic Quotes API`);
+  const descText = escapeXml(mainTranslation);
+
+  const hasPaperGrain = options.theme === 'paper';
+
+  const defsBlock = hasPaperGrain
+    ? `  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${palette.bgStart}" />
+      <stop offset="100%" stop-color="${palette.bgEnd}" />
+    </linearGradient>
+    <filter id="paper-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25 0 0 0 0 0.22 0 0 0 0 0.18 0 0 0 0.048 0" in="noise" />
+    </filter>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="${MINIMAL_WIDTH - 1}" height="${cardHeight - 1}" rx="16" />
+    </clipPath>
+  </defs>`
+    : '';
+
+  const bgFill = hasPaperGrain ? 'url(#card-bg)' : palette.bgStart;
+
+  const moodEyebrowBlock =
+    moodEyebrowText.length > 0
+      ? `  <text x="${paddingX}" y="${eyebrowY}" fill="${palette.badgeText}" font-family="${SANS_FONT}" font-size="11.5" font-weight="600" letter-spacing="0.9">${escapeXml(moodEyebrowText)}</text>\n`
+      : '';
+
+  // In SVG RTL, text-anchor="end" anchors the physical LEFT edge at x=paddingX,
+  // aligning Arabic lines cleanly with the left-aligned italic serif quote below.
+  const arabicBlock = renderIsolatedArabicLines(
+    arabicLines,
+    paddingX,
+    arabicStartY,
+    arabicLineHeight,
+    24,
+    palette.arabicText,
+    'end',
+  );
+
+  const quoteBlock = `  <text x="${paddingX}" y="${quoteStartY}" fill="${palette.quoteText}" font-family="${SERIF_FONT}" font-size="20" font-style="italic" font-weight="400">
+${quoteLines
+  .map(
+    (line, idx) =>
+      `    <tspan x="${paddingX}" dy="${idx === 0 ? 0 : quoteLineHeight}">${escapeXml(line)}</tspan>`,
+  )
+  .join('\n')}
+  </text>`;
+
+  const reflectionBlock =
+    reflectionLines.length > 0
+      ? `\n  <text x="${paddingX}" y="${reflectionStartY}" fill="${palette.reflectionText}" font-family="${SANS_FONT}" font-size="13.5">
+${reflectionLines
+  .map(
+    (line, idx) =>
+      `    <tspan x="${paddingX}" dy="${idx === 0 ? 0 : reflectionLineHeight}">${escapeXml(line)}</tspan>`,
+  )
+  .join('\n')}
+  </text>`
+      : '';
+
+  const grainOverlay = hasPaperGrain
+    ? `\n  <rect width="${MINIMAL_WIDTH}" height="${cardHeight}" rx="16" fill="transparent" filter="url(#paper-grain)" clip-path="url(#card-clip)" pointer-events="none" />`
+    : '';
+
+  const defsSection = defsBlock.length > 0 ? `\n${defsBlock}` : '';
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${MINIMAL_WIDTH}" height="${cardHeight}" viewBox="0 0 ${MINIMAL_WIDTH} ${cardHeight}" fill="none" role="img" aria-label="${titleText}">
+  <title>${titleText}</title>
+  <desc>${descText}</desc>${defsSection}
+  <rect x="0.5" y="0.5" width="${MINIMAL_WIDTH - 1}" height="${cardHeight - 1}" rx="16" fill="${bgFill}" stroke="${palette.border}" stroke-width="1" />
+${moodEyebrowBlock}${arabicBlock}${quoteBlock}
+  <text x="${paddingX}" y="${refLineY}" fill="${palette.footerRef}" font-family="${SERIF_FONT}" font-size="17" font-style="italic" font-weight="400">${escapeXml(sourceReference)}</text>${reflectionBlock}
+  <text x="${paddingX}" y="${footerMetaY}" fill="${palette.footerMeta}" font-family="${SANS_FONT}" font-size="11" letter-spacing="0.8">islamic quotes api</text>${grainOverlay}
+</svg>`;
+}
+
 export function renderQuoteCardSvg(quote: Quote, options: RenderQuoteCardOptions): string {
   const palette = PALETTES[options.theme];
   if (palette.variant === 'lofi') {
     return renderLofiCard(quote, options, palette);
+  }
+  if (palette.variant === 'minimal') {
+    return renderMinimalCard(quote, options, palette);
   }
   return renderModernCard(quote, options, palette);
 }

@@ -58,6 +58,7 @@ export function createQuoteController(service: QuoteService = quoteService): Quo
         lang: query.lang,
         reflection: query.reflection,
         arabic: query.arabic,
+        badge: query.badge,
         mood: query.mood,
       });
       sendSvgCard(res, svg);
@@ -80,6 +81,7 @@ export function createQuoteController(service: QuoteService = quoteService): Quo
         lang: query.lang,
         reflection: query.reflection,
         arabic: query.arabic,
+        badge: query.badge,
         mood: query.mood,
       });
       sendSvgCard(res, svg);
@@ -93,6 +95,7 @@ export function createQuoteController(service: QuoteService = quoteService): Quo
         lang: query.lang,
         reflection: query.reflection,
         arabic: query.arabic,
+        badge: query.badge,
       });
       sendSvgCard(res, svg);
     },

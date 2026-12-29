@@ -4,7 +4,17 @@ import { MOOD_SLUGS, MoodSlugSchema } from '../moods/mood.schema.js';
 
 export const QUOTE_TYPES = ['quran', 'hadith', 'scholar'] as const;
 export const AUTHENTICITY_LEVELS = ['quran', 'sahih', 'hasan', 'scholar_verified'] as const;
-export const CARD_THEMES = ['cream', 'matcha', 'twilight', 'emerald', 'dark', 'light'] as const;
+export const CARD_THEMES = [
+  'cream',
+  'matcha',
+  'twilight',
+  'emerald',
+  'dark',
+  'light',
+  'clear',
+  'ink',
+  'paper',
+] as const;
 export const CARD_LANGS = ['en', 'id'] as const;
 
 export const QuoteTypeSchema = z.enum(QUOTE_TYPES).openapi({
@@ -193,7 +203,7 @@ export const QuoteIdParamSchema = z.object({
 
 export const CardThemeSchema = z.enum(CARD_THEMES).openapi({
   description:
-    'Visual theme for the SVG quote card (default: cream; Cozy Lo-Fi: cream, matcha, twilight; Modern Clean: emerald, dark, light)',
+    'Visual theme for the SVG quote card (default: cream; Cozy Lo-Fi: cream, matcha, twilight; Modern Clean: emerald, dark, light; Minimalist Editorial: clear, ink, paper)',
 });
 
 export const CardLangSchema = z.enum(CARD_LANGS).openapi({
@@ -222,6 +232,15 @@ export const QuoteCardQuerySchema = z.object({
     false,
     'Include the original Arabic script above the translation (true or false, default: false)',
   ),
+  badge: z
+    .enum(['true', 'false'])
+    .optional()
+    .transform((value): boolean | undefined => (value === undefined ? undefined : value === 'true'))
+    .openapi({
+      type: 'boolean',
+      description:
+        'Show or hide the mood badge on the SVG card (true or false; defaults to true on cozy/modern themes and false on minimalist themes clear, ink, paper)',
+    }),
 });
 
 export const DailyQuoteCardQuerySchema = DailyQuoteQuerySchema.extend(QuoteCardQuerySchema.shape);
