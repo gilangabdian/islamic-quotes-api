@@ -45,7 +45,7 @@ export const MoodSchema = z
   .openapi('Mood');
 
 export const MoodWithCountSchema = MoodSchema.extend({
-  quote_count: z.number().int().min(0).openapi({ example: 42 }),
+  quote_count: z.number().int().min(0).openapi({ example: 51 }),
 }).openapi('MoodWithCount');
 
 export const MoodSlugParamSchema = z.object({

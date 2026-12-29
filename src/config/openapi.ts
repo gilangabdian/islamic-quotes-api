@@ -57,7 +57,19 @@ A preview of the card themes you can use.
 
 **\`light\`**
 
-[![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)`;
+[![Theme: light — Ibnu 'Atha'illah (Al-Hikam #83)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)](/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false)
+
+**\`clear\`**
+
+[![Theme: clear — QS. Al-Anfal: 30](/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false)](/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false)
+
+**\`ink\`**
+
+[![Theme: ink — QS. At-Takasur: 1](/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false)](/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false)
+
+**\`paper\`**
+
+[![Theme: paper — QS. Fatir: 2](/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true)](/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true)`;
 
 export function generateOpenApiDocument(): OpenApiDocument {
   const registry = new OpenAPIRegistry();

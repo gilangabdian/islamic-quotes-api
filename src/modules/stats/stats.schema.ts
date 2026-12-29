@@ -7,7 +7,7 @@ const countSchema = z.number().int().min(0);
 export const StatsDataSchema = z
   .object({
     dataset_version: z.string().openapi({ example: '1.0.0' }),
-    total_quotes: countSchema.openapi({ example: 111 }),
+    total_quotes: countSchema.openapi({ example: 120 }),
     total_moods: countSchema.openapi({ example: 10 }),
     by_type: z
       .object({
@@ -15,7 +15,7 @@ export const StatsDataSchema = z
         [QUOTE_TYPES[1]]: countSchema,
         [QUOTE_TYPES[2]]: countSchema,
       })
-      .openapi({ example: { quran: 45, hadith: 37, scholar: 29 } }),
+      .openapi({ example: { quran: 49, hadith: 40, scholar: 31 } }),
     by_authenticity: z
       .object({
         [AUTHENTICITY_LEVELS[0]]: countSchema,
@@ -23,7 +23,7 @@ export const StatsDataSchema = z
         [AUTHENTICITY_LEVELS[2]]: countSchema,
         [AUTHENTICITY_LEVELS[3]]: countSchema,
       })
-      .openapi({ example: { quran: 45, sahih: 34, hasan: 3, scholar_verified: 29 } }),
+      .openapi({ example: { quran: 49, sahih: 36, hasan: 4, scholar_verified: 31 } }),
     by_mood: z
       .object({
         [MOOD_SLUGS[0]]: countSchema,
@@ -39,15 +39,15 @@ export const StatsDataSchema = z
       })
       .openapi({
         example: {
-          anxious: 42,
-          heartbroken: 34,
+          anxious: 51,
+          heartbroken: 40,
           unmotivated: 29,
-          grateful: 22,
-          repentant: 36,
+          grateful: 24,
+          repentant: 37,
           tired: 25,
-          angry: 13,
-          lonely: 13,
-          confused: 12,
+          angry: 14,
+          lonely: 14,
+          confused: 19,
           distracted: 16,
         },
       }),

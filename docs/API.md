@@ -29,20 +29,21 @@ Quick reference for the **Islamic Quotes API (v1)**. For interactive request tes
 
 ## Query Parameters
 
-| Parameter      | Endpoints                                          | Values / Format                                                                                                        |
-| -------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `mood`         | `/quotes`, `/quotes/random`, `/quotes/daily`       | `anxious`, `heartbroken`, `unmotivated`, `grateful`, `repentant`, `tired`, `angry`, `lonely`, `confused`, `distracted` |
-| `type`         | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `hadith`, `scholar`                                                                                           |
-| `authenticity` | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `sahih`, `hasan`, `scholar_verified`                                                                          |
-| `q`            | `/quotes`, `/moods/:slug/quotes`                   | Case-insensitive keyword search (max 100 chars)                                                                        |
-| `page`         | `/quotes`, `/moods/:slug/quotes`                   | Page number, `>= 1` (default `1`)                                                                                      |
-| `limit`        | `/quotes`, `/moods/:slug/quotes`                   | Items per page, `1..50` (default `10`)                                                                                 |
-| `exclude`      | `/quotes/random`                                   | Comma-separated quote IDs to avoid repeats (e.g., `q-001,h-002`)                                                       |
-| `date`         | `/quotes/daily`, `/quotes/daily/card.svg`          | Valid calendar UTC date in `YYYY-MM-DD` format (defaults to today UTC)                                                 |
-| `theme`        | `/quotes/*/card.svg`                               | Cozy Lo-Fi: `cream` (default), `matcha`, `twilight` · Modern: `emerald`, `dark`, `light`                               |
-| `lang`         | `/quotes/*/card.svg`                               | `en` (default), `id`                                                                                                   |
-| `reflection`   | `/quotes/*/card.svg`                               | `true` (default) or `false` — show/hide the short reflection block                                                     |
-| `arabic`       | `/quotes/*/card.svg`                               | `false` (default) or `true` — show/hide original Arabic script                                                         |
+| Parameter      | Endpoints                                          | Values / Format                                                                                                                  |
+| -------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `mood`         | `/quotes`, `/quotes/random`, `/quotes/daily`       | `anxious`, `heartbroken`, `unmotivated`, `grateful`, `repentant`, `tired`, `angry`, `lonely`, `confused`, `distracted`           |
+| `type`         | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `hadith`, `scholar`                                                                                                     |
+| `authenticity` | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `sahih`, `hasan`, `scholar_verified`                                                                                    |
+| `q`            | `/quotes`, `/moods/:slug/quotes`                   | Case-insensitive keyword search (max 100 chars)                                                                                  |
+| `page`         | `/quotes`, `/moods/:slug/quotes`                   | Page number, `>= 1` (default `1`)                                                                                                |
+| `limit`        | `/quotes`, `/moods/:slug/quotes`                   | Items per page, `1..50` (default `10`)                                                                                           |
+| `exclude`      | `/quotes/random`                                   | Comma-separated quote IDs to avoid repeats (e.g., `q-001,h-002`)                                                                 |
+| `date`         | `/quotes/daily`, `/quotes/daily/card.svg`          | Valid calendar UTC date in `YYYY-MM-DD` format (defaults to today UTC)                                                           |
+| `theme`        | `/quotes/*/card.svg`                               | Cozy Lo-Fi: `cream` (default), `matcha`, `twilight` · Modern: `emerald`, `dark`, `light` · Minimalist: `clear`, `ink`, `paper`   |
+| `lang`         | `/quotes/*/card.svg`                               | `en` (default), `id`                                                                                                             |
+| `reflection`   | `/quotes/*/card.svg`                               | `true` (default) or `false` — show/hide the short reflection block                                                               |
+| `arabic`       | `/quotes/*/card.svg`                               | `false` (default) or `true` — show/hide original Arabic script                                                                   |
+| `badge`        | `/quotes/*/card.svg`                               | `true` or `false` — show/hide mood badge (defaults to `true` on cozy/modern themes, `false` on minimalist `clear`/`ink`/`paper`) |
 
 ## Quick Examples
 
@@ -97,10 +98,10 @@ curl "https://islamic-quote-api.vercel.app/api/v1/quotes/random?mood=anxious&exc
 ![Daily Islamic Quote](https://islamic-quote-api.vercel.app/api/v1/quotes/daily/card.svg?theme=cream&lang=en)
 ```
 
-You can customize the style (**Cozy Lo-Fi**: `cream`, `matcha`, `twilight`; **Modern**: `emerald`, `dark`, `light`), language (`en`, `id`), mood, reflection visibility, or optional Arabic script:
+You can customize the style (**Cozy Lo-Fi**: `cream`, `matcha`, `twilight`; **Modern**: `emerald`, `dark`, `light`; **Minimalist**: `clear`, `ink`, `paper`), language (`en`, `id`), mood, reflection visibility, mood badge (`badge=true|false`), or optional Arabic script:
 
 ```bash
-curl "https://islamic-quote-api.vercel.app/api/v1/quotes/q-001/card.svg?theme=matcha&lang=id&arabic=true"
+curl "https://islamic-quote-api.vercel.app/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false"
 ```
 
 ### Validation Error Example (`422 Unprocessable Entity`)
