@@ -8,13 +8,13 @@ Besides that, we also hope to help keep the digital space healthy by continuing 
 
 ## Features
 
-- 🎭 **Mood-First Filter** — Find quotes by emotion (anxious, grateful, tired, etc.).
-- ✅ **Verified Sources** — Clear Qur'an, Hadith (Sahih/Hasan), and scholar references.
-- 🌐 **Bilingual (ID & EN)** — Translations paired with short reflections.
-- 📅 **Daily & Smart Random** — Consistent Quote of the Day and non-repeating random picks.
-- 🖼️ **SVG Quote Cards** — Embeddable `card.svg` widgets ready.
-- 📦 **Consistent JSON** — Standardized response and error structure.
-- 📖 **Interactive Docs** — Auto-generated OpenAPI 3.1 with Scalar UI.
+- 🎭 **Mood-First Filter** - Find quotes by emotion (anxious, grateful, tired, etc.).
+- ✅ **Verified Sources** - Clear Qur'an, Hadith (Sahih/Hasan), and scholar references.
+- 🌐 **Bilingual (ID & EN)** - Translations paired with short reflections.
+- 📅 **Daily & Smart Random** - Consistent Quote of the Day and non-repeating random picks.
+- 🖼️ **SVG Quote Cards** - Embeddable `card.svg` widgets ready.
+- 📦 **Consistent JSON** - Standardized response and error structure.
+- 📖 **Interactive Docs** - Auto-generated OpenAPI 3.1 with Scalar UI.
 
 ## Documentation
 
