@@ -42,6 +42,7 @@ export function createStatsService(
         lonely: 0,
         confused: 0,
         distracted: 0,
+        empty: 0,
       };
 
       for (const quote of quotes) {

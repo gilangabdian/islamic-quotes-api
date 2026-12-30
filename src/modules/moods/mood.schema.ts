@@ -11,6 +11,7 @@ export const MOOD_SLUGS = [
   'lonely',
   'confused',
   'distracted',
+  'empty',
 ] as const;
 
 export const MoodSlugSchema = z.enum(MOOD_SLUGS).openapi({
@@ -45,7 +46,7 @@ export const MoodSchema = z
   .openapi('Mood');
 
 export const MoodWithCountSchema = MoodSchema.extend({
-  quote_count: z.number().int().min(0).openapi({ example: 51 }),
+  quote_count: z.number().int().min(0).openapi({ example: 54 }),
 }).openapi('MoodWithCount');
 
 export const MoodSlugParamSchema = z.object({

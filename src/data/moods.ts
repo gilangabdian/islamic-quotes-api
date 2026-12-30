@@ -111,4 +111,15 @@ export const MOODS: readonly Mood[] = [
       en: 'When caught up in worldly distractions, chasing excess, or needing a humbling reminder of accountability.',
     },
   },
+  {
+    slug: 'empty',
+    label: {
+      id: 'Hampa',
+      en: 'Empty',
+    },
+    description: {
+      id: 'Saat hati terasa kosong, mati rasa, mempertanyakan makna hidup, atau merasa tidak cukup layak untuk bahagia.',
+      en: 'When feeling hollow, numb, questioning your purpose, or struggling to believe you are worthy of peace and joy.',
+    },
+  },
 ] as const;
