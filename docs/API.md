@@ -31,7 +31,7 @@ Quick reference for the **Islamic Quotes API (v1)**. For interactive request tes
 
 | Parameter      | Endpoints                                          | Values / Format                                                                                                                  |
 | -------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| `mood`         | `/quotes`, `/quotes/random`, `/quotes/daily`       | `anxious`, `heartbroken`, `unmotivated`, `grateful`, `repentant`, `tired`, `angry`, `lonely`, `confused`, `distracted`           |
+| `mood`         | `/quotes`, `/quotes/random`, `/quotes/daily`       | `anxious`, `heartbroken`, `unmotivated`, `grateful`, `repentant`, `tired`, `angry`, `lonely`, `confused`, `distracted`, `empty`  |
 | `type`         | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `hadith`, `scholar`                                                                                                     |
 | `authenticity` | `/quotes`, `/quotes/random`, `/moods/:slug/quotes` | `quran`, `sahih`, `hasan`, `scholar_verified`                                                                                    |
 | `q`            | `/quotes`, `/moods/:slug/quotes`                   | Case-insensitive keyword search (max 100 chars)                                                                                  |
@@ -116,7 +116,7 @@ curl "https://islamic-quote-api.vercel.app/api/v1/quotes?mood=unknown&limit=999"
     "code": "VALIDATION_ERROR",
     "message": "Validation failed. Please review the highlighted fields.",
     "details": {
-      "mood": "Invalid option: expected one of \"anxious\"|\"heartbroken\"|\"unmotivated\"|\"grateful\"|\"repentant\"|\"tired\"|\"angry\"|\"lonely\"|\"confused\"|\"distracted\"",
+      "mood": "Invalid option: expected one of \"anxious\"|\"heartbroken\"|\"unmotivated\"|\"grateful\"|\"repentant\"|\"tired\"|\"angry\"|\"lonely\"|\"confused\"|\"distracted\"|\"empty\"",
       "limit": "Limit must be at most 50"
     }
   }

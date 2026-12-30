@@ -82,7 +82,7 @@ const validationErrorExample = {
         code: 'VALIDATION_ERROR',
         message: 'Validation failed. Please review the highlighted fields.',
         details: {
-          mood: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"|"angry"|"lonely"|"confused"|"distracted"',
+          mood: 'Invalid option: expected one of "anxious"|"heartbroken"|"unmotivated"|"grateful"|"repentant"|"tired"|"angry"|"lonely"|"confused"|"distracted"|"empty"',
         },
       },
     },
