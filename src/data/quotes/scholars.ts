@@ -1070,4 +1070,70 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 's-034',
+    type: 'scholar',
+    moods: ['anxious', 'empty', 'tired'],
+    arabic:
+      'لَا تَرْفَعَنَّ إِلَى غَيْرِهِ حَاجَةً هُوَ مُورِدُهَا عَلَيْكَ، فَكَيْفَ يَرْفَعُ غَيْرُهُ مَا كَانَ هُوَ لَهُ وَاضِعًا؟ مَنْ لَا يَسْتَطِيعُ أَنْ يَرْفَعَ حَاجَةً عَنْ نَفْسِهِ، فَكَيْفَ يَسْتَطِيعُ أَنْ يَكُونَ لَهَا عَنْ غَيْرِهِ رَافِعًا؟',
+    transliteration:
+      'Laa tarfa’anna ilaa ghairihi haajatan huwa muuriduhaa ‘alayk, fakayfa yarfa’u ghairuhu maa kaana huwa lahu waadhi’aa? Man laa yastathii’u an yarfa’a haajatan ‘an nafsih, fakayfa yastathii’u an yakuuna lahaa ‘an ghairihi raafi’aa?',
+    translation: {
+      id: 'Janganlah engkau mengadukan kepada selain Allah suatu kebutuhan yang Dia sendiri menurunkannya kepadamu; bagaimana mungkin selain-Nya dapat mengangkat apa yang telah Dia letakkan? Orang yang bahkan tidak mampu mengangkat kesulitan dari dirinya sendiri, bagaimana mungkin ia mampu mengangkatnya dari orang lain?',
+      en: 'Do not present to anyone other than Him a need that He Himself has brought upon you; how could anyone else remove what He has placed? One who cannot even lift a hardship from himself—how could he ever lift it from another?',
+    },
+    reflection: {
+      id: 'Sesama manusia pada hakikatnya sama-sama lemah (dha’if) dan tak kuasa menolong dirinya sendiri; melepaskan ketergantungan batin pada makhluk akan membuat hatimu jauh lebih merdeka.',
+      en: 'Fellow human beings are just as weak and dependent as we are; releasing emotional dependence on people frees your heart to breathe again.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 39',
+      number: '39',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/21782',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-035',
+    type: 'scholar',
+    moods: ['tired', 'anxious', 'heartbroken'],
+    arabic: 'رِضَا النَّاسِ غَايَةٌ لَا تُدْرَكُ، فَعَلَيْكَ بِمَا يُصْلِحُكَ فَالْزَمْهُ، فَإِنَّهُ لَا سَبِيلَ إِلَى رِضَاهُمْ',
+    transliteration:
+      'Ridhan-naasi ghaayatun laa tudraku, fa’alayka bimaa yushlihuka falzamhu, fa-innahu laa sabiila ilaa ridhaahum.',
+    translation: {
+      id: 'Keridaan semua manusia adalah tujuan yang tidak akan pernah tercapai; maka tekunilah apa yang memperbaiki dirimu, karena sesungguhnya tidak ada jalan untuk membuat semua manusia rida.',
+      en: 'Pleasing all people is a goal that can never be reached; so hold fast to what genuinely betters you, for there is no way to earn everyone’s approval.',
+    },
+    reflection: {
+      id: 'Berhentilah menghabiskan energimu demi menyenangkan semua orang—fokuslah pada kebaikan yang menenangkan hatimu dan diridai Allah.',
+      en: 'Stop draining yourself trying to satisfy every crowd—focus on what heals your soul and earns Allah’s pleasure.',
+    },
+    source: {
+      reference: "Imam al-Syafi'i — Hilyat al-Awliya' (Abu Nu'aim) & Sifat al-Safwah",
+      book: "Hilyat al-Awliya'",
+      chapter: "Biography of Imam al-Syafi'i",
+      number: null,
+      narrator: "Imam Muhammad bin Idris al-Syafi'i",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D8%B1%D8%B6%D8%A7+%D8%A7%D9%84%D9%86%D8%A7%D8%B3+%D8%BA%D8%A7%D9%8A%D8%A9+%D9%84%D8%A7+%D8%AA%D8%AF%D8%B1%D9%83',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
 ] as const;

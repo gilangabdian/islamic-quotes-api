@@ -1421,4 +1421,35 @@ export const HADITH_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 'h-045',
+    type: 'hadith',
+    moods: ['empty', 'heartbroken', 'lonely'],
+    arabic: 'رُبَّ أَشْعَثَ مَدْفُوعٍ بِالْأَبْوَابِ لَوْ أَقْسَمَ عَلَى اللَّهِ لَأَبَرَّهُ',
+    transliteration: 'Rubba asy’atsa madfuu’in bil-abwaabi law aqsama ‘alallaahi la-abarrah.',
+    translation: {
+      id: 'Betapa banyak orang yang rambutnya kusut dan ditolak dari pintu-pintu (diremehkan manusia), namun seandainya ia bersumpah atas nama Allah, pasti Allah mengabulkannya.',
+      en: 'Many a person with disheveled hair, turned away from doors, were he to swear by Allah, Allah would surely fulfill it.',
+    },
+    reflection: {
+      id: 'Diremehkan atau tidak dipandang oleh manusia sama sekali tidak mengurangi derajatmu—sering kali jiwa yang paling sederhana justru paling dekat dan mulia di sisi Allah.',
+      en: 'Being overlooked or dismissed by people never lowers your worth—often the quietest souls are the closest and most honored in Allah’s sight.',
+    },
+    source: {
+      reference: 'HR. Muslim No. 2622',
+      book: 'Sahih Muslim',
+      chapter: 'Virtue, Enjoining Good Manners, and Joining Ties',
+      number: '2622',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/muslim:2622',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
 ] as const;

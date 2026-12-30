@@ -1696,4 +1696,133 @@ export const QURAN_QUOTES: readonly Quote[] = [
       },
     },
   },
+  {
+    id: 'q-054',
+    type: 'quran',
+    moods: ['tired', 'empty', 'anxious'],
+    arabic: 'يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمْ ۚ وَخُلِقَ ٱلْإِنسَـٰنُ ضَعِيفًا',
+    transliteration: 'Yurīdullāhu ay yukhaffifa ‘ankum, wa khuliqal-insānu ḍa‘īfā(n).',
+    translation: {
+      id: 'Allah hendak memberikan keringanan kepadamu dan manusia diciptakan (dalam keadaan) lemah.',
+      en: 'And Allāh wants to lighten for you [your difficulties]; and mankind was created weak.',
+    },
+    reflection: {
+      id: 'Allah paling tahu bahwa manusia diciptakan lemah (dha’if)—jadi jangan keras menyalahkan dirimu sendiri, dan jangan pula terlalu terbebani oleh penilaian sesama manusia yang sama-sama lemah.',
+      en: 'Allah knows best that human beings were created weak—so be gentle with yourself, and stop letting the opinions of equally fragile people crush your spirit.',
+    },
+    source: {
+      reference: "QS. An-Nisa': 28",
+      book: 'Al-Quran',
+      chapter: "An-Nisa'",
+      number: '28',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/4/28',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-055',
+    type: 'quran',
+    moods: ['heartbroken', 'anxious', 'empty'],
+    arabic: 'وَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا ۚ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ',
+    transliteration:
+      'Wa lā yaḥzunka qauluhum, innal-‘izzata lillāhi jamī‘ā(n), huwas-samī‘ul-‘alīm(u).',
+    translation: {
+      id: 'Janganlah engkau (Nabi Muhammad) sedih oleh perkataan mereka. Sesungguhnya kekuasaan itu seluruhnya milik Allah. Dia Maha Mendengar lagi Maha Mengetahui.',
+      en: 'And let not their speech grieve you. Indeed, honor [due to power] belongs to Allāh entirely. He is the Hearing, the Knowing.',
+    },
+    reflection: {
+      id: 'Ucapan manusia sering kali tajam namun tak punya kuasa atas nilaimu—semua kemuliaan milik Allah, dan Dia mendengar setiap luka yang kamu simpan diam-diam.',
+      en: 'People’s words can sting, yet they hold zero authority over your worth—all honor belongs to Allah, and He hears every quiet ache you carry.',
+    },
+    source: {
+      reference: 'QS. Yunus: 65',
+      book: 'Al-Quran',
+      chapter: 'Yunus',
+      number: '65',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/10/65',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-056',
+    type: 'quran',
+    moods: ['anxious', 'heartbroken', 'confused'],
+    arabic:
+      'وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَآدَّ لِفَضْلِهِۦ ۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۚ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ',
+    transliteration:
+      "Wa iy yamsaskallāhu biḍurrin falā kāsyifa lahū illā huw(a), wa iy yuridka bikhairin falā rādda lifaḍlih(ī), yuṣību bihī may yasyā'u min ‘ibādih(ī), wa huwal-gafūrur-raḥīm(u).",
+    translation: {
+      id: 'Jika Allah menimpakan suatu mudarat kepadamu, tidak ada yang dapat menghilangkannya kecuali Dia dan jika Dia menghendaki kebaikan bagimu, tidak ada yang dapat menolak karunia-Nya. Dia memberikannya (kebaikan itu) kepada siapa yang Dia kehendaki di antara hamba-hamba-Nya. Dialah Yang Maha Pengampun lagi Maha Penyayang.',
+      en: 'And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.',
+    },
+    reflection: {
+      id: 'Manusia terlalu lemah untuk menahan kebaikan yang sudah Allah siapkan untukmu; arahkan harapanmu langsung kepada Sang Pemilik karunia.',
+      en: 'People are far too weak to block the goodness Allah has intended for you; aim your hope directly toward the Owner of all bounty.',
+    },
+    source: {
+      reference: 'QS. Yunus: 107',
+      book: 'Al-Quran',
+      chapter: 'Yunus',
+      number: '107',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/10/107',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-057',
+    type: 'quran',
+    moods: ['anxious', 'lonely', 'heartbroken'],
+    arabic:
+      'ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدْ جَمَعُوا۟ لَكُمْ فَٱخْشَوْهُمْ فَزَادَهُمْ إِيمَـٰنًا وَقَالُوا۟ حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ',
+    transliteration:
+      'Al-lażīna qāla lahumun-nāsu innan-nāsa qad jama‘ū lakum fakhsyauhum fa zādahum īmānā(n), wa qālū ḥasbunallāhu wa ni‘mal-wakīl(u).',
+    translation: {
+      id: '(yaitu) mereka yang (ketika ada) orang-orang mengatakan kepadanya, “Sesungguhnya orang-orang (Quraisy) telah mengumpulkan (pasukan) untuk (menyerang) kamu. Oleh karena itu, takutlah kepada mereka,” ternyata (ucapan) itu menambah (kuat) iman mereka dan mereka menjawab, “Cukuplah Allah (menjadi penolong) bagi kami dan Dia sebaik-baik pelindung.”',
+      en: 'Those to whom people [i.e., hypocrites] said, "Indeed, the people have gathered against you, so fear them." But it [merely] increased them in faith, and they said, "Sufficient for us is Allāh, and [He is] the best Disposer of affairs."',
+    },
+    reflection: {
+      id: 'Saat tekanan dari manusia terasa menakutkan, tenangkan hatimu dengan kalimat ini: cukuplah Allah menjadi penolong dan sebaik-baik pelindung bagimu.',
+      en: 'When pressure from people feels intimidating, steady your heart with this anchor: Allah is sufficient for you, and He is the finest Protector.',
+    },
+    source: {
+      reference: "QS. Ali 'Imran: 173",
+      book: 'Al-Quran',
+      chapter: "Ali 'Imran",
+      number: '173',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/3/173',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
 ] as const;
