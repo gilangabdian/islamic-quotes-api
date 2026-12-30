@@ -396,7 +396,7 @@ export const HADITH_QUOTES: readonly Quote[] = [
   {
     id: 'h-013',
     type: 'hadith',
-    moods: ['heartbroken', 'unmotivated'],
+    moods: ['heartbroken', 'unmotivated', 'empty'],
     arabic: 'إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ',
     transliteration:
       'Innallaaha laa yanzhuru ilaa shuwarikum wa amwaalikum, wa laakin yanzhuru ilaa quluubikum wa a’maalikum.',
@@ -1286,6 +1286,135 @@ export const HADITH_QUOTES: readonly Quote[] = [
     verification: {
       status: 'verified',
       reference_url: 'https://sunnah.com/tirmidhi:2139',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-041',
+    type: 'hadith',
+    moods: ['empty', 'heartbroken', 'lonely'],
+    arabic: 'اللَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا',
+    transliteration: 'Allaahu arhamu bi-‘ibaadihi min haadzihi biwaladihaa.',
+    translation: {
+      id: 'Allah lebih penyayang kepada hamba-hamba-Nya daripada wanita (seorang ibu) ini kepada anaknya.',
+      en: 'Allah is more merciful to His servants than this woman (a mother) is to her child.',
+    },
+    reflection: {
+      id: 'Ketika hatimu terasa dingin dan seakan tidak layak dicintai, ingatlah bahwa kasih sayang Allah kepadamu jauh melampaui kasih seorang ibu kepada anaknya.',
+      en: 'When your heart feels numb and unworthy of love, remember that Allah’s tenderness toward you surpasses even a mother’s love for her child.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 5999',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Good Manners and Form (Al-Adab)',
+      number: '5999',
+      narrator: 'Umar bin Al-Khattab',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:5999',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-042',
+    type: 'hadith',
+    moods: ['empty', 'tired', 'anxious'],
+    arabic:
+      'لَنْ يُنَجِّيَ أَحَدًا مِنْكُمْ عَمَلُهُ. قَالُوا: وَلَا أَنْتَ يَا رَسُولَ اللَّهِ؟ قَالَ: وَلَا أَنَا، إِلَّا أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ، سَدِّدُوا وَقَارِبُوا، وَاغْدُوا وَرُوحُوا، وَشَيْءٌ مِنَ الدُّلْجَةِ، وَالْقَصْدَ الْقَصْدَ تَبْلُغُوا',
+    transliteration:
+      'Lan yunajjiya ahadan minkum ‘amaluh. Qaaluu: Wa laa anta yaa Rasuulallaah? Qaala: Wa laa ana illaa an yataghammadanillaahu birahmah, saddiduu wa qaaribuu, waghduu wa ruuhuu, wa syai’un minad-duljah, wal-qasdal-qasda tablughuu.',
+    translation: {
+      id: 'Amal seseorang di antara kalian tidak akan menyelamatkannya. Para sahabat bertanya, "Tidak pula engkau, wahai Rasulullah?" Beliau menjawab, "Tidak pula aku, kecuali bila Allah melimpahkan rahmat-Nya kepadaku. Maka luruskanlah dan dekatkanlah (lakukan kebaikan semampumu), beramallah di waktu pagi, sore, dan sebagian malam; bersikaplah tenang dan seimbang, niscaya kalian akan sampai."',
+      en: 'The deeds of anyone of you will not save you. They asked, "Not even you, O Messenger of Allah?" He replied, "Not even me, unless Allah covers me with His mercy. So aim for what is right and come as close as you can, strive in the morning, the evening, and part of the night; keep a steady, moderate pace and you will reach your goal."',
+    },
+    reflection: {
+      id: 'Kamu tidak harus sempurna untuk layak disayangi dan diselamatkan—Allah merangkulmu dengan rahmat-Nya, maka melangkahlah pelan dan seimbang semampumu.',
+      en: 'You do not have to be perfect to be worthy of grace—Allah carries you with His mercy, so take gentle, sustainable steps at your own pace.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6463',
+      book: 'Sahih al-Bukhari',
+      chapter: 'To Make the Heart Tender (Ar-Riqaq)',
+      number: '6463',
+      narrator: 'Abu Hurairah',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6463',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-043',
+    type: 'hadith',
+    moods: ['anxious', 'empty', 'tired'],
+    arabic:
+      'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ',
+    transliteration:
+      'Allaahumma innii a’uudzu bika minal-hammi wal-hazan, wal-‘ajzi wal-kasal, wal-jubni wal-bukhl, wa dhala’id-dayni wa ghalabatir-rijaal.',
+    translation: {
+      id: 'Ya Allah, sesungguhnya aku berlindung kepada-Mu dari kegelisahan dan kesedihan, dari kelemahan dan kemalasan, dari sifat pengecut dan kikir, serta dari lilitan utang dan tekanan orang lain.',
+      en: 'O Allah, I seek refuge in You from worry and grief, from helplessness and laziness, from cowardice and miserliness, and from the burden of debt and being overpowered by people.',
+    },
+    reflection: {
+      id: 'Bila dada terasa berat oleh kesedihan dan rasa tak berdaya, bacalah doa Nabi ﷺ ini dengan perlahan—mengakui lemah di hadapan Allah adalah bentuk keberanian.',
+      en: 'When your chest feels weighed down by grief and helplessness, whisper this prayer of the Prophet ﷺ slowly—bringing your vulnerability to Allah is real strength.',
+    },
+    source: {
+      reference: 'HR. Bukhari No. 6369',
+      book: 'Sahih al-Bukhari',
+      chapter: 'Invocations (Ad-Da’awat)',
+      number: '6369',
+      narrator: 'Anas bin Malik',
+      authenticity: 'sahih',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/bukhari:6369',
+      translation_source: {
+        id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
+        en: 'Sunnah.com',
+      },
+    },
+  },
+  {
+    id: 'h-044',
+    type: 'hadith',
+    moods: ['empty', 'unmotivated', 'grateful'],
+    arabic: 'قَالَ: يَا رَسُولَ اللَّهِ مَنْ خَيْرُ النَّاسِ؟ قَالَ: مَنْ طَالَ عُمُرُهُ وَحَسُنَ عَمَلُهُ',
+    transliteration:
+      'Qaala: Yaa Rasuulallaah, man khairun-naas? Qaala: Man thaala ‘umruhu wa hasuna ‘amaluh.',
+    translation: {
+      id: 'Seseorang bertanya, "Wahai Rasulullah, siapakah manusia yang paling baik?" Beliau menjawab, "Orang yang panjang umurnya dan baik amalnya."',
+      en: 'A man asked, "O Messenger of Allah, who is the best of people?" He replied, "The one whose life is long and whose deeds are good."',
+    },
+    reflection: {
+      id: 'Setiap hari yang masih Allah beri untukmu adalah kesempatan berharga—sekecil apa pun kebaikan yang kamu lakukan hari ini tetap sangat berarti.',
+      en: 'Every extra day Allah grants you is a quiet gift—even the smallest kindness you offer today still matters deeply.',
+    },
+    source: {
+      reference: 'HR. Tirmidzi No. 2329',
+      book: "Jami' at-Tirmidhi",
+      chapter: 'Chapters on Zuhd',
+      number: '2329',
+      narrator: 'Abdullah bin Busr',
+      authenticity: 'hasan',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://sunnah.com/tirmidhi:2329',
       translation_source: {
         id: 'Curated Indonesian Translation (Verified vs Sunnah.com)',
         en: 'Sunnah.com',

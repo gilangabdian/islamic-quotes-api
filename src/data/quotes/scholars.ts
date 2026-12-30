@@ -678,7 +678,7 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
   {
     id: 's-022',
     type: 'scholar',
-    moods: ['lonely', 'heartbroken', 'anxious'],
+    moods: ['lonely', 'heartbroken', 'anxious', 'empty'],
     arabic: 'فَفِي الْقَلْبِ شَعَثٌ لَا يَلُمُّهُ إِلَّا الإِقْبَالُ عَلَى اللَّهِ، وَفِيهِ وَحْشَةٌ لَا يُزِيلُهَا إِلَّا الأُنْسُ بِهِ فِي خَلْوَتِهِ',
     transliteration:
       'Fafil-qalbi sya’atsun laa yalummuhu illal-iqbaalu ‘alallaah, wa fiihi wahsyatun laa yuziiluhaa illal-unsu bihi fii khalwatihi.',
@@ -998,6 +998,72 @@ export const SCHOLAR_QUOTES: readonly Quote[] = [
       status: 'verified',
       reference_url:
         'https://shamela.ws/search?q=%D8%A3%D9%84%D8%B7%D8%A7%D9%81%D9%87+%D9%88%D8%A8%D8%B1%D9%87+%D9%88%D8%B5%D9%86%D8%B9%D9%87',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-032',
+    type: 'scholar',
+    moods: ['empty', 'repentant', 'heartbroken'],
+    arabic: 'مِنْ عَلَامَةِ الِاعْتِمَادِ عَلَى الْعَمَلِ، نُقْصَانُ الرَّجَاءِ عِنْدَ وُجُودِ الزَّلَلِ',
+    transliteration:
+      'Min ‘alaamatil-i’timaadi ‘alal-‘amali nuqshaanur-rajaa’i ‘inda wujuudiz-zalal.',
+    translation: {
+      id: 'Di antara tanda seseorang bersandar pada amalnya sendiri adalah berkurangnya rasa harap kepada Allah ketika ia terjatuh dalam kekeliruan.',
+      en: 'One of the signs of relying on your own deeds is the loss of hope in Allah whenever you slip into a mistake.',
+    },
+    reflection: {
+      id: 'Harapanmu untuk bahagia dan dicintai Allah tidak pernah bergantung pada seberapa sempurna dirimu—sandarkan hatimu pada luasnya rahmat-Nya, bukan pada rasa kurangmu.',
+      en: 'Your right to hope and joy never depended on being flawless—anchor your heart in Allah’s boundless mercy, not in your own perceived shortcomings.',
+    },
+    source: {
+      reference: "Ibnu 'Atha'illah al-Sakandari — Al-Hikam",
+      book: 'Al-Hikam',
+      chapter: 'Aphorism 1',
+      number: '1',
+      narrator: "Ibnu 'Atha'illah al-Sakandari",
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://shamela.ws/book/21782',
+      translation_source: {
+        id: 'Curated Classical Translation',
+        en: 'Curated Classical Translation',
+      },
+    },
+  },
+  {
+    id: 's-033',
+    type: 'scholar',
+    moods: ['empty', 'lonely', 'heartbroken'],
+    arabic:
+      'وَفِي الْقَلْبِ فَاقَةٌ لَا يَسُدُّهَا إِلَّا مَحَبَّتُهُ وَالْإِنَابَةُ إِلَيْهِ وَدَوَامُ ذِكْرِهِ وَصِدْقُ الْإِخْلَاصِ لَهُ، وَلَوْ أُعْطِيَ الدُّنْيَا وَمَا فِيهَا لَمْ تَسُدَّ تِلْكَ الْفَاقَةَ مِنْهُ أَبَدًا',
+    transliteration:
+      'Wa fil-qalbi faaqatun laa yasudduhaa illaa mahabbatuhu wal-inaabatu ilaihi wa dawaamu dzikrihi wa shidqul-ikhlaashi lahu, wa law u’thiyad-dunyaa wa maa fiihaa lam tasudda tilkal-faaqata minhu abadan.',
+    translation: {
+      id: 'Di dalam hati ada rasa kosong yang tidak akan pernah terisi kecuali dengan mencintai-Nya, kembali kepada-Nya, terus mengingat-Nya, dan tulus ikhlas kepada-Nya; seandainya seseorang diberi dunia beserta seluruh isinya, hal itu tetap takkan pernah menutup kekosongan tersebut.',
+      en: 'In the heart there is a void that nothing can ever fill except loving Him, turning back to Him, continually remembering Him, and sincerity toward Him; even if one were given the entire world and all it contains, it would never fill that void.',
+    },
+    reflection: {
+      id: 'Rasa hampa tidak berarti ada yang rusak dalam dirimu—itu adalah sinyal lembut bahwa hatimu sedang merindukan ketenangan yang tulus di dekat Allah.',
+      en: 'Feeling empty does not mean you are broken—it is a quiet signal that your heart is longing for genuine warmth and peace near Allah.',
+    },
+    source: {
+      reference: 'Ibnul Qayyim al-Jauziyyah — Madarij al-Salikin',
+      book: 'Madarij al-Salikin',
+      chapter: 'Manzilat al-Surur',
+      number: null,
+      narrator: 'Ibnul Qayyim al-Jauziyyah',
+      authenticity: 'scholar_verified',
+    },
+    verification: {
+      status: 'verified',
+      reference_url:
+        'https://shamela.ws/search?q=%D9%88%D9%81%D9%8A+%D8%A7%D9%84%D9%82%D9%84%D8%A8+%D9%81%D8%A7%D9%82%D8%A9+%D9%84%D8%A7+%D9%8A%D8%B3%D8%AF%D9%87%D8%A7',
       translation_source: {
         id: 'Curated Classical Translation',
         en: 'Curated Classical Translation',

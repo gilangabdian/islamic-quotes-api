@@ -259,7 +259,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-009',
     type: 'quran',
-    moods: ['heartbroken', 'lonely', 'anxious'],
+    moods: ['heartbroken', 'lonely', 'anxious', 'empty'],
     arabic: 'مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ',
     transliteration: 'Mā wadda‘aka rabbuka wa mā qalā.',
     translation: {
@@ -290,7 +290,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-010',
     type: 'quran',
-    moods: ['heartbroken', 'unmotivated'],
+    moods: ['heartbroken', 'unmotivated', 'empty'],
     arabic: 'وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ',
     transliteration: 'Wa lal-ākhiratu khairul laka minal-ūlā.',
     translation: {
@@ -638,7 +638,7 @@ export const QURAN_QUOTES: readonly Quote[] = [
   {
     id: 'q-021',
     type: 'quran',
-    moods: ['repentant', 'heartbroken'],
+    moods: ['repentant', 'heartbroken', 'empty'],
     arabic:
       'قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ',
     transliteration:
@@ -1562,6 +1562,134 @@ export const QURAN_QUOTES: readonly Quote[] = [
     verification: {
       status: 'verified',
       reference_url: 'https://quran.com/64/11',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-050',
+    type: 'quran',
+    moods: ['empty', 'heartbroken', 'grateful'],
+    arabic:
+      'وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَـٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَـٰهُم مِّنَ ٱلطَّيِّبَـٰتِ وَفَضَّلْنَـٰهُمْ عَلَىٰ كَثِيرٍ مِّمَّنْ خَلَقْنَا تَفْضِيلًا',
+    transliteration:
+      'Wa laqad karramnā banī ādama wa ḥamalnāhum fil-barri wal-baḥri wa razaqnāhum minaṭ-ṭayyibāti wa faḍḍalnāhum ‘alā kaṡīrim mimman khalaqnā tafḍīlā(n).',
+    translation: {
+      id: 'Sungguh, Kami telah memuliakan anak cucu Adam dan Kami angkut mereka di darat dan di laut. Kami anugerahkan pula kepada mereka rezeki dari yang baik-baik dan Kami lebihkan mereka di atas banyak makhluk yang Kami ciptakan dengan kelebihan yang sempurna.',
+      en: 'And We have certainly honored the children of Adam and carried them on the land and sea and provided for them of the good things and preferred them over much of what We have created, with [definite] preference.',
+    },
+    reflection: {
+      id: 'Saat pikiran berbisik bahwa kamu tidak berharga, ingatlah bahwa Allah sendiri telah memuliakan keberadaanmu sejak awal penciptaan.',
+      en: 'Whenever your mind whispers that you are worthless, remember that Allah Himself honored your very existence from the start.',
+    },
+    source: {
+      reference: "QS. Al-Isra': 70",
+      book: 'Al-Quran',
+      chapter: "Al-Isra'",
+      number: '70',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/17/70',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-051',
+    type: 'quran',
+    moods: ['empty', 'unmotivated', 'confused'],
+    arabic: 'أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَـٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ',
+    transliteration: 'Afa ḥasibtum annamā khalaqnākum ‘abaṡaw wa annakum ilainā lā turja‘ūn(a).',
+    translation: {
+      id: 'Apakah kamu mengira bahwa Kami menciptakan kamu main-main (tanpa ada maksud) dan kamu tidak akan dikembalikan kepada Kami?',
+      en: 'Then did you think that We created you uselessly and that to Us you would not be returned?',
+    },
+    reflection: {
+      id: 'Keberadaanmu di dunia ini bukan kebetulan dan bukan kesia-siaan; meski hari ini terasa kabur, hidupmu memiliki makna di sisi Allah.',
+      en: 'Your presence in this world is neither an accident nor pointless; even when today feels foggy, your life holds real meaning with Allah.',
+    },
+    source: {
+      reference: "QS. Al-Mu'minun: 115",
+      book: 'Al-Quran',
+      chapter: "Al-Mu'minun",
+      number: '115',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/23/115',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-052',
+    type: 'quran',
+    moods: ['empty', 'heartbroken', 'anxious'],
+    arabic: 'وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ',
+    transliteration: 'Wa lasaufa yu‘ṭīka rabbuka fa tarḍā.',
+    translation: {
+      id: 'Sungguh, kelak (di akhirat nanti) Tuhanmu pasti memberikan karunia-Nya kepadamu sehingga engkau rida.',
+      en: 'And your Lord is going to give you, and you will be satisfied.',
+    },
+    reflection: {
+      id: 'Kamu layak merasakan tenang dan bahagia; tetaplah bertahan pelan-pelan, karena Allah menyiapkan karunia yang akan membuat hatimu benar-benar lega.',
+      en: 'You are worthy of peace and joy; hold on gently, for Allah has blessings ahead that will truly satisfy your heart.',
+    },
+    source: {
+      reference: 'QS. Ad-Duha: 5',
+      book: 'Al-Quran',
+      chapter: 'Ad-Duha',
+      number: '5',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/93/5',
+      translation_source: {
+        id: 'Kemenag RI (2019)',
+        en: 'Saheeh International',
+      },
+    },
+  },
+  {
+    id: 'q-053',
+    type: 'quran',
+    moods: ['empty', 'repentant', 'heartbroken'],
+    arabic:
+      'وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَـٰتِنَا فَقُلْ سَلَـٰمٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ ۖ أَنَّهُۥ مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَـٰلَةٍ ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ فَأَنَّهُۥ غَفُورٌ رَّحِيمٌ',
+    transliteration:
+      "Wa iżā jā'akal-lażīna yu'minūna bi'āyātinā fa qul salāmun ‘alaikum kataba rabbukum ‘alā nafsihir-raḥmah(ta), annahū man ‘amila minkum sū'am bijahālatin ṡumma tāba mim ba‘dihī wa aṣlaḥa fa annahū gafūrur raḥīm(un).",
+    translation: {
+      id: 'Apabila orang-orang yang beriman pada ayat-ayat Kami datang kepadamu, katakanlah, “Salāmun ‘alaikum (semoga keselamatan tercurah kepadamu).” Tuhanmu telah menetapkan sifat kasih sayang pada diri-Nya, (yaitu) siapa yang berbuat kejahatan di antara kamu karena kejahilan (kebodohan, kecerobohan, dorongan nafsu, amarah dan sebagainya), kemudian dia bertobat setelah itu dan memperbaiki diri, maka sesungguhnya Dia Maha Pengampun lagi Maha Penyayang.',
+      en: 'And when those come to you who believe in Our verses, say, "Peace be upon you. Your Lord has decreed upon Himself mercy: that any of you who does wrong out of ignorance and then repents after that and corrects himself - indeed, He is Forgiving and Merciful."',
+    },
+    reflection: {
+      id: 'Allah sendiri yang menetapkan kasih sayang atas diri-Nya—datanglah kepada-Nya apa adanya tanpa merasa harus sempurna terlebih dahulu.',
+      en: 'Allah Himself has decreed mercy upon Himself—come to Him just as you are without believing you must be flawless first.',
+    },
+    source: {
+      reference: "QS. Al-An'am: 54",
+      book: 'Al-Quran',
+      chapter: "Al-An'am",
+      number: '54',
+      narrator: null,
+      authenticity: 'quran',
+    },
+    verification: {
+      status: 'verified',
+      reference_url: 'https://quran.com/6/54',
       translation_source: {
         id: 'Kemenag RI (2019)',
         en: 'Saheeh International',
