@@ -39,7 +39,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       '/api/v1/quotes/q-001/card.svg?theme=dark&lang=en&reflection=false',
       '/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false',
       '/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false',
-      '/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false',
+      '/api/v1/quotes/q-041/card.svg?theme=ink&lang=en&arabic=true&reflection=false',
       '/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
     ]) {
       expect(res.body.info.description).toContain(cardPath);

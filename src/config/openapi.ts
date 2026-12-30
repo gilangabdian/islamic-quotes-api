@@ -65,7 +65,7 @@ A preview of the card themes you can use.
 
 **\`ink\`**
 
-[![Theme: ink — QS. At-Takasur: 1](/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false)](/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false)
+[![Theme: ink — QS. At-Takasur: 1](/api/v1/quotes/q-041/card.svg?theme=ink&lang=en&arabic=true&reflection=false)](/api/v1/quotes/q-041/card.svg?theme=ink&lang=en&arabic=true&reflection=false)
 
 **\`paper\`**
 

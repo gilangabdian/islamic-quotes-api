@@ -145,12 +145,13 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     expect(clearShowcaseSvg).not.toContain('✦  Anxious');
 
     const inkShowcase = await request(app).get(
-      '/api/v1/quotes/q-041/card.svg?theme=ink&lang=id&arabic=true&reflection=false',
+      '/api/v1/quotes/q-041/card.svg?theme=ink&lang=en&arabic=true&reflection=false',
     );
     const inkShowcaseSvg = getSvgBody(inkShowcase);
     expect(inkShowcase.status).toBe(200);
     expect(inkShowcaseSvg).toContain('#121417');
     expect(inkShowcaseSvg).toContain('[QS. At-Takasur: 1]');
+    expect(inkShowcaseSvg).toContain('Competition in [worldly] increase diverts you');
 
     const paperShowcase = await request(app).get(
       '/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
