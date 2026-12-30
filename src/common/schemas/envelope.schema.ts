@@ -4,8 +4,8 @@ export const PaginationMetaSchema = z
   .object({
     page: z.number().int().min(1).openapi({ example: 1 }),
     limit: z.number().int().min(1).openapi({ example: 10 }),
-    total: z.number().int().min(0).openapi({ example: 130 }),
-    total_pages: z.number().int().min(0).openapi({ example: 13 }),
+    total: z.number().int().min(0).openapi({ example: 137 }),
+    total_pages: z.number().int().min(0).openapi({ example: 14 }),
     has_next: z.boolean().openapi({ example: true }),
     has_prev: z.boolean().openapi({ example: false }),
   })

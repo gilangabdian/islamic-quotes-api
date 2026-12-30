@@ -69,7 +69,7 @@ A preview of the card themes you can use.
 
 **\`paper\`**
 
-[![Theme: paper — QS. Fatir: 2](/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true)](/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true)`;
+[![Theme: paper — HR. Bukhari No. 6463](/api/v1/quotes/h-042/card.svg?theme=paper&lang=id&arabic=true&reflection=true)](/api/v1/quotes/h-042/card.svg?theme=paper&lang=id&arabic=true&reflection=true)`;
 
 export function generateOpenApiDocument(): OpenApiDocument {
   const registry = new OpenAPIRegistry();
