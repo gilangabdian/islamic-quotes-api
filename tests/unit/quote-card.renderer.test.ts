@@ -354,7 +354,7 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
     });
   });
 
-  describe('Isolated RTL Arabic Lines, Fallbacks & Full 130-Quote Dataset Sweep', () => {
+  describe('Isolated RTL Arabic Lines, Fallbacks & Full 137-Quote Dataset Sweep', () => {
     it('renders each Arabic line as an isolated <text> element (centered on cozy/modern, left-aligned on minimal)', () => {
       const minimalThemes = new Set(['clear', 'ink', 'paper']);
 
@@ -403,8 +403,8 @@ describe('Quote Card SVG Renderer (Exhaustive Unit Tests)', () => {
       expect(svg).not.toContain('>undefined<');
     });
 
-    it('renders all 130 quotes completely across cozy and minimal themes with zero truncation and zero NaN', () => {
-      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(130);
+    it('renders all 137 quotes completely across cozy and minimal themes with zero truncation and zero NaN', () => {
+      expect(ALL_QUOTES.length).toBeGreaterThanOrEqual(137);
 
       for (const quote of ALL_QUOTES) {
         const creamSvg = renderQuoteCardSvg(quote, {

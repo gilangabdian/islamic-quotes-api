@@ -40,7 +40,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       '/api/v1/quotes/s-016/card.svg?theme=light&lang=id&arabic=true&reflection=false',
       '/api/v1/quotes/q-047/card.svg?theme=clear&lang=en&arabic=true&reflection=false',
       '/api/v1/quotes/q-041/card.svg?theme=ink&lang=en&arabic=true&reflection=false',
-      '/api/v1/quotes/q-048/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
+      '/api/v1/quotes/h-042/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
     ]) {
       expect(res.body.info.description).toContain(cardPath);
     }
@@ -184,7 +184,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
     expect(
       res.body.paths['/api/v1/stats'].get.responses['200'].content['application/json'].examples
         .summary.value.data.total_quotes,
-    ).toBe(130);
+    ).toBe(137);
     const moodWithCountSchema = res.body.components.schemas.MoodWithCount as {
       allOf?: Array<{ properties?: { quote_count?: { example?: number } } }>;
       properties?: { quote_count?: { example?: number } };
@@ -193,7 +193,7 @@ describe('OpenAPI 3.1 Specification & Scalar Documentation UI', () => {
       moodWithCountSchema.properties?.quote_count?.example ??
       moodWithCountSchema.allOf?.find((part) => part.properties?.quote_count)?.properties
         ?.quote_count?.example;
-    expect(quoteCountExample).toBe(54);
+    expect(quoteCountExample).toBe(60);
   });
 
   it('GET /docs renders the interactive Scalar API Reference HTML with moon theme, Emerald accent, and SVG favicon', async () => {
