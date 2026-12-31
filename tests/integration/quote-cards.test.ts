@@ -154,13 +154,13 @@ describe('Dynamic SVG Quote Cards (/api/v1/quotes/*/card.svg)', () => {
     expect(inkShowcaseSvg).toContain('Competition in [worldly] increase diverts you');
 
     const paperShowcase = await request(app).get(
-      '/api/v1/quotes/h-042/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
+      '/api/v1/quotes/h-009/card.svg?theme=paper&lang=id&arabic=true&reflection=true',
     );
     const paperShowcaseSvg = getSvgBody(paperShowcase);
     expect(paperShowcase.status).toBe(200);
     expect(paperShowcaseSvg).toContain('filter="url(#paper-grain)"');
-    expect(paperShowcaseSvg).toContain('[HR. Bukhari No. 6463 · Shahih]');
-    expect(paperShowcaseSvg).toContain('rahmat-Nya');
+    expect(paperShowcaseSvg).toContain('[HR. Muslim No. 2999 · Shahih]');
+    expect(paperShowcaseSvg).toContain('bersyukur');
   });
 
   it('returns 404 JSON error with no-store for unknown quote ID or impossible random filter combo', async () => {
